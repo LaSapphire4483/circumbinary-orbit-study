@@ -1,0 +1,13 @@
+# Circumbinary Orbit Study · 双星轨道研究
+
+在外侧巨行星的引力扰动下，绕双星共同质心运行的行星，在哪些条件下比绕同等总质量单星的行星更能保持近圆轨道？
+
+This study compares the eccentricity response of a circumbinary planet and a matched single-star control to the same outer perturber. The first round is an experiment proposal. No results are claimed yet.
+
+## Neon 从这里开始
+
+阅读 [第一轮研究任务](TASK.md)，先记录可证伪的预测，再开展计算。在本地 `round-01/` 目录保存程序、数据、图表和报告。单独准备不含结论的盲审材料。第一轮完成后停下，等待项目负责人确认后再公开结果。
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) applies to original project material. Third-party works retain their own terms.
