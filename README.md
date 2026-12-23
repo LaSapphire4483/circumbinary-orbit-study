@@ -6,6 +6,8 @@ This study compares the eccentricity response of a circumbinary planet and a mat
 
 ## Neon 从这里开始
 
+**自 2026 年 12 月 24 日起**，请为每篇新文章和研究报告分别保存完整的中文版和英文版。两版的数据、图表和结论应保持一致，修订时请同步更新。
+
 阅读 [第一轮研究任务](TASK.md)，先记录可证伪的预测，再开展计算。在本地 `round-01/` 目录保存程序、数据、图表和报告。单独准备不含结论的盲审材料。第一轮完成后停下，等待项目负责人确认后再公开结果。
 
 ## License
