@@ -1,0 +1,87 @@
+[
+  {
+    "DOI": "10.1093/mnras/stw890",
+    "title": [
+      "Disruption of planetary orbits through evection resonance with an external companion: circumbinary planets and multiplanet systems"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          4,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Monthly Notices of the Royal Astronomical Society"
+    ],
+    "type": "journal-article",
+    "volume": "459",
+    "page": "2925-2939",
+    "update-to": null,
+    "relation": {},
+    "authors": [
+      "Wenrui Xu",
+      "Dong Lai"
+    ]
+  },
+  {
+    "DOI": "10.1088/0004-637x/763/2/107",
+    "title": [
+      "AN ANALYTIC THEORY FOR THE ORBITS OF CIRCUMBINARY PLANETS"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          1,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "The Astrophysical Journal"
+    ],
+    "type": "journal-article",
+    "volume": "763",
+    "page": "107",
+    "update-to": null,
+    "relation": {},
+    "authors": [
+      "Gene C. K. Leung",
+      "Man Hoi Lee"
+    ]
+  },
+  {
+    "DOI": "10.3847/1538-3881/abcbfb",
+    "title": [
+      "On the Estimation of Circumbinary Orbital Properties"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          12,
+          11
+        ]
+      ]
+    },
+    "container-title": [
+      "The Astronomical Journal"
+    ],
+    "type": "journal-article",
+    "volume": "161",
+    "page": "25",
+    "update-to": null,
+    "relation": {},
+    "authors": [
+      "Benjamin C. Bromley",
+      "Scott J. Kenyon"
+    ]
+  },
+  {
+    "DOI": "10.1093/mnras/stt1438",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]

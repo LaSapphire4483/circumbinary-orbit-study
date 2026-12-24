@@ -1,0 +1,34 @@
+0.225 replacement, max change in M2 & M3 final eccentricity 0.0
+M2 10000 0.17545817 failed [2, 8] invalid 0 max delta vs archive 2.2590900572438954e-07
+M2 20000 0.17545818 failed [2, 8] invalid 0 max delta vs archive 1.5765569799652823e-07
+M2 40000 0.17545819 failed [2, 8] invalid 0 max delta vs archive 7.535165452710046e-08
+M3 10000 0.20825948 failed [0, 1] invalid 0 max delta vs archive 1.2752859946951745e-06
+M3 20000 0.20825956 failed [0, 1] invalid 0 max delta vs archive 1.1593541784926664e-07
+M3 40000 0.20825957 failed [0, 1] invalid 0 max delta vs archive 5.5098303197720355e-08
+drift_only 10000 0.24086351 failed [] invalid 0 max delta vs archive -
+drift_only 20000 0.2408635 failed [] invalid 0 max delta vs archive -
+drift_only 40000 0.24086346 failed [] invalid 0 max delta vs archive -
+offset_only 10000 0.18724924 failed [15] invalid 0 max delta vs archive -
+offset_only 20000 0.18724928 failed [15] invalid 0 max delta vs archive -
+offset_only 40000 0.18724929 failed [15] invalid 0 max delta vs archive -
+IAS_drift_plus_offset 10000 0.19817837 failed [6] invalid 0 max delta vs archive -
+IAS_drift_plus_offset 20000 0.19817822 failed [6] invalid 0 max delta vs archive -
+IAS_drift_plus_offset 40000 0.19817824 failed [6] invalid 0 max delta vs archive -
+linear_ref 10000 0.15823025 failed [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] invalid 0 max delta vs archive -
+linear_ref 20000 0.15823685 failed [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] invalid 0 max delta vs archive -
+linear_ref 40000 0.15823228 failed [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] invalid 0 max delta vs archive -
+linear_09870 10000 0.01051065 failed [4, 10] invalid 14 max delta vs archive -
+linear_09870 20000 0.01051066 failed [4, 10] invalid 14 max delta vs archive -
+linear_09870 40000 0.01051066 failed [4, 10] invalid 14 max delta vs archive -
+linear_09667 10000 0.18767279 failed [4] invalid 0 max delta vs archive -
+linear_09667 20000 0.18767319 failed [4] invalid 0 max delta vs archive -
+linear_09667 40000 0.18767307 failed [4] invalid 0 max delta vs archive -
+ext_ref 10000 0.15823025 failed [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] invalid 0 max delta vs archive -
+ext_ref 20000 0.15823685 failed [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] invalid 0 max delta vs archive -
+ext_ref 40000 0.15823228 failed [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] invalid 0 max delta vs archive -
+ext_09870 10000 0.1919083 failed [4, 10] invalid 0 max delta vs archive -
+ext_09870 20000 0.19190839 failed [4, 10] invalid 0 max delta vs archive -
+ext_09870 40000 0.19190837 failed [4, 10] invalid 0 max delta vs archive -
+ext_09667 10000 0.1862109 failed [4] invalid 0 max delta vs archive -
+ext_09667 20000 0.18621085 failed [4] invalid 0 max delta vs archive -
+ext_09667 40000 0.18621088 failed [4] invalid 0 max delta vs archive -

@@ -1,0 +1,4 @@
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+export MPLCONFIGDIR=/tmp/r05-mpl
+
+export XDG_CACHE_HOME="${XDG_CACHE_HOME:-/tmp/r05-cache}"

@@ -1,0 +1,19 @@
+PASS all six registered inputs
+PASS 48 matching phase sets and fourth-round labels. Max absolute difference in degrees 5.684341886080802e-14
+PASS 240 model rows incl. M4 archive, paired p-values, 15 summary rows
+PASS 20 pilot time series. I2 IAS15 full vs subsampled radius proxy
+ outer  phase      variant       span  lock     efin  delta_percent  rg_percent  rg_downsample4_pct
+   4.3      0 ias15_eps1e9 155.825579  True 0.218684      10.248607    0.211503            0.714022
+   4.3      7 ias15_eps1e9  66.590488  True 0.211758       4.380150    0.140268           -0.568431
+   4.3     15 ias15_eps1e9  79.679820  True 0.212454      -0.510945    0.190424            0.855859
+PASS 12 ODE time series
+PASS M2 three resolutions and all 16 phases
+PASS M3 three resolutions and all 16 phases
+Neon ICs with independent IAS15, maximum angular rate difference 4.870127680467462e-06
+max difference to Neon using reconstructed repository code 0.0
+WH grid matching to 0.07 W 14 of 15
+0.225 difference from two starts 0.09030649000501911
+N, M0/M2 absolute median in W 40 26.966608614472 2.4773598514217388
+N, M0/M2 absolute median in W 8 19.00159505384766 2.3128691842317046
+    rate   e_free  M2_lookup  M0_error_W  M2_error_W
+0.715553 0.175268    0.71854   -10.57491    1.952073
