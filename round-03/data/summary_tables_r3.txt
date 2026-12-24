@@ -1,0 +1,216 @@
+==============================================================================
+ROUND 03 MASTER VERIFICATION & SUMMARY TABLES
+==============================================================================
+
+[1] PRE-PRODUCTION VALIDATION GATES
+Passed: 7/7
+check_id  metric_value  threshold  passed                                                                                                                                                                                                                         notes
+ V-R3-1a      0.023432    0.05000    True                                                                                                                                                   T_exact=1219.77yr, T_4body=1191.84yr, T_legacy=1725.01yr (legacy_err=44.7%)
+ V-R3-1b      0.000002    0.00001    True                                                                                                                                                                                     8 phases at star_0.50 A=15 e0=0.5*e_scale
+  V-R3-2      1.000000    1.00000    True sustained_capture=sustained_capture; temporary_capture=temporary_capture; passage_slow_circ=passage; disruption_after_cap=disruption|prior=True; indeterminate_short=indeterminate; damped_eq_lock=sustained_capture|deq=True
+ V-R3-3a      0.000002    0.00001    True                                                                                                                                                                       e_final=0.07357577, e_exp=0.07357589, max|da|=3.129e-13
+ V-R3-3b      0.000192    0.00050    True                                                                                                                                                                                  e_max(5e-4)=0.173679, e_max(2.5e-4)=0.173871
+  V-R3-4      1.999957    2.20000    True                                                                                                                                                                              a_b=0.10 <Y>=2.0000; a_b=0.49 <Y>=5.01, esc=True
+  V-R3-5      0.019767    0.06000    True                                                                                                                                                                  S1_mis=1.76%, S3_mis=1.98%, max_dE=1.19e-11, max_dL=5.97e-12
+
+[2] DIRECTION B0: NON-MONOTONIC AUDIT & FINE TRANSITION
+Audit trajectories: 88; Fine transition points: 120
+  planet_0.01: e0_norm=0.858, single_phase_flips=19/60, P_64=[0.203, 0.984]
+  star_0.50: e0_norm=0.207, single_phase_flips=7/60, P_64=[0.000, 1.000]
+
+[3] DIRECTION B1: CROSS-MASS SCALING & BLIND HOLDOUT
+Holdout MAE = 0.0238 (gate <= 0.04), max|dP| = 0.1914, within_tol = 62/64 (96.9%)
+  Threshold sensitivity |P_120-P_160|: mean=0.00006, max=0.01562
+  Threshold sensitivity |P_150-P_160|: mean=0.00000, max=0.00000
+  Threshold sensitivity |P_170-P_160|: mean=0.00000, max=0.00000
+  Fixed e0=0.02 quantiles:
+    bd_0.05_holdout  (e0_norm=0.389): tau_50=0.243 Myr (A=1.49), tau_90=0.794 Myr (A=4.86)
+    heavy_0.03       (e0_norm=0.396): tau_50=0.110 Myr (A=1.40), tau_90=0.360 Myr (A=4.58)
+    planet_0.01      (e0_norm=0.858): tau_50=3.853 Myr (A=0.98), tau_90=41.202 Myr (A=10.46)
+    star_0.50        (e0_norm=0.207): tau_50=0.110 Myr (A=2.56), tau_90=0.243 Myr (A=5.63)
+
+[4] DIRECTION B2: FOUR-MODE DAMPING SEPARATION
+Total B2 points: 212
+  star_0.50 A=15, e0_norm=1.10:
+damp_mode  continuous  in_res_only    none  pre_only
+D                                                   
+0.000             NaN          NaN  0.8203       NaN
+0.005          0.9102       0.7383     NaN    0.8359
+0.020          0.9844       0.9570     NaN    0.9727
+0.050          0.9961       0.9961     NaN    0.9844
+0.150          1.0000       1.0000     NaN    1.0000
+0.300          0.0000       0.6953     NaN    0.9023
+0.400          0.0000       0.0000     NaN    0.7148
+0.480          0.0000       0.0000     NaN    0.0000
+0.520          0.0000       0.0000     NaN    0.0000
+0.650          0.0000       0.0000     NaN    0.0000
+1.000          0.0000       0.0000     NaN    0.0000
+
+[5] DIRECTION B3: FULL 4-BODY MULTI-PHASE VERIFICATION
+                  case_id  N_4body  n_sust  n_temp  n_pass  n_dis  P_4body  P_4body_lo  P_4body_hi  P_ode_256  ci_overlap
+          B3_star_A3_e050       16      12       0       4      0 0.750000    0.505017    0.898179   0.867188        True
+         B3_star_A10_e050       16      16       0       0      0 1.000000    0.806392    1.000000   0.992188        True
+    B3_star_A10_e110_none       16      12       0       4      0 0.750000    0.505017    0.898179   0.605469        True
+ B3_star_A10_e110_preD015       16      16       0       0      0 1.000000    0.806392    1.000000   0.929688        True
+B3_star_A10_e110_contD065       16       0       3      13      0 0.000000    0.000000    0.193608   0.000000        True
+         B3_heavy_A6_e050       16       0       0      13      3 0.000000    0.000000    0.193608   0.742188       False
+    B3_bd_holdout_A8_e050       16      16       0       0      0 1.000000    0.806392    1.000000   0.804688        True
+  B3_star_A10_e050_eout02       12      12       0       0      0 1.000000    0.757506    1.000000   0.988281        True
+  B3_star_A10_e050_eout04       12      10       1       1      0 0.833333    0.551969    0.953035   0.988281       False
+
+[6] DIRECTION A1: MATCHED-PRECESSION FOUR-SYSTEM COMPARISON
+  --- e_out=0.0 ---
+    S1_strong    mp= 0.0Me: A=0.8433 B=0.0212 C=0.9915(ec=0.790) D=0.0460(ec=0.024) | C-B=+0.9704 | I_e=-0.1234
+    S1_strong    mp= 1.0Me: A=0.8432 B=0.0209 C=1.5324(ec=0.782) D=0.0456(ec=0.024) | C-B=+1.5115 | I_e=-0.6644
+    S1_strong    mp=10.0Me: A=0.8432 B=0.0211 C=0.3146(ec=0.624) D=0.0462(ec=0.024) | C-B=+0.2934 | I_e=+0.5537
+    S2_mid       mp= 0.0Me: A=0.8433 B=0.0234 C=0.3880(ec=0.828) D=0.0285(ec=0.013) | C-B=+0.3646 | I_e=+0.4604
+    S2_mid       mp= 1.0Me: A=0.8432 B=0.0234 C=0.3792(ec=0.822) D=0.0280(ec=0.013) | C-B=+0.3558 | I_e=+0.4687
+    S2_mid       mp=10.0Me: A=0.8432 B=0.0234 C=0.3609(ec=0.752) D=0.0281(ec=0.013) | C-B=+0.3375 | I_e=+0.4870
+    S3_weak_modL mp= 0.0Me: A=0.8433 B=0.0276 C=0.5593(ec=0.836) D=0.0284(ec=0.011) | C-B=+0.5316 | I_e=+0.2848
+    S3_weak_modL mp= 1.0Me: A=0.8432 B=0.0276 C=0.5588(ec=0.833) D=0.0288(ec=0.011) | C-B=+0.5312 | I_e=+0.2856
+    S3_weak_modL mp=10.0Me: A=0.8432 B=0.0277 C=0.5493(ec=0.781) D=0.0284(ec=0.011) | C-B=+0.5216 | I_e=+0.2945
+    S4_edge_lowL mp= 0.0Me: A=0.8433 B=0.0426 C=0.6133(ec=0.838) D=0.0325(ec=0.011) | C-B=+0.5707 | I_e=+0.2199
+    S4_edge_lowL mp= 1.0Me: A=0.8432 B=0.0427 C=0.6064(ec=0.836) D=0.0327(ec=0.011) | C-B=+0.5637 | I_e=+0.2268
+    S4_edge_lowL mp=10.0Me: A=0.8432 B=0.0425 C=0.5816(ec=0.805) D=0.0318(ec=0.011) | C-B=+0.5391 | I_e=+0.2508
+  --- e_out=0.3 ---
+    S1_strong    mp= 0.0Me: A=0.8894 B=0.0334 C=0.9727(ec=0.779) D=0.0464(ec=0.024) | C-B=+0.9393 | I_e=-0.0703
+    S1_strong    mp= 1.0Me: A=0.8894 B=0.0340 C=0.9886(ec=0.770) D=0.0468(ec=0.024) | C-B=+0.9546 | I_e=-0.0864
+    S1_strong    mp=10.0Me: A=0.8893 B=0.0332 C=0.3073(ec=0.621) D=0.0464(ec=0.024) | C-B=+0.2741 | I_e=+0.5952
+    S2_mid       mp= 0.0Me: A=0.8894 B=0.0311 C=0.3771(ec=0.818) D=0.0511(ec=0.013) | C-B=+0.3459 | I_e=+0.5323
+    S2_mid       mp= 1.0Me: A=0.8894 B=0.0312 C=0.3868(ec=0.812) D=0.0505(ec=0.013) | C-B=+0.3556 | I_e=+0.5219
+    S2_mid       mp=10.0Me: A=0.8893 B=0.0304 C=0.3600(ec=0.744) D=0.0457(ec=0.013) | C-B=+0.3295 | I_e=+0.5446
+    S3_weak_modL mp= 0.0Me: A=0.8894 B=0.0365 C=0.6506(ec=0.826) D=0.0311(ec=0.012) | C-B=+0.6141 | I_e=+0.2334
+    S3_weak_modL mp= 1.0Me: A=0.8894 B=0.0365 C=0.6259(ec=0.822) D=0.0313(ec=0.012) | C-B=+0.5894 | I_e=+0.2584
+    S3_weak_modL mp=10.0Me: A=0.8893 B=0.0363 C=0.5797(ec=0.767) D=0.0327(ec=0.012) | C-B=+0.5434 | I_e=+0.3060
+    S4_edge_lowL mp= 0.0Me: A=0.8894 B=0.0651 C=0.6600(ec=0.828) D=0.0400(ec=0.013) | C-B=+0.5949 | I_e=+0.2044
+    S4_edge_lowL mp= 1.0Me: A=0.8894 B=0.0651 C=0.6388(ec=0.825) D=0.0404(ec=0.013) | C-B=+0.5736 | I_e=+0.2260
+    S4_edge_lowL mp=10.0Me: A=0.8893 B=0.0652 C=0.5992(ec=0.793) D=0.0412(ec=0.012) | C-B=+0.5340 | I_e=+0.2661
+
+[7] DIRECTION A2: COMBINED-INSTABILITY SEARCH
+Grid points: 79, strict hits (EB,EC<0.05 & ED>0.20): 0, candidates (>0.12): 0
+ a_b  a_c  mc_Mj  e_out0      E_B      E_C      E_D       I_e  D_escaped  strict_combined_hit
+0.14 0.68    3.0     0.0 0.021341 0.910965 1.022640  0.933646       True                False
+0.14 0.72    1.0     0.0 0.021341 0.930002 1.007704  0.899673       True                False
+0.10 0.72    3.0     0.0 0.020968 0.946106 0.981421  0.857659       True                False
+0.10 0.63    3.0     0.0 0.020968 0.519888 0.965900  1.268356       True                False
+0.06 0.72    3.0     0.0 0.022295 0.946106 0.940040  0.814951       True                False
+0.10 0.72    1.0     0.3 0.033963 0.609113 0.879213  1.125338       True                False
+0.14 0.72    3.0     0.0 0.021341 0.946106 0.867270  0.743135       True                False
+0.18 0.72    3.0     0.0 0.022259 0.946106 0.858152  0.733098       True                False
+0.18 0.72    1.0     0.0 0.022259 0.930002 0.811679  0.702730       True                False
+0.06 0.63    3.0     0.0 0.022295 0.519888 0.156102  0.457231      False                False
+0.06 0.63    1.0     0.0 0.022295 0.644872 0.120171  0.296316      False                False
+0.06 0.63    0.3     0.0 0.022295 0.975054 0.112082 -0.041955      False                False
+
+[7b] DIRECTION A2 CANDIDATE VERIFICATION (PERTURBER-OFF CONTROLS)
+                                                      e_p_max             e_c_max escaped
+                                                          min       max       max     sum
+cand_id                           variant                                                
+cand0_ab0.14_ac0.68_mc3.0_eout0.0 B_with_outer       0.021439  0.027943       NaN       0
+                                  C_with_outer       0.775929  1.137349  0.806401       4
+                                  D_mp10_no_outer    0.106536  0.106536  0.025511       0
+                                  D_mp10_with_outer  0.099071  0.099071  0.025167       0
+                                  D_no_outer         0.065106  0.818561  0.027140       2
+                                  D_with_outer       0.065019  0.719934  0.027219       2
+cand1_ab0.14_ac0.72_mc1.0_eout0.0 B_with_outer       0.021439  0.027943       NaN       0
+                                  C_with_outer       0.751253  0.986166  0.823852       4
+                                  D_mp10_no_outer    0.127275  0.127275  0.028117       0
+                                  D_mp10_with_outer  0.129055  0.129055  0.026922       0
+                                  D_no_outer         0.097491  0.959493  0.026632       2
+                                  D_with_outer       0.108735  1.112143  0.026590       2
+cand3_ab0.1_ac0.63_mc3.0_eout0.0  B_with_outer       0.020878  0.024542       NaN       0
+                                  C_with_outer       0.301194  0.990200  0.050167       4
+                                  D_mp10_no_outer    0.151891  0.151891  0.020373       0
+                                  D_mp10_with_outer  0.141868  0.141868  0.019637       0
+                                  D_no_outer         0.063186  0.169295  0.020434       0
+                                  D_with_outer       0.131806  0.194166  0.020677       0
+cand5_ab0.1_ac0.72_mc1.0_eout0.3  B_with_outer       0.022850  0.038041       NaN       0
+                                  C_with_outer       0.609113  0.930908  0.849678       1
+                                  D_mp10_no_outer    0.063802  0.063802  0.016103       0
+                                  D_mp10_with_outer  0.065143  0.065143  0.016481       0
+                                  D_no_outer         0.042178  0.086457  0.017816       0
+                                  D_with_outer       0.044150  0.119341  0.018229       0
+
+[8] MODULE M1: 300 KYR INNER-EDGE & MEGNO
+                  run_id   a_b  e_p_max  q_p_min  near_circular_005  near_circular_010  remains_bound  finite_time_survived   max_dE_rel
+M1_binary_ab0.022_300kyr 0.022 0.072154 0.927858              False               True           True                  True 1.512222e-09
+M1_binary_ab0.025_300kyr 0.025 0.042586 0.957421               True               True           True                  True 8.980627e-11
+M1_binary_ab0.030_300kyr 0.030 0.031783 0.968254               True               True           True                  True 5.719432e-10
+horizon  group   a_b    e_max     megno  escaped  near_circular_005  chaotic_megno
+ 150kyr binary 0.022 0.070344  2.000238    False              False          False
+ 150kyr binary 0.025 0.042164  2.000024    False               True          False
+ 150kyr binary 0.030 0.031425  1.999982    False               True          False
+ 150kyr binary 0.100 0.020746  1.999992    False               True          False
+ 150kyr binary 0.380 0.063670  1.999953    False              False          False
+ 150kyr binary 0.450 0.122531  1.997402    False              False          False
+  60kyr binary 0.005 0.871551  1.998875    False              False          False
+  60kyr binary 0.010 0.784387  1.151643    False              False          False
+  60kyr binary 0.015 0.434592  2.000081    False              False          False
+  60kyr binary 0.020 0.273760  1.999976    False              False          False
+  60kyr binary 0.022 0.069196  2.000099    False              False          False
+  60kyr binary 0.025 0.042164  2.000073    False               True          False
+  60kyr binary 0.030 0.031328  1.999964    False               True          False
+  60kyr binary 0.040 0.025130  2.000038    False               True          False
+  60kyr binary 0.050 0.023121  1.999977    False               True          False
+  60kyr binary 0.075 0.021192  1.999988    False               True          False
+  60kyr binary 0.100 0.020786  1.999980    False               True          False
+  60kyr binary 0.150 0.021065  1.999971    False               True          False
+  60kyr binary 0.200 0.023323  1.999958    False               True          False
+  60kyr binary 0.250 0.027530  1.999943    False               True          False
+  60kyr binary 0.300 0.034907  1.999927    False               True          False
+  60kyr binary 0.340 0.046656  1.999914    False               True          False
+  60kyr binary 0.380 0.063670  1.999898    False              False          False
+  60kyr binary 0.400 0.075399  1.999912    False              False          False
+  60kyr binary 0.420 0.089733  1.999313    False              False          False
+  60kyr binary 0.440 0.110334  1.999933    False              False          False
+  60kyr binary 0.450 0.122531  1.995578    False              False          False
+  60kyr binary 0.460 0.137152  2.000127    False              False          False
+  60kyr binary 0.470 0.161688  2.000649    False              False          False
+  60kyr binary 0.480 2.299142 21.750926     True              False           True
+  60kyr binary 0.490 0.967598  6.294232     True              False           True
+  60kyr binary 0.500 1.596827 74.345923     True              False           True
+  60kyr single 0.000 0.843137  1.978267    False              False          False
+
+[9] MODULE M2: DYNAMIC LAPLACE i_crit SHIFTS
+  4body_base_100kyr   : i_crit(e_max>0.15)=70.0 deg | 56:0.028, 60:0.032, 64:0.035, 66:0.047, 68:0.065, 70:0.212, 72:0.334, 74:0.412, 76:0.421, 80:0.503
+  4body_eb02_100kyr   : i_crit(e_max>0.15)=74.0 deg | 56:0.027, 60:0.030, 64:0.033, 66:0.040, 68:0.047, 70:0.072, 72:0.089, 74:0.313, 76:0.392, 80:0.432
+  4body_eb04_100kyr   : i_crit(e_max>0.15)=nan deg | 56:0.025, 60:0.026, 64:0.027, 66:0.029, 68:0.030, 70:0.031, 72:0.035, 74:0.044, 76:0.039, 80:0.127
+  4body_fast_20kyr    : i_crit(e_max>0.15)=70.0 deg | 56:0.027, 60:0.029, 64:0.034, 66:0.051, 68:0.103, 70:0.174, 72:0.259, 74:0.352, 76:0.444, 80:0.593
+  4body_mp3MJ_100kyr  : i_crit(e_max>0.15)=70.0 deg | 56:0.028, 60:0.031, 64:0.041, 66:0.037, 68:0.116, 70:0.184, 72:0.338, 74:0.426, 76:0.396, 80:0.604
+  ode_T100kyr         : i_crit(e_max>0.15)=72.0 deg | 56:0.028, 60:0.032, 64:0.035, 66:0.043, 68:0.057, 70:0.138, 72:0.280, 74:0.381, 76:0.417, 80:0.481
+  ode_T200kyr         : i_crit(e_max>0.15)=70.0 deg | 56:0.029, 60:0.032, 64:0.040, 66:0.039, 68:0.048, 70:0.156, 72:0.271, 74:0.404, 76:0.544, 80:0.476
+  ode_T20kyr          : i_crit(e_max>0.15)=72.0 deg | 56:0.028, 60:0.029, 64:0.034, 66:0.041, 68:0.084, 70:0.147, 72:0.225, 74:0.312, 76:0.397, 80:0.514
+  ode_T50kyr          : i_crit(e_max>0.15)=72.0 deg | 56:0.028, 60:0.031, 64:0.039, 66:0.051, 68:0.065, 70:0.037, 72:0.274, 74:0.415, 76:0.499, 80:0.630
+
+[10] MODULE M3: CONTINUOUS e_out & ORBITAL FLIP AXES
+                  host  e_out0  e_p_max       eb_max  i_p_ref_max_deg  i_p_tot_max_deg  i_p_mut_max_deg  flipped_ref_z  flipped_Ltot  flipped_Lout  escaped
+  binary_eq_ab010_eb00     0.0 0.020828 2.995294e-07         9.121528        13.885530        65.000027          False         False         False    False
+  binary_eq_ab010_eb00     0.1 0.022236 3.818918e-07         9.468650        14.036366        65.209909          False         False         False    False
+  binary_eq_ab010_eb00     0.2 0.025365 5.430765e-07        10.162032        14.139004        65.492024          False         False         False    False
+  binary_eq_ab010_eb00     0.3 0.032726 8.871069e-07        11.406488        14.335490        65.994854          False         False         False    False
+  binary_eq_ab010_eb00     0.4 0.054293 1.397134e-06        13.807006        15.212049        67.325328          False         False         False    False
+  binary_eq_ab010_eb00     0.5 0.126320 3.021795e-06        19.774378        18.657314        71.375268          False         False         False    False
+  binary_eq_ab010_eb03     0.0 0.021439 4.796985e-01        13.935261        14.449220        64.992908          False         False         False    False
+  binary_eq_ab010_eb03     0.1 0.021857 4.809133e-01        14.257937        14.387888        64.992488          False         False         False    False
+  binary_eq_ab010_eb03     0.2 0.022207 4.830647e-01        15.273125        14.201756        64.991582          False         False         False    False
+  binary_eq_ab010_eb03     0.3 0.022365 4.808752e-01        17.333112        13.890498        64.995417          False         False         False    False
+  binary_eq_ab010_eb03     0.4 0.022903 4.755415e-01        19.999045        13.462376        64.997363          False         False         False    False
+  binary_eq_ab010_eb03     0.5 0.023976 4.681202e-01        22.905599        12.876380        64.984121          False         False         False    False
+binary_uneq_ab010_eb03     0.0 0.028534 4.885418e-01        13.486848        16.684085        64.978956          False         False         False    False
+binary_uneq_ab010_eb03     0.1 0.027899 4.907815e-01        13.790582        16.613732        64.979211          False         False         False    False
+binary_uneq_ab010_eb03     0.2 0.029058 4.970857e-01        15.016649        16.403308        64.977488          False         False         False    False
+binary_uneq_ab010_eb03     0.3 0.029077 5.031865e-01        16.958006        16.044597        64.973748          False         False         False    False
+binary_uneq_ab010_eb03     0.4 0.028548 4.994456e-01        20.226915        15.518903        64.968540          False         False         False    False
+binary_uneq_ab010_eb03     0.5 0.028542 4.915019e-01        24.260023        14.805114        64.967880          False         False         False    False
+binary_uneq_ab020_eb03     0.0 0.074024 4.645212e-01        24.777522        12.480685        64.990400          False         False         False    False
+binary_uneq_ab020_eb03     0.1 0.075369 4.638843e-01        24.669392        12.412311        65.001042          False         False         False    False
+binary_uneq_ab020_eb03     0.2 0.077001 4.619214e-01        24.333006        12.251862        65.004758          False         False         False    False
+binary_uneq_ab020_eb03     0.3 0.076031 4.596713e-01        23.769507        11.956245        64.999531          False         False         False    False
+binary_uneq_ab020_eb03     0.4 0.077383 4.551990e-01        22.950930        11.539619        64.981653          False         False         False    False
+binary_uneq_ab020_eb03     0.5 0.085453 4.489785e-01        21.862885        11.141659        65.223809          False         False         False    False
+                single     0.0 0.843261 0.000000e+00       127.770850        65.000432        65.000432           True         False         False    False
+                single     0.1 0.864037 0.000000e+00       122.175082        66.153875        66.153875           True         False         False    False
+                single     0.2 0.888331 0.000000e+00       121.612253        69.077891        69.077891           True         False         False    False
+                single     0.3 0.937171 0.000000e+00       120.929208        74.381942        74.381942           True         False         False    False
+                single     0.4 0.985692 0.000000e+00       120.033312        79.405219        79.405219           True         False         False     True
+                single     0.5 0.999422 0.000000e+00       118.543394       109.584580       109.584580           True          True          True     True

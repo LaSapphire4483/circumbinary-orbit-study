@@ -1,0 +1,7 @@
+# Round 03 reproducible Python environment (tested on Python 3.12.16, Ubuntu 24.04)
+# Optional C accelerator compiled automatically from round-03/src/evection_kernel.c if gcc is available.
+rebound==5.2.5
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2

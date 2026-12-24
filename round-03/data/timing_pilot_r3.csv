@@ -1,0 +1,7 @@
+task,unit_wall_sec,notes
+averaged_ode_256phases,2.1433423919988854,star_0.50 A=15 vectorized RK4
+evection_4body_star_A10,32.44479596000019,"t_end=45979yr, dt=5e-4"
+dirA_60kyr_sysB,40.8230856629998,e_p_max=0.0210
+dirA_60kyr_sysC,42.72614614899976,e_p_max=0.9786
+dirA_60kyr_sysD,54.067406901998766,e_p_max=0.0454
+megno_60kyr_binary,60.095208524000554,<Y>=2.000
