@@ -1,0 +1,6 @@
+23a8c68eebdab6c9bd2e4c50ffc6a48902926ce9c78a9a9323948ecf9e80303d  round-05/neon/literature.zh.md
+457575c7cde01f458ff5eff8271da23fac3af9820b33e57131b0218ec3e557f2  round-05/neon/literature.en.md
+61e351d2d5d6d4ffddbeaef1d116bee8bcba71a97bf0d1fcf9d133b4c2de6c85  round-05/neon/preregistration.zh.md
+731c882f1d681bbada4c2804670812d3ed1fd0d71ab40f41ab0c9faa65b4a594  round-05/neon/preregistration.en.md
+01d9d90b7953e8e1e5c7d0b42f1e56dce6399911679de434812d38940622b063  round-05/neon/brief/TASK-05.md
+7b884f12e76cca45972afbe16bd2f1fcf45fbe7ee3fbbcb5c3f8c92f71b56b6d  round-05/neon/brief/TASK-05.en.md
