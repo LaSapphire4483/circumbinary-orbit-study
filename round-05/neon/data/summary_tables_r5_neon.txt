@@ -1,0 +1,43 @@
+ROUND 05 STAGE 1 (NEON INDEPENDENT) AUDIT SUMMARY (v1.0-r5-neon-prereg, commit c137fef2f29f29d488b78839060aef3a16024b3e)
+Total Stage A + Stage B wall time: 1217.3s (20.29 min); Stage C V1: Unrun (18-min cap)
+
+=== STAGE A: 5-PILOT CONVERGENCE ===
+ a_out  phase_idx        variant       outcome_raw   outcome_mean_sm  e_final  delta_ag_pct  delta_aosc_pct   wall_sec
+   3.5          0     cadence_4x           passage           passage 0.100546      0.916467        0.109239  55.177390
+   3.5          0   ias15_eps1e9           passage           passage 0.102277      0.997781        0.255880 143.267514
+   3.5          0       r4_exact           passage           passage 0.123313      0.583832        0.049125  54.117717
+   3.5          0 whfast_dt_half           passage           passage 0.103191      1.004723       -0.110256 106.660840
+   4.3          0     cadence_4x sustained_capture sustained_capture 0.224592      0.076141        0.027416  86.585647
+   4.3          0   ias15_eps1e9 sustained_capture sustained_capture 0.218684      0.211503        0.050436 235.194899
+   4.3          0       r4_exact sustained_capture sustained_capture 0.198355     -0.425105        0.172563  86.589691
+   4.3          0 whfast_dt_half sustained_capture sustained_capture 0.191767     -3.568991        0.530630 169.368101
+   4.3          7     cadence_4x sustained_capture sustained_capture 0.201557      0.088323       -0.012905  86.795549
+   4.3          7   ias15_eps1e9 sustained_capture sustained_capture 0.211758      0.140268        0.069037 235.903279
+   4.3          7       r4_exact sustained_capture sustained_capture 0.202872      1.284085       -0.298115  85.854352
+   4.3          7 whfast_dt_half sustained_capture sustained_capture 0.213282     -0.474177       -0.002137 170.484707
+   4.3         15     cadence_4x sustained_capture sustained_capture 0.210978      0.090796        0.124413  86.719589
+   4.3         15   ias15_eps1e9 sustained_capture sustained_capture 0.212454      0.190424        0.202507 235.849537
+   4.3         15       r4_exact sustained_capture sustained_capture 0.213545      1.221698       -0.140449  85.296729
+   4.3         15 whfast_dt_half sustained_capture sustained_capture 0.211896      0.181532        0.247238 172.025317
+   5.2          0     cadence_4x sustained_capture sustained_capture 0.163122      0.078477        0.030627  69.414849
+   5.2          0   ias15_eps1e9 sustained_capture sustained_capture 0.167208     -0.854359        0.074781 364.823158
+   5.2          0       r4_exact sustained_capture sustained_capture 0.204473     -0.816041        0.068410  68.385100
+   5.2          0 whfast_dt_half sustained_capture sustained_capture 0.175700      0.051006       -0.138021 133.373886
+
+=== STAGE B: 5-MODEL DISCRIMINATING ABLATION (16 PHASES EACH) ===
+ a_out              model  n_sust  n_temp  n_pass  n_dis  n_indet  n_ever  P_sust  P_sust_lo  P_sust_hi  e_final_mean  mcnemar_vs_4b_p
+   3.5        M0_emp1D_r4       0       0      16      0        0       0   0.000   0.000000   0.193608      0.105914         1.000000
+   3.5 M1_emp1D_unclamped       0       3      13      0        0       3   0.000   0.000000   0.193608      0.089856         1.000000
+   3.5    M2_emp2D_nonsep       0       0      16      0        0       0   0.000   0.000000   0.193608      0.103925         1.000000
+   3.5   M3_emp2D_plus_Rg       0       0      16      0        0       0   0.000   0.000000   0.193608      0.088488         1.000000
+   3.5    M4_4body_direct       0       0      16      0        0       0   0.000   0.000000   0.193608      0.111991              NaN
+   4.3        M0_emp1D_r4       0      14       2      0        0      14   0.000   0.000000   0.193608      0.159759         0.000031
+   4.3 M1_emp1D_unclamped       0      14       2      0        0      14   0.000   0.000000   0.193608      0.157264         0.000031
+   4.3    M2_emp2D_nonsep      14       0       2      0        0      14   0.875   0.639772   0.965023      0.175458         0.500000
+   4.3   M3_emp2D_plus_Rg      14       0       2      0        0      14   0.875   0.639772   0.965023      0.208260         0.500000
+   4.3    M4_4body_direct      16       0       0      0        0      16   1.000   0.806392   1.000000      0.211092              NaN
+   5.2        M0_emp1D_r4      16       0       0      0        0      16   1.000   0.806392   1.000000      0.161146         1.000000
+   5.2 M1_emp1D_unclamped      16       0       0      0        0      16   1.000   0.806392   1.000000      0.166213         1.000000
+   5.2    M2_emp2D_nonsep      16       0       0      0        0      16   1.000   0.806392   1.000000      0.164133         1.000000
+   5.2   M3_emp2D_plus_Rg      16       0       0      0        0      16   1.000   0.806392   1.000000      0.097092         1.000000
+   5.2    M4_4body_direct      16       0       0      0        0      16   1.000   0.806392   1.000000      0.172289              NaN

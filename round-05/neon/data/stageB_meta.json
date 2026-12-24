@@ -1,0 +1,12 @@
+{
+  "stage": "StageB_discriminating",
+  "prereg_version": "v1.0-r5-neon-prereg",
+  "prereg_commit": "c137fef2f29f29d488b78839060aef3a16024b3e",
+  "wall_sec": 175.65880566299893,
+  "outer_extra_w_i2": 0.000760099187569619,
+  "rg_drifts_pct": {
+    "B3_heavy_A6_e050": 0.7908062438689042,
+    "I2_aout4p3_A6_e050": 0.43714548377682466,
+    "I1_aout5p2_A6_e050": -0.8351999505924621
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "prereg_version": "v1.0-r5-neon-prereg",
+  "prereg_commit": "c137fef2f29f29d488b78839060aef3a16024b3e",
+  "python_version": "3.12.16",
+  "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "rebound": "5.2.5"
+  },
+  "stageA_plus_stageB_wall_sec": 1217.26,
+  "stageA_plus_stageB_wall_min": 20.29,
+  "budget_cap_min": 18.0,
+  "stageC_V1_status": "Unrun (preregistered 18-min budget stopping rule triggered cleanly after Stage A+B)",
+  "stages": [
+    {
+      "stage": "StageA_whfast",
+      "prereg_version": "v1.0-r5-neon-prereg",
+      "prereg_commit": "c137fef2f29f29d488b78839060aef3a16024b3e",
+      "wall_sec": 445.057253990999
+    },
+    {
+      "stage": "StageA_ias15",
+      "prereg_version": "v1.0-r5-neon-prereg",
+      "prereg_commit": "c137fef2f29f29d488b78839060aef3a16024b3e",
+      "wall_sec": 508.24108212099964
+    },
+    {
+      "stage": "StageB_discriminating",
+      "prereg_version": "v1.0-r5-neon-prereg",
+      "prereg_commit": "c137fef2f29f29d488b78839060aef3a16024b3e",
+      "wall_sec": 175.65880566299893,
+      "outer_extra_w_i2": 0.000760099187569619,
+      "rg_drifts_pct": {
+        "B3_heavy_A6_e050": 0.7908062438689042,
+        "I2_aout4p3_A6_e050": 0.43714548377682466,
+        "I1_aout5p2_A6_e050": -0.8351999505924621
+      }
+    }
+  ]
+}
