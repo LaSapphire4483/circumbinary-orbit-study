@@ -1,0 +1,66 @@
+{
+  "prereg_version": "v1.0-r4-prereg",
+  "prereg_commit": "bd8ad209ef14277ed4a39bf627ba580ac0647a1f",
+  "python_version": "3.12.16",
+  "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "rebound": "5.2.5"
+  },
+  "total_script_wall_sec": 2230.6,
+  "total_script_wall_min": 37.18,
+  "compute_budget_cap_min": 40.0,
+  "within_budget": true,
+  "stages": [
+    {
+      "stage": "P1_pilot_convergence",
+      "prereg_version": "v1.0-r4-prereg",
+      "prereg_commit": "bd8ad209ef14277ed4a39bf627ba580ac0647a1f",
+      "wall_sec": 392.9578891029996,
+      "star_p0_all_sustained": true,
+      "star_p0_same_window_efin_max_rel_diff": 0.003277513123293367
+    },
+    {
+      "stage": "P2_detuning_nonlinearity_fastphase",
+      "prereg_version": "v1.0-r4-prereg",
+      "prereg_commit": "bd8ad209ef14277ed4a39bf627ba580ac0647a1f",
+      "wall_sec": 385.4947295489983
+    },
+    {
+      "stage": "P3_orig",
+      "prereg_version": "v1.0-r4-prereg",
+      "prereg_commit": "bd8ad209ef14277ed4a39bf627ba580ac0647a1f",
+      "wall_sec": 395.61006200500196
+    },
+    {
+      "stage": "P3_fresh_and_star",
+      "prereg_version": "v1.0-r4-prereg",
+      "prereg_commit": "bd8ad209ef14277ed4a39bf627ba580ac0647a1f",
+      "wall_sec": 373.1332845880024
+    },
+    {
+      "stage": "P4_mechanisms_and_ind_points",
+      "prereg_version": "v1.0-r4-prereg",
+      "prereg_commit": "bd8ad209ef14277ed4a39bf627ba580ac0647a1f",
+      "wall_sec": 543.488248384001
+    },
+    {
+      "stage": "FollowUp1_damping_limit",
+      "prereg_version": "v1.0-r4-prereg",
+      "prereg_commit": "bd8ad209ef14277ed4a39bf627ba580ac0647a1f",
+      "wall_sec": 27.059473683999386
+    },
+    {
+      "stage": "FollowUp2_A2_unified_and_screening",
+      "prereg_version": "v1.0-r4-prereg",
+      "prereg_commit": "bd8ad209ef14277ed4a39bf627ba580ac0647a1f",
+      "wall_sec": 112.85160241099948,
+      "N_screened": 42,
+      "N_eligible": 0,
+      "N_hits": 0
+    }
+  ]
+}

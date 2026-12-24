@@ -1,0 +1,6 @@
+{
+  "stage": "P2_detuning_nonlinearity_fastphase",
+  "prereg_version": "v1.0-r4-prereg",
+  "prereg_commit": "bd8ad209ef14277ed4a39bf627ba580ac0647a1f",
+  "wall_sec": 385.4947295489983
+}

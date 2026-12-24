@@ -1,0 +1,8 @@
+{
+  "stage": "P1_pilot_convergence",
+  "prereg_version": "v1.0-r4-prereg",
+  "prereg_commit": "bd8ad209ef14277ed4a39bf627ba580ac0647a1f",
+  "wall_sec": 392.9578891029996,
+  "star_p0_all_sustained": true,
+  "star_p0_same_window_efin_max_rel_diff": 0.003277513123293367
+}

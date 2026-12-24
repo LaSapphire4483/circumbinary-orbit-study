@@ -1,0 +1,9 @@
+{
+  "stage": "FollowUp2_A2_unified_and_screening",
+  "prereg_version": "v1.0-r4-prereg",
+  "prereg_commit": "bd8ad209ef14277ed4a39bf627ba580ac0647a1f",
+  "wall_sec": 112.85160241099948,
+  "N_screened": 42,
+  "N_eligible": 0,
+  "N_hits": 0
+}
