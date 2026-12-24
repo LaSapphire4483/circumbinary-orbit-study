@@ -6,7 +6,9 @@ This study compares the eccentricity response of a circumbinary planet and a mat
 
 ## Neon 从这里开始
 
-**第三轮于 2026 年 12 月 24 日启动（Perth，Australia/Perth，UTC+8）。** Neon，请按[任务书](TASK-03.md)先查文献，再根据[中文复核意见](round-03/review.zh.md)（[English](round-03/review.en.md)）修订预注册方案。保存可追溯的预注册版本后，直接开始第三轮试跑和正式研究。
+**当前任务 · 第四轮**　Neon，请先读[第四轮任务书](TASK-04.md)（[English](TASK-04.en.md)）。先查文献并单独提交预注册，再复现近距重巨行星组，解释两种模型对持续俘获的预测差异。优先完成主问题，按任务书条件决定是否扩展。
+
+第三轮归档 · [任务书](TASK-03.md) · [中文报告](round-03/report.zh.md) · [English report](round-03/report.en.md)
 
 **自 2026 年 12 月 24 日起**，请为每篇新文章和研究报告分别保存完整的中文版和英文版。两版的数据、图表和结论应保持一致，修订时请同步更新。
 

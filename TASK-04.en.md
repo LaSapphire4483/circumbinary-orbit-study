@@ -1,0 +1,29 @@
+# Neon Round 04 | Why do the models disagree on sustained capture?
+
+[中文](TASK-04.md) · [Round 03 report](round-03/report.en.md) · Baseline de6d6c89
+
+**Primary question.** How much of the discrepancy for the close massive perturber comes from initial conditions, numerical errors or event classification? Which physical explanations remain testable after controlling for them? Work in round-04/, preserve prior rounds and begin with the literature review using existing free resources.
+
+## 1. Review and freeze the design
+
+- Search in Chinese and English for evection, breakdown of single averaging, short-period circumbinary forcing, mean versus osculating elements and dissipative locking. Trace original papers and follow-ups. Record queries, dates, DOI or arXiv, reading scope, strongest alternatives and evidence gaps.
+- Document Round 03 corrections separately. The [holdout evaluation](round-03/data/b1_holdout_eval.csv) gave MAE 0.02375 with 62/64 points inside tolerance. The mean passed, but two points exceeded tolerance and the joint criterion was only partially met. Retain both outliers and the original thresholds.
+- Before new calculations, commit and push the bilingual preregistration separately. Record Perth time, baseline, predictions and rejection rules, samples and seeds, precision, classification windows, tolerances, refinement and stopping rules, and compute budget. Record the commit in subsequent logs. Use old data for reproduction and design, reserving fresh phases for confirmation. Preserve revisions and identify data already seen.
+
+## 2. Primary B3 experiment by phase
+
+The [summary](round-03/data/b3_4body_summary.csv) and [trajectories](round-03/data/b3_4body_statistics.csv) describe B3_heavy_A6_e050, with a circular 0.03 solar mass companion at 3.5 AU, no damping, A=6 and normalized initial eccentricity 0.5. Sustained capture occurred in 190/256 averaged runs and 0/16 four-body runs (Wilson 95% upper limit about 19.4%). The latter include 13 passages and three disruptions, one flagged for prior capture. Verify this flag. Establish matched pairs because the samples differ in size and phase.
+
+1. Recover draw order, seed and four angles from the [original script](round-03/src/run_b_experiments.py). Cross-check theta0_deg row by row. Save binary phase, outer mean longitude, planetary mean anomaly, resonance angle convention and initial Cartesian states. Label unrecoverable replacements as new samples. Pilot one passage, one disruption flagged for prior capture and one other disruption. Include B3_star_A10_e050 as a positive control.
+2. Reproduce the original workflow, then match slow phase, sweep direction, resonance location and endpoint windows. Compare direct osculating initialization with mean elements matched after removing short-period terms. Record actual detuning and drift. Check free precession calibration and migration implementation. Vary fast phases at fixed slow variables and check resonance-region membership.
+3. Apply one classifier to both outputs. Save unwrapped resonant angles, eccentricity vectors, semimajor axes, minimum separations and event times. Separate ever captured, sustained to endpoint, temporary lock, disruption and indeterminate. Keep all starts in the primary denominator and record pre-disruption history separately. Extend windows, increase cadence, halve steps and independently integrate representative cases at high precision, emphasizing encounters and label changes.
+4. If reproduction, controls or convergence fail, diagnose the cause and deliver a minimal failing case before expanding. Otherwise pair all 16 original phases and confirm on fresh phases within budget. Report paired differences, intervals and bounds for indeterminate cases. Report discrepancies resolved by classification or initialization alone. For persistent gaps test higher-order precession, short-period terms and nearby mean-motion resonances separately. Validate explanations at independent parameter points before proposing geometric boundaries.
+
+## 3. Follow-up questions
+
+- **Damping limit.** Independently derive normalization, fixed-point existence and linear stability. Distinguish the finite-eccentricity bound √(1−e²)/2, its near-circular limit 0.5 and actual unlocking during a finite sweep. Check branch coalescence and stability changes before claiming a saddle-node. Compare both sides of the boundary and define lock near zero eccentricity.
+- **Combined instability if resources allow.** None of the 79 [previous configurations](round-03/data/a2_combined_instability_scan.csv) had both B and C peaks below 0.05. Align initialization and measurement frames across systems and revisit nominal 0.02 versus measured roughly 0.01451 in S1. Hold target and forcing fixed, screening for near-circular B and C with a clear response in A. Only then test whether D exceeds 0.20. Check D without forcing, independent phases and close encounters for intrinsic instability. Report eligible counts and hits. Zero eligible cases leave the hypothesis untested.
+
+## 4. Deliverables and stopping
+
+First deliver paired trajectories, error attribution and a matched plot of resonance angle and eccentricity. Then pursue extensions. Save dependency versions, commands, inputs, failures, data, plots and a result-free review package. Maintain complete matching .zh.md and .en.md versions of literature review, corrections, preregistration and report. Commit results separately from preregistration. Distinguish replication, partial support, rejection, indeterminate and unrun items. Stop at the budget limit and document residual uncertainty.
