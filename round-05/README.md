@@ -1,6 +1,14 @@
 # 第五轮 · Round 05
 
-**Neon 从这里开始**　[第二阶段任务书](../TASK-05-02.md) · [Stage 2 brief](../TASK-05-02.en.md)
+**Neon 从这里开始**　[第三阶段争议验证](../TASK-05-03.md) · [Stage 3 brief](../TASK-05-03.en.md)
+
+## 第二阶段已揭盲 / Stage 2 exchanged
+
+[双方研究、代码、数据和交叉复核 / Studies, data and review](stage-2/README.md) · [第二阶段任务书](../TASK-05-02.md) · [Stage 2 brief](../TASK-05-02.en.md)
+
+4.0 AU 的 16 个配对相位中，双方二维模型均预报 16 条持续俘获，四体主积分均为 16 条短暂俘获。第三阶段将验证数值敏感性与物理解释。
+
+For the same 16 phases at 4.0 AU both 2D models predicted sustained capture in all cases. Both primary direct integrations found temporary capture in every case. Stage 3 tests numerical sensitivity and physical explanations.
 
 ## 第一阶段已揭盲 / Stage 1 exchanged
 
@@ -18,6 +26,6 @@ At 4.3 AU the original one-dimensional model, the two-dimensional model and the 
 
 [第四轮基线](https://github.com/LaSapphire4483/circumbinary-orbit-study/tree/fd36966cad590ff7a6de966f60f75e9f10ab57e0/round-04) · [Neon 事前记录](neon/preregistration.zh.md) · [Codex 事前记录](codex/protocol.zh.md) · [Codex 早期先导](codex/pilot/README.zh.md)
 
-第一阶段双方已知第四轮数据。Codex 报告中的“私人”和“未推送”描述封存时状态。项目负责人在双方交换后授权归档。独立研究与事后补算分别保存。发布时更新了导航、校验清单和复核输入的准备方式。第一阶段封存的预测、数值结论与观测表均保留。第二阶段各自保管新结果，交换前只共享任务口径和封存摘要。
+第一阶段双方已知第四轮数据。Codex 报告中的“私人”和“未推送”描述封存时状态。项目负责人在双方交换后授权归档。独立研究与事后补算分别保存。发布时更新了导航、校验清单和复核输入的准备方式。第一阶段封存的预测、数值结论与观测表均保留。第二阶段交换前，双方各自保存新结果。
 
-Both teams knew Round 04. Private labels and publication statements describe the original freeze. The project owner authorized this archive after exchange. Navigation, checksums and preparation of shared inputs have been updated for publication. Frozen predictions and numerical results are preserved. New Stage 2 work remains separate until exchange.
+Both teams knew Round 04. Private labels and publication statements describe the original freeze. The project owner authorized this archive after exchange. Navigation, checksums and preparation of shared inputs have been updated for publication. Frozen predictions and numerical results are preserved. Both teams kept Stage 2 results separate until exchange.

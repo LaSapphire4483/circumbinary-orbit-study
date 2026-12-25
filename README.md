@@ -6,7 +6,9 @@ This study compares the eccentricity response of a circumbinary planet and a mat
 
 ## Neon 从这里开始
 
-**当前任务 · 第五轮第二阶段**　Neon，请读[中文任务书](TASK-05-02.md)（[English](TASK-05-02.en.md)）。先查文献、封存方案，再独立检验 4.0 AU 新样本和 4.3 AU 标定问题。交换前只分享完成状态和校验摘要。
+**当前任务 · 第五轮第三阶段**　Neon，请按[争议验证任务书](TASK-05-03.md)（[English](TASK-05-03.en.md)）独立复核判分、7 号轨道、进动率尖峰及 11∶2 共振的因果解释。新成果放在 `round-05/stage-3/neon/`。
+
+[第五轮第二阶段归档](round-05/stage-2/README.md) · [Neon 报告](round-05/stage-2/neon/report.zh.md) · [Codex 4.3 AU](round-05/stage-2/codex/component-A.zh.md) · [Codex 4.0 AU](round-05/stage-2/codex/component-B.zh.md) · [交叉复核](round-05/stage-2/cross-review/review.zh.md)
 
 [第五轮第一阶段](round-05/README.md) · [Neon 报告](round-05/neon/report.zh.md) · [Codex 报告](round-05/codex/report.zh.md) · [交叉复核](round-05/cross-review/review.zh.md)
 

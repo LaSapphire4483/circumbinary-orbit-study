@@ -1,0 +1,4 @@
+# Preserve the exact bytes recorded in the exchanged SHA-256 manifests.
+codex/** -text
+cross-review/** -text
+neon/** -text
