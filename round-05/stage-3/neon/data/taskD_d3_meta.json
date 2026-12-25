@@ -1,0 +1,4 @@
+{
+  "wall_sec": 19.69651707000594,
+  "note": "Corrected circumbinary minus-root for vy_from_cj; sealed run_taskD_11to2.py preserved unchanged."
+}

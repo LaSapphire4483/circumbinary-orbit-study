@@ -1,0 +1,31 @@
+{
+  "stage": "Round-05-Stage-3-Neon-Independent",
+  "prereg_version": "v1.0-r5s3-neon-prereg",
+  "baseline_commit": "1f7931ede54d0733a30119cff8d757476959a58a",
+  "budget_cap_min": 20.0,
+  "early_stop_margin_min": 3.0,
+  "actual_wall_sec": 772.7995750440095,
+  "actual_wall_min": 12.879992917400159,
+  "budget_within_cap": true,
+  "unrun_items": [],
+  "failures_and_fixes_logged": [
+    {
+      "script": "run_taskC_spike.py",
+      "issue": "Post-run comparison block looked for column 'e_final' whereas Codex peak.csv named it 'end' (all 64 ODE runs completed and saved cleanly prior to comparison).",
+      "resolution": "Preserved sealed run_taskC_spike.py untouched and ran exact row-by-row comparison saving taskC_vs_codex_peak.json (0.000e+00 max diff across all 64 runs)."
+    },
+    {
+      "script": "run_taskD_11to2.py (Part D3)",
+      "issue": "vy_from_cj used the '+' quadratic root (n_b*x + sqrt(disc) ~ 111 AU/yr, unbound) instead of the physical circumbinary '-' root (v_y < n_b*x), causing 24/24 disruptions.",
+      "resolution": "Preserved sealed run_taskD_11to2.py untouched and executed standalone run_taskD3_matched_cj.py with the physical '-' root (max|\u0394C_J| <= 4.55e-13)."
+    }
+  ],
+  "stage_timings_sec": {
+    "taskB_b2_meta.json": 210.12243195700285,
+    "taskB_b3_meta.json": 283.8550858460003,
+    "taskC_vs_codex_peak.json": 0.0,
+    "taskD_d1_summary.json": 64.29517573799967,
+    "taskD_d2_meta.json": 194.8303644330008,
+    "taskD_d3_meta.json": 19.69651707000594
+  }
+}

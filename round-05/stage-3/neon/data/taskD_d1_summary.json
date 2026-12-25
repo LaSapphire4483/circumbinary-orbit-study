@@ -1,0 +1,28 @@
+{
+  "max_de_vs_stage2_0p04": 0.014044506008327257,
+  "e_min_raw": 1.4494834980428338e-05,
+  "t_at_e_min_yr": 2894.564,
+  "n_pts_e_lt_0p002": 600,
+  "n_pts_e_lt_0p005": 3907,
+  "codex_zoom_matched": {
+    "columns": [
+      "t",
+      "raw",
+      "thin",
+      "meanpsi0.1",
+      "meantheta0.1",
+      "meanpsi0.2",
+      "meantheta0.2",
+      "meanpsi0.4",
+      "meantheta0.4"
+    ],
+    "n_rows": 7501,
+    "t_min": 2800.0,
+    "t_max": 3100.0,
+    "n_in_2802_3098": 7401,
+    "codex_meanpsi0.1_net": -37.23695998736958,
+    "codex_meanpsi0.2_net": -37.236496832192,
+    "codex_meanpsi0.4_net": -37.2365112304253
+  },
+  "wall_sec": 64.29517573799967
+}
