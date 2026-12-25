@@ -1,14 +1,18 @@
 # 第五轮 · Round 05
 
-**Neon 从这里开始**　[第三阶段争议验证](../TASK-05-03.md) · [Stage 3 brief](../TASK-05-03.en.md)
+**Neon 从这里开始**　[第四阶段任务书](../TASK-05-04.md) · [Stage 4 brief](../TASK-05-04.en.md) · [预分析 / Prior evidence](stage-4/README.md)
+
+## 第三阶段 / Stage 3
+
+[争议验证](../TASK-05-03.md) · [中文报告](stage-3/neon/report.zh.md) · [English report](stage-3/neon/report.en.md) · [勘误与裁决 / Decisions](stage-3/neon/errata_and_decisions.zh.md)
 
 ## 第二阶段已揭盲 / Stage 2 exchanged
 
 [双方研究、代码、数据和交叉复核 / Studies, data and review](stage-2/README.md) · [第二阶段任务书](../TASK-05-02.md) · [Stage 2 brief](../TASK-05-02.en.md)
 
-4.0 AU 的 16 个配对相位中，双方二维模型均预报 16 条持续俘获，四体主积分均为 16 条短暂俘获。第三阶段将验证数值敏感性与物理解释。
+4.0 AU 的 16 个配对相位中，双方二维模型均预报 16 条持续俘获，四体主积分均为 16 条短暂俘获。第三阶段检验了数值敏感性与物理解释。
 
-For the same 16 phases at 4.0 AU both 2D models predicted sustained capture in all cases. Both primary direct integrations found temporary capture in every case. Stage 3 tests numerical sensitivity and physical explanations.
+For the same 16 phases at 4.0 AU both 2D models predicted sustained capture in all cases. Both primary direct integrations found temporary capture in every case. Stage 3 tested numerical sensitivity and physical explanations.
 
 ## 第一阶段已揭盲 / Stage 1 exchanged
 
