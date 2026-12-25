@@ -1,0 +1,7 @@
+model  lock  ever  temporary  passage  disruption  unrun  uncertain  sustained_lo  sustained_hi  wilson_lo  wilson_hi  mean_full  mean_valid  end_N  paired_end_N  paired_bias  paired_MAE false_pos false_neg  discordant  exact_p
+   M0     0    16         16        0           0      0          0           0.0          0.00   0.000000   0.193608   0.455962    0.455962     16             4     0.259878    0.259878                               0    1.000
+   M2    16    16          0        0           0      0          0           1.0          1.00   0.806392   1.000000   0.203765    0.203765     16             4    -0.012679    0.012679   0,1,2,3                     4    0.125
+   M4     0     4          4        0           0     12          0           0.0          0.75        NaN        NaN        NaN    0.214229      4             4     0.000000    0.000000                               0    1.000
+Max initialization residual 2.618241979075028e-05
+Endpoints sampled across guard, cadence and smoothing disagreements 0 12 12
+Validated model trajectories and state origins.

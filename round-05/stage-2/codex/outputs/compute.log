@@ -1,0 +1,37 @@
+original_175_401_Neon True -1.0546022 res 0.0
+original_175_401_Codex True -1.0546022 res 0.0
+original_225_401_Neon True -1.7072686 res 0.0
+original_225_401_Codex True -2.0744658 res 0.0
+original_175_801_Neon True -1.0546022 res 0.0
+original_175_801_Codex True -1.0546022 res 0.0
+original_225_801_Neon True -1.7072686 res 0.0
+original_225_801_Codex True -2.07446582 res 0.0
+original total elapsed 7.5870010209982865
+both_175_401_Neon True 0.01771309 res 0.0
+both_175_401_Codex True 0.01771309 res 0.0
+both_225_401_Neon True 0.15883974 res 0.0
+both_225_401_Codex True 0.15883974 res 0.0
+both_175_801_Neon True 0.01771309 res 0.0
+both_175_801_Codex True 0.01771309 res 0.0
+both_225_801_Neon True 0.15883974 res 0.0
+both_225_801_Codex True 0.15883974 res 0.0
+both total elapsed 18.33584382099798
+time_175_401_Neon True -1.03333878 res 0.0
+time_175_401_Codex True -1.03333878 res 0.0
+time_225_401_Neon True -1.66344694 res 0.0
+time_225_401_Codex True -2.02346951 res 0.0
+time_175_801_Neon True -1.03333879 res 0.0
+time_175_801_Codex True -1.03333879 res 0.0
+time_225_801_Neon True -1.66344694 res 0.0
+time_225_801_Codex True -2.02346951 res 0.0
+time total elapsed 27.08499632099847
+rate_175_401_Neon True 0.01775076 res 0.0
+rate_175_401_Codex True 0.01775076 res 0.0
+rate_225_401_Neon True 0.1569594 res 0.0
+rate_225_401_Codex True 0.1569594 res 0.0
+rate_175_801_Neon True 0.01775076 res 0.0
+rate_175_801_Codex True 0.01775076 res 0.0
+rate_225_801_Neon True 0.1569594 res 0.0
+rate_225_801_Codex True 0.1569594 res 0.0
+rate total elapsed 36.433100895999814
+done 36.43608352099909

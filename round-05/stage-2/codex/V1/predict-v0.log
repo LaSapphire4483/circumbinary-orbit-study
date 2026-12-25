@@ -1,0 +1,11 @@
+calibration
+starts ready, grid running
+grid done 51.82000517845154
+Traceback (most recent call last):
+  File "/workspace/private-stage2/V1/predict.py", line 72, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/private-stage2/V1/predict.py", line 42, in main
+    W=c['w_lib_ref']/2;nk=2*np.pi*np.sqrt(1.03/64);T=c['t_end'];alpha=c['dlnw_dlnab_4b']
+      ~^^^^^^^^^^^^^
+KeyError: 'w_lib_ref'

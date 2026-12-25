@@ -1,0 +1,6 @@
+      same  abs_end_diff max_path_diff cap_samples      missing_cell_samples     
+       sum           max           max         min  max                  min  max
+model                                                                            
+M0      16  1.812426e-06  2.536333e-06         261  277                  NaN  NaN
+M2      16  8.457688e-08  8.822150e-08           0    0                  0.0  0.0
+Wall time 25.970916509628296

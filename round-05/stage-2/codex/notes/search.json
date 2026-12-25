@@ -1,0 +1,83 @@
+{
+  "circumbinary guiding center free eccentricity orbital elements estimation": [
+    {
+      "title": "On the Estimation of Circumbinary Orbital Properties",
+      "doi": "https://doi.org/10.3847/1538-3881/abcbfb",
+      "year": 2020
+    },
+    {
+      "title": "Kepler-47: A Transiting Circumbinary Multiplanet System",
+      "doi": "https://doi.org/10.1126/science.1228380",
+      "year": 2012
+    },
+    {
+      "title": "PLANET HUNTERS: A TRANSITING CIRCUMBINARY PLANET IN A QUADRUPLE STAR SYSTEM",
+      "doi": "https://doi.org/10.1088/0004-637x/768/2/127",
+      "year": 2013
+    },
+    {
+      "title": "TIC 172900988: A Transiting Circumbinary Planet Detected in One Sector of TESS Data",
+      "doi": "https://doi.org/10.3847/1538-3881/ac223a",
+      "year": 2021
+    },
+    {
+      "title": "CIRCUMBINARY CHAOS: USING PLUTO’S NEWEST MOON TO CONSTRAIN THE MASSES OF NIX AND HYDRA",
+      "doi": "https://doi.org/10.1088/0004-637x/755/1/17",
+      "year": 2012
+    }
+  ],
+  "circumbinary mean motion resonance libration precession 11:2": [
+    {
+      "title": "The Effects of Disk-induced Apsidal Precession on Planets Captured into Mean Motion Resonance",
+      "doi": "https://doi.org/10.3847/1538-4357/ac68f2",
+      "year": 2022
+    },
+    {
+      "title": "Instabilities in multiplanet circumbinary systems",
+      "doi": "https://doi.org/10.1093/mnras/stz1503",
+      "year": 2019
+    },
+    {
+      "title": "Tilting Styx and Nix but not Uranus with a Spin-Precession-Mean-motion resonance",
+      "doi": "https://doi.org/10.1007/s10569-017-9804-6",
+      "year": 2018
+    },
+    {
+      "title": "1:1 orbital resonance of circumbinary planets",
+      "doi": "https://doi.org/10.1051/0004-6361/201936478",
+      "year": 2019
+    },
+    {
+      "title": "Secular and tidal evolution of circumbinary systems",
+      "doi": "https://doi.org/10.1007/s10569-016-9709-9",
+      "year": 2016
+    }
+  ],
+  "环双星行星 平运动共振 自由偏心率": [
+    {
+      "title": "环绕双星盘: 一种高效提取轨道角动量的机制",
+      "doi": "https://doi.org/10.1360/csb2008-53-16-1873",
+      "year": 2008
+    },
+    {
+      "title": "行星轮瞬态变形对行星齿轮传动系统动态特性的影响研究",
+      "doi": "https://doi.org/10.3969/j.issn.1004-132x.2026.09.016",
+      "year": 2026
+    },
+    {
+      "title": "曲率势垒假说 III:白洞的观测验证——银河系中心的反物质泄漏机制与类星体的统一图景",
+      "doi": "https://doi.org/10.5281/zenodo.18889801",
+      "year": 2026
+    },
+    {
+      "title": "质子辐照下动态星敏感器质心定位",
+      "doi": "https://doi.org/10.37188/ope.20253313.2089",
+      "year": 2025
+    },
+    {
+      "title": "致密天体的固子星-元光子星模型",
+      "doi": "https://doi.org/10.5281/zenodo.22681853",
+      "year": 2026
+    }
+  ]
+}

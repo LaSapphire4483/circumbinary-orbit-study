@@ -1,0 +1,40 @@
+seal_prereg.txt 10 d4a44c859212dc73390711db07899d5da122c30afee9a3006a5c71cc9c673e21
+seal_v1_ode.txt 39 06f50b142bc2d8dd3fac0adb6e907c779d6d31cae1cc0ab375101f1a9a619850
+seal_final.txt 104 bdd17132c463852f7072c49ebb20068a3a2374eecc30ffb62a518c4bffe39703
+MANIFEST.sha256 186 7adf67b66c4c21bbafedd6e5e92ad8c753eafedfe2a2195f79344a2d6b54d938
+models.sha256 37 063456a4db5a4488cb0a075a608e0db85b1a7d7bd37011a8ba4c468a132f802f
+max relative-state differences [3.44169138e-15 3.33066907e-15 3.55271368e-15 5.32907052e-15]
+a_b 0.0
+e_free 0.0
+w_4b 0.0
+res_e 0.0
+variant 0 cadence_4x 2001 temporary_capture 501 temporary_capture
+variant 0 ias15_eps1e9 2001 temporary_capture 501 temporary_capture
+variant 0 whfast_dt_half 501 temporary_capture 501 temporary_capture
+variant 7 cadence_4x 2001 sustained_capture 501 sustained_capture
+variant 7 whfast_dt_half 501 temporary_capture 501 temporary_capture
+variant 15 cadence_4x 2001 temporary_capture 501 temporary_capture
+variant 15 whfast_dt_half 501 temporary_capture 501 temporary_capture
+Primary comparisons
+       neon_end codex_end       abs_gap                neon_max codex_max
+           mean      mean          mean           max      mean      mean
+model                                                                    
+M0     0.455962  0.455962  1.282205e-07  1.812426e-06  0.596894  0.596894
+M2     0.203765  0.203765  1.026754e-08  8.457688e-08  0.211364  0.211364
+M4     0.222733  0.204996  3.066150e-02  7.158063e-02  0.286529  0.282923
+neon sustained {'M0': 0, 'M2': 16, 'M4': 0} mean gap -0.018968371200064567 MAE 0.02657852701579675 two-sided p 3.0517578125e-05
+codex sustained {'M0': 0, 'M2': 16, 'M4': 0} mean gap -0.0012307915720583158 MAE 0.012327790472920916 two-sided p 3.0517578125e-05
+                              C_J_0  a_g_288yr  e_free_288yr  w_fft_hann
+radius_label     e_target                                               
+ref_inner_nonres 0.175     0.039896   0.000007      0.000116    0.000066
+                 0.200     0.473964   0.000105      0.001028    0.000772
+ref_outer_nonres 0.175     0.048078   0.000013      0.000152    0.000107
+                 0.200     0.108894   0.000036      0.000251    0.000273
+target_11to2     0.175     0.035111   0.000359      0.002427    0.020843
+                 0.200     0.209720   0.000387      0.002632    0.057696
+Codex windows [   1.57  100.    288.   1000.  ] 0.642877899321438 0.6569193781667498 range 0.014041478845311817
+Codex windows [ 100.  288. 1000.] 0.6568986864201484 0.6569193781667498 range 2.0691746601464445e-05
+Neon windows [   1.57  100.    288.   1000.  ] 0.7471992035739174 0.7654192800957228 range 0.01822007652180535
+Neon windows [ 100.  288. 1000.] 0.7471992035739174 0.7472312320648747 range 3.20284909572921e-05
+I2 turns -91.6125050531448
+smoothed deviations >=5% 6

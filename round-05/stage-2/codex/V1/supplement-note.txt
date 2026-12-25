@@ -1,0 +1,3 @@
+Added after the first four M4 runs. Secondary numerical check only. No changes to the frozen predictions or counts.
+Thu Dec 24 16:47:56 UTC 2026
+4b0c52e95be4e4e8e910161ef75aa7a5f6d3cc9e259d1a2e98183e41781c2f4a  supplement.py
