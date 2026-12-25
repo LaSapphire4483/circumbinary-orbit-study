@@ -1,0 +1,46 @@
+{
+  "batch": "Batch1_p7_unrenorm_and_ias15_d2",
+  "seal_check": {
+    "seal_path": "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-3/neon/seal_final.txt",
+    "n_verified": 59,
+    "status": "OK"
+  },
+  "d2_audit": {
+    "stage3_d2_p7_exists": true,
+    "stage3_d2_p7_integrator": "whfast_dt_1p25e-4 (verified from run_taskD_11to2.py line 312)",
+    "stage3_b3_p7_ias15_exists": true,
+    "stage3_b3_p7_ias15_n_pts": 501,
+    "stage3_b3_p7_ias15_has_psi": false,
+    "ias15_dense_two_angle_missing": true,
+    "action": "Backfill 1,500-segment IAS15 eps=1e-9 dense dt=0.01 yr two-angle series on [19000, t_end] yr."
+  },
+  "units": {
+    "length": "AU",
+    "time": "yr",
+    "mass": "M_sun",
+    "velocity": "AU/yr",
+    "angle": "rad",
+    "G_ASTRO": 39.47841760435743,
+    "L0_SCALE_AU": 0.2999893524657287,
+    "V0_SCALE_AU_YR": 11.471677996038316
+  },
+  "n_runs": 15,
+  "wall_sec": 521.435267625995,
+  "run_timings_sec": {
+    "p7_whfast_dt2_ref": 176.34748812900216,
+    "p7_ias15_minus1e10": 223.12353308000456,
+    "p7_ias15_plus1e10": 223.20596717000444,
+    "p7_whfast_dt_ref": 125.71654215599847,
+    "p7_whfast_dt2_plus1e10": 175.1180020249958,
+    "p7_ias15_ref": 380.33372869899904,
+    "p7_whfast_dt2_minus1e10": 182.36395410899422,
+    "p7_kepler_ias15_ref": 35.46063178100303,
+    "p7_kepler_ias15_plus1e10": 37.99273974400421,
+    "p7_kepler_ias15_minus1e10": 36.62701478799863,
+    "p7_whfast_dt_plus1e10": 118.12974362999375,
+    "p7_whfast_dt_minus1e10": 118.21893284300313,
+    "p7_kepler_whfast_ref": 55.79959966100432,
+    "p7_kepler_whfast_plus1e10": 55.49483660299302,
+    "p7_kepler_whfast_minus1e10": 54.29113103100099
+  }
+}

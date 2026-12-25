@@ -1,0 +1,81 @@
+{
+  "batch": "Batch2_p7_variational_and_fdsafe_ftle",
+  "method_note": "Exact first-order REBOUND variational equations (Rein & Tamayo 2016) eliminate IEEE-754 catastrophic cancellation discovered in finite-difference delta_0 in {1e-10, 1e-12} renormalization (logged in s4_fd_cancellation_audit.csv). Independently cross-checked against nonlinear neighboring orbits at cancellation-free scales delta_0 in {1e-7, 1e-8}.",
+  "units": {
+    "length": "AU",
+    "time": "yr",
+    "mass": "M_sun",
+    "velocity": "AU/yr",
+    "angle": "rad",
+    "G_ASTRO": 39.47841760435743,
+    "L0_SCALE_AU": 0.2999893524657287,
+    "V0_SCALE_AU_YR": 11.471677996038316
+  },
+  "max_kick_jacobian_err": 0.0,
+  "max_star_var_err": 0.0,
+  "gate_decision": {
+    "kepler_var_max_ftle_full": 0.000649238728969323,
+    "kepler_var_max_ftle_mid_6k_12k": 0.00012100792033321486,
+    "kepler_var_max_ftle_onset_12k_19k": 7.278504960598488e-05,
+    "by_integrator": {
+      "whfast_dt": {
+        "ftle_full_median": 0.0034234941763950956,
+        "ftle_onset_12k_19k_median": 0.002037626719001334,
+        "ftle_unlock_19k_end_median": 0.011405606581273547,
+        "T_lyap_full_yr": 292.0992262510549,
+        "T_lyap_onset_yr": 490.7670235547914,
+        "ratio_vs_kepler_full": 5.273089887644177,
+        "ratio_vs_kepler_onset": 27.995127159105305,
+        "interval_rel_diff": 3.687259448985379e-09,
+        "scale_dir_rel_diff": 9.938675934439459e-05,
+        "A1_pass": true,
+        "A2_pass": true
+      },
+      "whfast_dt2": {
+        "ftle_full_median": 0.0027774683231114395,
+        "ftle_onset_12k_19k_median": 0.0010862570056704812,
+        "ftle_unlock_19k_end_median": 0.009572333242551075,
+        "T_lyap_full_yr": 360.040109793136,
+        "T_lyap_onset_yr": 920.5924516756144,
+        "ratio_vs_kepler_full": 4.278038569141917,
+        "ratio_vs_kepler_onset": 14.924177582495759,
+        "interval_rel_diff": 2.555066967056646e-09,
+        "scale_dir_rel_diff": 0.00017967812521685642,
+        "A1_pass": true,
+        "A2_pass": true
+      },
+      "ias15": {
+        "ftle_full_median": 0.004793621981086999,
+        "ftle_onset_12k_19k_median": 0.002253353334117538,
+        "ftle_unlock_19k_end_median": 0.018575236949522025,
+        "T_lyap_full_yr": 208.6105253909155,
+        "T_lyap_onset_yr": 443.7830431913252,
+        "ratio_vs_kepler_full": 7.383450443101187,
+        "ratio_vs_kepler_onset": 30.959013510547255,
+        "interval_rel_diff": 1.4168721428226475e-08,
+        "scale_dir_rel_diff": 0.0001857325519320321,
+        "A1_pass": true,
+        "A2_pass": true
+      }
+    },
+    "integrator_spread_full_rel": 0.5501309289680547,
+    "integrator_spread_onset_rel": 0.6511316029145757,
+    "ias15_vs_dt2_full_rel": 0.5325926853250001,
+    "fd_safe_ias15_full_median": 0.00317014701479729,
+    "fd_safe_ias15_onset_median": 0.0020450825581418922,
+    "fd_safe_vs_var_ias15_rel": 0.33867396567669494,
+    "A1_all_pass": true,
+    "A2_all_pass": true,
+    "A3_pass": false,
+    "proceed_to_p0_p15": false
+  },
+  "wall_sec": 422.8129057000042,
+  "run_timings_sec": {
+    "var_kepler_ias15": 55.110007652001514,
+    "var_kepler_whfast_dt": 63.95136716799607,
+    "var_whfast_dt": 195.31085181600065,
+    "var_ias15": 356.89753166000446,
+    "var_whfast_dt2": 380.9062954260007,
+    "fd_safe_ias15": 303.62934172899986
+  }
+}

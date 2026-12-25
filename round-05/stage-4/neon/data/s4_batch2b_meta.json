@@ -1,0 +1,20 @@
+{
+  "batch": "Batch2B_convergence_and_exploratory_p0_p15",
+  "units": {
+    "length": "AU",
+    "time": "yr",
+    "mass": "M_sun",
+    "velocity": "AU/yr",
+    "angle": "rad",
+    "G_ASTRO": 39.47841760435743,
+    "L0_SCALE_AU": 0.2999893524657287,
+    "V0_SCALE_AU_YR": 11.471677996038316
+  },
+  "wall_sec": 392.67859821899765,
+  "run_timings_sec": {
+    "p0_whfast_dt_var": 180.26125221899565,
+    "p15_whfast_dt_var": 191.24943317300495,
+    "p7_ias15_shadow_plus1e10": 263.67120107200026,
+    "p7_ias15_eps1e11": 392.6315177220022
+  }
+}

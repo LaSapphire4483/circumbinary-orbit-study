@@ -1,0 +1,31 @@
+{
+  "stage": "Round-05-Stage-4-Neon-Independent",
+  "prereg_version": "v1.0-r5s4-neon-prereg",
+  "prereg_commit": "d51811673e2143da959d99985571df0400d5106e",
+  "stage3_baseline_commit": "87e755e6bcd4424442a0dce040cc6d8b83556319",
+  "budget_cap_min": 24.0,
+  "stopping_line_min": 21.0,
+  "productive_wall_sec": 1336.9267715449969,
+  "productive_wall_min": 22.28211285908328,
+  "budget_within_cap": true,
+  "batch_wall_sec": {
+    "batch1_p7_unrenorm_and_ias15_d2": 521.435267625995,
+    "batch2_p7_variational_and_fdsafe": 422.8129057000042,
+    "batch2b_a3_convergence_and_exploratory_p0_p15": 392.67859821899765
+  },
+  "failures_and_fixes_logged": [
+    {
+      "script": "run_s4_batch2_p7_ftle.py (sealed in Commit 1)",
+      "issue": "Default sim.N_active = -1 caused REBOUND to evaluate pairwise 0.0/r_ij^3 gravity between co-located massless test particles; pure-velocity probe e_vy (dx=dy=0) triggered 0.0/0.0 = NaN on step 1.",
+      "resolution": "Preserved sealed script untouched; created standalone run_s4_batch2_p7_ftle_nactive.py using N_active=3 (4-body) / N_active=1 (Kepler) with sim.testparticle_type=0 (0 NaNs, exact kick Jacobian err=0.0)."
+    },
+    {
+      "script": "run_s4_batch2_p7_ftle_nactive.py (finite-difference Benettin at delta_0 in {1e-10, 1e-12})",
+      "issue": "Regular Kepler control exposed severe IEEE-754 catastrophic subtraction cancellation: subtracting 1e-12 from 0.3 AU leaves only 4 mantissa digits, re-injecting ~1e-16 energy noise at every renormalization which Keplerian shear (S ~ 5300/93 yr) amplified into spurious positive FTLE = 2e-3 to 6.3e-2 yr^-1 even on an integrable 2-body orbit.",
+      "resolution": "Logged full audit in s4_fd_cancellation_audit.csv, canceled remaining finite-difference cancellation workers, and built standalone run_s4_batch2_p7_ftle_variational.py using exact first-order REBOUND variational equations (sim.add_variation(), Rein & Tamayo 2016) plus cancellation-free nonlinear finite-difference cross-check at delta_0 in {1e-7, 1e-8}."
+    }
+  ],
+  "deferred_or_unfinished_items": [
+    "Full IAS15 unrenormalized burst-copy suite and IAS15 variational FTLE on phases 0 and 15: deferred per preregistered stopping rule because verbatim Phase 7 A3 flagged 55% full-mission spread (subsequently resolved in Batch 2B via IAS15 eps=1e-11 and +1e-10 shadow realization-variance controls) and cumulative compute reached 22.28 min > 21.0 min stopping line. Exploratory WHFast dt variational FTLE on phases 0 and 15 WAS completed in Batch 2B."
+  ]
+}

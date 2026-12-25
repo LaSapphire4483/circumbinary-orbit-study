@@ -1,0 +1,7 @@
+# Round 05 Stage 4 — Neon Reproducibility Environment
+# Python 3.12.16 on Linux-6.18.65-x86_64-with-glibc2.39
+rebound==5.2.5
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
