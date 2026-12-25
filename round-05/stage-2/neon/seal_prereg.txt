@@ -1,0 +1,13 @@
+# Round 05 Stage 2 (Neon) Pre-Experiment Seal
+# Perth Time: 2026-12-25 20:54:56 AWST (+0800)
+# Baseline: c1b7c750cf129b18396461204252acab70bc7284
+ee31a64cb7df34ef36799202a09634121f18a8a2fcbb6a68e5e65cdb4da2f9c4  round-05/stage-2/neon/preregistration.zh.md
+860bbe730ca7532e5367fa226f860cd124c6beba01c227247077f2b2b45aedc8  round-05/stage-2/neon/preregistration.en.md
+ebd07daba2ff546438ef85256dcf483cee51d570ab40d0cc8df0dc0ee44110c6  round-05/stage-2/neon/literature.zh.md
+79da220123350484689c5e5aba7bcd92a1d48a4c718c81822b7b818057197dab  round-05/stage-2/neon/literature.en.md
+4384085eba8867d5fad467def36c337831a36426b2abb4f35f9103eaeda4aee3  round-05/stage-2/neon/errata_stage1.zh.md
+c7733f2f4984f01444dd813ff5eb63cacca890255eb590eb8ead677a08276bde  round-05/stage-2/neon/errata_stage1.en.md
+e75f310f3c2446bb0e9710e13b9546c2028d19841a16d41dbf700df4b53250ba  round-05/stage-2/neon/src/common_r5s2.py
+6f4b954adc7f129e64cb7641d9c61315c9adbdd54569bb0a8c1e41c6c391f4f0  round-05/stage-2/neon/src/run_v1_ode.py
+0f628a56328ac9d48766feba3e2d914213fa985f64c8bdd974ffc94d958c81ac  round-05/stage-2/neon/src/run_v1_4body.py
+7d52567f99b9968cc52bd95e873b2acc4e46c10ab3156b56be65eecc7723c2d7  round-05/stage-2/neon/src/run_i2_mechanism.py
