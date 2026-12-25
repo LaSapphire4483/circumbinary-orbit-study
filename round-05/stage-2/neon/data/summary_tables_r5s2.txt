@@ -1,0 +1,88 @@
+Round 05 Stage 2 (Neon Independent) — Summary Tables (v1.0-r5s2-neon-prereg)
+Total Compute Wall Time: 788.9 s (13.15 min / 24.0 min cap)
+
+=== 1. V1 (4.0 AU) 16-Phase Model Comparison ===
+             model        model_role  N_started  N_run  n_unrun  n_ever  n_sust  n_temp  n_pass  n_dis  n_indet  n_common_endpoint  P_sust  P_sust_wilson_lo  P_sust_wilson_hi  P_sust_worst_lo  P_sust_worst_hi  e_final_mean_full16  e_final_mean_common_only  e_final_sm_mean_common_only  agree_vs_M4  n_missed_vs_M4  n_false_vs_M4  n_pair_common_endpoint  paired_mae_common  paired_mae_sm_common  mcnemar_p_vs_M4
+       M0_emp1D_r4           primary         16     16        0      16       0      16       0      0        0                 16  0.0000          0.000000          0.193608           0.0000           0.0000             0.455962                  0.455962                     0.005653           16               0              0                      16           0.233229              0.124536         1.000000
+   M2_emp2D_nonsep           primary         16     16        0      16      16       0       0      0        0                 16  1.0000          0.806392          1.000000           1.0000           1.0000             0.203765                  0.203765                     0.201549            0               0             16                      16           0.026579              0.076551         0.000031
+M1_emp1D_unclamped secondary_control         16     16        0      16       0      16       0      0        0                 16  0.0000          0.000000          0.193608           0.0000           0.0000             0.230315                  0.230315                     0.049348           16               0              0                      16           0.025011              0.080841         1.000000
+        M_quad_ode secondary_control         16     16        0       9       9       0       7      0        0                 16  0.5625          0.331786          0.769013           0.5625           0.5625             0.101227                  0.101227                     0.095814            7               0              9                      16           0.121506              0.086061         0.003906
+   M4_4body_direct     primary_4body         16     16        0      16       0      16       0      0        0                 16  0.0000          0.000000          0.193608           0.0000           0.0000             0.222733                  0.222733                     0.130189           16               0              0                      16           0.000000              0.000000              NaN
+
+=== 2. V1 Convergence Checks (p=0, 7, 15) ===
+ phase_idx        variant       ref_outcome       var_outcome  label_match_raw  label_match_sm  both_common_endpoint  ref_e_final_raw  var_e_final_raw  rel_diff_raw_pct  ref_e_final_sm_unpad  var_e_final_sm_unpad  rel_diff_sm_unpad_pct
+         0     cadence_4x temporary_capture temporary_capture             True            True                  True         0.254352         0.179116         29.579341              0.116010              0.185078              59.536032
+         0   ias15_eps1e9 temporary_capture temporary_capture             True            True                  True         0.254352         0.239179          5.965363              0.116010              0.137027              18.116692
+         0 whfast_dt_half temporary_capture temporary_capture             True            True                  True         0.254352         0.222174         12.650866              0.116010              0.117946               1.669074
+         7     cadence_4x temporary_capture sustained_capture            False           False                  True         0.209388         0.237256         13.308900              0.112437              0.247807             120.395731
+         7 whfast_dt_half temporary_capture temporary_capture             True            True                  True         0.209388         0.236683         13.035319              0.112437              0.156073              38.808922
+        15     cadence_4x temporary_capture temporary_capture             True            True                  True         0.233919         0.190186         18.695758              0.135359              0.147037               8.627281
+        15 whfast_dt_half temporary_capture temporary_capture             True            True                  True         0.233919         0.206239         11.833177              0.135359              0.108504              19.839975
+
+=== 3. I2 Part 1: Exact State Replay at t_win=288 yr ===
+ seed integrator_cfg       C_J_0  C_J_max_rel_drift      a_g  e_free_derot  w_fft_hann  w_unw_ols  w_phasor_fit  psi_span_deg
+Codex     ias15_1e11 1497.896914       1.062567e-15 0.309745      0.239011    0.656912   0.656916      0.656916    243.439635
+Codex      ias15_1e9 1497.896914       1.973339e-15 0.309745      0.239011    0.656912   0.656916      0.656916    243.439635
+Codex  whfast_1p25e4 1497.896914       5.806692e-09 0.309745      0.239011    0.656907   0.656911      0.656911    243.496735
+Codex  whfast_6p25e5 1497.896914       1.451556e-09 0.309745      0.239011    0.656911   0.656915      0.656914    243.384372
+ Neon     ias15_1e11 1498.978457       1.516858e-15 0.309404      0.233693    0.747228   0.747224      0.747223    398.844315
+ Neon      ias15_1e9 1498.978457       2.123601e-15 0.309404      0.233693    0.747228   0.747224      0.747223    398.844314
+ Neon  whfast_1p25e4 1498.978457       5.628617e-09 0.309404      0.233694    0.747223   0.747219      0.747219    398.842615
+ Neon  whfast_6p25e5 1498.978457       1.406904e-09 0.309404      0.233694    0.747227   0.747223      0.747222    398.843922
+
+=== 4. I2 Part 2: Long-Window (100 yr) Rematching ===
+       case_label  converged_long  long_err_ag_rel  long_err_e_vec       C_J_0  a_g_288yr  e_free_288yr  w_fft_288yr  psi_span_288yr_deg
+   Codex_seed_lb0           False         0.000870        0.002032 1502.056701   0.309161      0.223011     0.796775          501.024828
+Midpoint_seed_lb0           False         0.000739        0.010437 1503.359429   0.309202      0.219149     0.782687          494.845541
+    Neon_seed_lb0           False         0.001267        0.001691 1502.554538   0.309813      0.224998     0.788128        20261.205876
+  Neon_seed_lb135            True         0.000009        0.000084 1501.920155   0.309429      0.225000     0.730402          361.418069
+   Neon_seed_lb45            True         0.000002        0.000004 1501.920291   0.309430      0.225008     0.730042          360.480275
+   Neon_seed_lb90           False         0.000287        0.000452 1502.249739   0.309559      0.224874     0.693651          269.759779
+
+=== 5. I2 Part 3A: 3-Radius Bracketing Control ===
+    radius_label      a_b  e_target  short50_res_ag_rel  short50_res_e  w_fft_hann  psi_span_deg  psi_net_cycles
+ref_outer_nonres 0.098400     0.100            0.000007       0.000028    0.709382  41446.295826      114.250858
+ref_outer_nonres 0.098400     0.125            0.000014       0.000035    0.715206  37347.149950     -101.467880
+ref_outer_nonres 0.098400     0.150            0.000004       0.000002    0.721861  92262.981478     -255.585056
+ref_outer_nonres 0.098400     0.175            0.000024       0.000008    0.729208 122957.374372     -341.508966
+ref_outer_nonres 0.098400     0.200            0.000018       0.000005    0.735506 117444.719848     -326.054195
+ref_outer_nonres 0.098400     0.225            0.047640       0.044692    0.582314 554895.506473    -1541.376407
+    target_11to2 0.099606     0.100            0.000003       0.000001    0.724720 134077.537944      371.670168
+    target_11to2 0.099606     0.125            0.000008       0.000010    0.730547  57444.486410      157.227742
+    target_11to2 0.099606     0.150            0.000010       0.000004    0.733270   4243.926166       10.968250
+    target_11to2 0.099606     0.175            0.000025       0.000032    0.727112    199.022970        0.022305
+    target_11to2 0.099606     0.200            0.000013       0.000049    0.711897    250.813963        0.175204
+    target_11to2 0.099606     0.225            0.000014       0.000005    0.747226    398.374361       -0.065039
+ref_inner_nonres 0.100800     0.100            0.000007       0.000003    0.739701 224813.612736      623.907998
+ref_inner_nonres 0.100800     0.125            0.000001       0.000011    0.744819 141087.198067      391.457673
+ref_inner_nonres 0.100800     0.150            0.000011       0.000015    0.750735 111534.702867      309.383026
+ref_inner_nonres 0.100800     0.175            0.000007       0.000020    0.756441 115808.821501      321.348260
+ref_inner_nonres 0.100800     0.200            0.000006       0.001192    0.761756 121134.876019      336.244427
+ref_inner_nonres 0.100800     0.225            0.012754       0.011761    0.683515    268.998017       -0.037405
+
+=== 6. I2 Part 3B: 4-Phase psi_0 Sweep ===
+    radius_label  e_target  lambda_b0_deg       C_J_0  w_fft_hann  psi_span_deg
+ref_outer_nonres     0.175            0.0 1540.434479    0.729208 122957.374372
+ref_outer_nonres     0.175           45.0 1540.386401    0.729315 122579.465868
+ref_outer_nonres     0.175           90.0 1540.398013    0.729235 123078.484400
+ref_outer_nonres     0.175          135.0 1540.413272    0.729257 122851.387476
+    target_11to2     0.175            0.0 1515.024627    0.727112    199.022970
+    target_11to2     0.175           45.0 1515.037227    0.736987    364.106692
+    target_11to2     0.175           90.0 1515.059738    0.747956  12811.334237
+    target_11to2     0.175          135.0 1515.046711    0.739318    391.419258
+ref_inner_nonres     0.175            0.0 1490.710480    0.756441 115808.821501
+ref_inner_nonres     0.175           45.0 1490.693732    0.756457 115785.896590
+ref_inner_nonres     0.175           90.0 1490.670584    0.756507 116016.017739
+ref_inner_nonres     0.175          135.0 1490.682818    0.756498 116066.375020
+ref_outer_nonres     0.200            0.0 1532.925618    0.735506 117444.719848
+ref_outer_nonres     0.200           45.0 1532.842081    0.735626 117031.218233
+ref_outer_nonres     0.200           90.0 1532.877751    0.735445 117939.998491
+ref_outer_nonres     0.200          135.0 1532.950975    0.735353 118214.928275
+    target_11to2     0.200            0.0 1507.637740    0.711897    250.813963
+    target_11to2     0.200           45.0 1507.597793    0.741657    388.609159
+    target_11to2     0.200           90.0 1507.700419    0.769593  15616.623019
+    target_11to2     0.200          135.0 1507.807513    0.746357    410.494005
+ref_inner_nonres     0.200            0.0 1483.416764    0.761756 121134.876019
+ref_inner_nonres     0.200           45.0 1483.050314    0.762321 123534.413116
+ref_inner_nonres     0.200           90.0 1483.018038    0.762371 123782.689538
+ref_inner_nonres     0.200          135.0 1482.942800    0.762528 124615.257328

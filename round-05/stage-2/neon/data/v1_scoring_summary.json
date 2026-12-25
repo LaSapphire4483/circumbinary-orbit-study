@@ -1,0 +1,215 @@
+{
+  "prereg_version": "v1.0-r5s2-neon-prereg",
+  "prior_publicity_disclosure": "Original P-R5-5 was published in Stage 1 commit c137fef prior to Stage 2; V1 (4.0 AU) was never executed prior to Stage 2.",
+  "original_P_R5_5": {
+    "P_R5_5a_M0_sust": {
+      "verdict": "Pass",
+      "n_sust": 0,
+      "P_sust": 0.0,
+      "worst_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    "P_R5_5b_M2_vs_M4_P_sust": {
+      "verdict": "Falsified",
+      "M2_n_sust": 16,
+      "M4_n_sust": 0,
+      "abs_diff_P_sust": 1.0,
+      "M2_wilson_95": [
+        0.8063923194655637,
+        1.0
+      ],
+      "M4_wilson_95": [
+        0.0,
+        0.1936076805344365
+      ],
+      "wilson_overlap": false
+    },
+    "P_R5_5c_M2_vs_M4_e_final_full16": {
+      "verdict": "Pass",
+      "M2_n_common_endpoint": 16,
+      "M4_n_common_endpoint": 16,
+      "M2_e_final_full16": 0.20376490187062085,
+      "M4_e_final_full16": 0.2227332730706854,
+      "abs_diff_full16": 0.01896837120006456,
+      "common_subset_M2_mean": 0.20376490187062085,
+      "common_subset_M4_mean": 0.2227332730706854
+    }
+  },
+  "additional_Stage2_criteria": {
+    "paired_details": {
+      "M0_emp1D_r4": {
+        "agree_n": 16,
+        "missed_capture_ids": [],
+        "false_capture_ids": [],
+        "n_pair_common_endpoint": 16,
+        "paired_mae_common_endpoint": 0.23322873200745137,
+        "paired_mae_sm_common_endpoint": 0.12453637841925963,
+        "mcnemar_p": 1.0
+      },
+      "M2_emp2D_nonsep": {
+        "agree_n": 0,
+        "missed_capture_ids": [],
+        "false_capture_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "n_pair_common_endpoint": 16,
+        "paired_mae_common_endpoint": 0.02657852701579675,
+        "paired_mae_sm_common_endpoint": 0.07655100206253758,
+        "mcnemar_p": 3.0517578125e-05
+      },
+      "M1_emp1D_unclamped": {
+        "agree_n": 16,
+        "missed_capture_ids": [],
+        "false_capture_ids": [],
+        "n_pair_common_endpoint": 16,
+        "paired_mae_common_endpoint": 0.025010620102375036,
+        "paired_mae_sm_common_endpoint": 0.08084102639921242,
+        "mcnemar_p": 1.0
+      },
+      "M_quad_ode": {
+        "agree_n": 7,
+        "missed_capture_ids": [],
+        "false_capture_ids": [
+          1,
+          3,
+          4,
+          6,
+          8,
+          11,
+          12,
+          13,
+          15
+        ],
+        "n_pair_common_endpoint": 16,
+        "paired_mae_common_endpoint": 0.12150605633606393,
+        "paired_mae_sm_common_endpoint": 0.08606086332729893,
+        "mcnemar_p": 0.00390625
+      }
+    },
+    "convergence_checks": [
+      {
+        "phase_idx": 0,
+        "variant": "cadence_4x",
+        "ref_outcome": "temporary_capture",
+        "var_outcome": "temporary_capture",
+        "label_match_raw": true,
+        "label_match_sm": true,
+        "both_common_endpoint": true,
+        "ref_e_final_raw": 0.2543521446404287,
+        "var_e_final_raw": 0.17911645719546554,
+        "rel_diff_raw_pct": 29.579340701578115,
+        "ref_e_final_sm_unpad": 0.11601001164718498,
+        "var_e_final_sm_unpad": 0.1850777691043282,
+        "rel_diff_sm_unpad_pct": 59.536031827317856
+      },
+      {
+        "phase_idx": 0,
+        "variant": "ias15_eps1e9",
+        "ref_outcome": "temporary_capture",
+        "var_outcome": "temporary_capture",
+        "label_match_raw": true,
+        "label_match_sm": true,
+        "both_common_endpoint": true,
+        "ref_e_final_raw": 0.2543521446404287,
+        "var_e_final_raw": 0.23917911470893846,
+        "rel_diff_raw_pct": 5.965363473911331,
+        "ref_e_final_sm_unpad": 0.11601001164718498,
+        "var_e_final_sm_unpad": 0.13702718764523905,
+        "rel_diff_sm_unpad_pct": 18.116691567941977
+      },
+      {
+        "phase_idx": 0,
+        "variant": "whfast_dt_half",
+        "ref_outcome": "temporary_capture",
+        "var_outcome": "temporary_capture",
+        "label_match_raw": true,
+        "label_match_sm": true,
+        "both_common_endpoint": true,
+        "ref_e_final_raw": 0.2543521446404287,
+        "var_e_final_raw": 0.22217439611822626,
+        "rel_diff_raw_pct": 12.65086581742463,
+        "ref_e_final_sm_unpad": 0.11601001164718498,
+        "var_e_final_sm_unpad": 0.11794630468787162,
+        "rel_diff_sm_unpad_pct": 1.6690740852396295
+      },
+      {
+        "phase_idx": 7,
+        "variant": "cadence_4x",
+        "ref_outcome": "temporary_capture",
+        "var_outcome": "sustained_capture",
+        "label_match_raw": false,
+        "label_match_sm": false,
+        "both_common_endpoint": true,
+        "ref_e_final_raw": 0.20938845352930724,
+        "var_e_final_raw": 0.237255753833369,
+        "rel_diff_raw_pct": 13.30890019690665,
+        "ref_e_final_sm_unpad": 0.1124370935062122,
+        "var_e_final_sm_unpad": 0.24780655456055498,
+        "rel_diff_sm_unpad_pct": 120.3957313667696
+      },
+      {
+        "phase_idx": 7,
+        "variant": "whfast_dt_half",
+        "ref_outcome": "temporary_capture",
+        "var_outcome": "temporary_capture",
+        "label_match_raw": true,
+        "label_match_sm": true,
+        "both_common_endpoint": true,
+        "ref_e_final_raw": 0.20938845352930724,
+        "var_e_final_raw": 0.23668290614167983,
+        "rel_diff_raw_pct": 13.035318878532287,
+        "ref_e_final_sm_unpad": 0.1124370935062122,
+        "var_e_final_sm_unpad": 0.15607271696234576,
+        "rel_diff_sm_unpad_pct": 38.80892158931756
+      },
+      {
+        "phase_idx": 15,
+        "variant": "cadence_4x",
+        "ref_outcome": "temporary_capture",
+        "var_outcome": "temporary_capture",
+        "label_match_raw": true,
+        "label_match_sm": true,
+        "both_common_endpoint": true,
+        "ref_e_final_raw": 0.23391949836159664,
+        "var_e_final_raw": 0.19018647601801003,
+        "rel_diff_raw_pct": 18.695757578952815,
+        "ref_e_final_sm_unpad": 0.13535946567505608,
+        "var_e_final_sm_unpad": 0.14703730743846516,
+        "rel_diff_sm_unpad_pct": 8.627281221280015
+      },
+      {
+        "phase_idx": 15,
+        "variant": "whfast_dt_half",
+        "ref_outcome": "temporary_capture",
+        "var_outcome": "temporary_capture",
+        "label_match_raw": true,
+        "label_match_sm": true,
+        "both_common_endpoint": true,
+        "ref_e_final_raw": 0.23391949836159664,
+        "var_e_final_raw": 0.20623938990680635,
+        "rel_diff_raw_pct": 11.833177075303883,
+        "ref_e_final_sm_unpad": 0.13535946567505608,
+        "var_e_final_sm_unpad": 0.10850418144398213,
+        "rel_diff_sm_unpad_pct": 19.839975059847486
+      }
+    ],
+    "statistical_disclaimer": "Neither overlapping 95% Wilson intervals nor a large McNemar p-value demonstrates model equivalence."
+  }
+}

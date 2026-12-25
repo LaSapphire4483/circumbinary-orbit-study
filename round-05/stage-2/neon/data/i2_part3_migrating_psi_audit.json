@@ -1,0 +1,24 @@
+{
+  "system": "I2_aout4p3_A6_e050",
+  "phase_idx": 0,
+  "integrator": "ias15_eps1e9",
+  "t_full_span_yr": [
+    0.0,
+    8000.0
+  ],
+  "t_zoom_span_yr": [
+    2800.0,
+    3100.0
+  ],
+  "a_b_zoom_start": 0.0996215876882682,
+  "a_b_zoom_end": 0.09958537251931537,
+  "e_zoom_start": 0.00535664981027047,
+  "e_zoom_end": 0.0336689307267141,
+  "e_at_8000yr": 0.11543553568383026,
+  "theta_zoom_span_deg": 332820.36205228546,
+  "psi_zoom_total_span_deg": 46588.30874825818,
+  "psi_zoom_net_cycles": -91.6125050531448,
+  "min_50yr_psi_span_deg": 2998.170428089412,
+  "min_50yr_psi_t_center_yr": 2994.9799999998227,
+  "wall_sec": 59.447612032003235
+}
