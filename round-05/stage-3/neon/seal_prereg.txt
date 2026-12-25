@@ -1,0 +1,11 @@
+# Round 05 Stage 3 (Neon) Pre-Experiment Seal
+# Perth Time: 2026-12-25 21:42:23 AWST (+0800)
+# Baseline: 1f7931ede54d0733a30119cff8d757476959a58a
+861fcb204625c6a5db4442702e67af79a3392665591aa8ffc199607ccf99eb4b  round-05/stage-3/neon/preregistration.zh.md
+23047274c09fc038aaba9db2cd943a176ac14e1af87b121e9eb4ea511c554491  round-05/stage-3/neon/preregistration.en.md
+29a18fa5a528bb695614d177483e0ff84f316c50f22e278542912a10e6f85b40  round-05/stage-3/neon/literature.zh.md
+6ac7f70e5cc611a6c5a837b77738eaa9872588fc79b6e2a131912142b2d35fb0  round-05/stage-3/neon/literature.en.md
+70948bc45fa0016ce8b0fde84f8901e101ea0f1c63e0aac19a1744a1b23b7fd9  round-05/stage-3/neon/src/run_taskA_rescore.py
+dacafcfaee12dd314f7bd1cbe2b66bc4fcb54317ff75bacb7479d55515a3d8fa  round-05/stage-3/neon/src/run_taskB_numerical.py
+20c4e9d67588914b3a82056b1e7607e89255417af0a17963c0abd02b1213abc8  round-05/stage-3/neon/src/run_taskC_spike.py
+1e958f68e3f69c158806dc30e10da5f8202d6276a3b164227ef128720acff49b  round-05/stage-3/neon/src/run_taskD_11to2.py
