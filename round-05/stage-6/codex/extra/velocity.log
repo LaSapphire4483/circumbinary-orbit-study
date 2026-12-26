@@ -1,0 +1,14 @@
+extra/completion         canonical  kinematic    max_dv
+arm                                   
+direct         12         12  0.000000
+half           10         10  0.060915
+off             0          0  0.099963
+sham           11         11  0.097139
+mismatches 0 max timing difference 15.496846586149331
+extra/cadence         canonical  kinematic    max_dv
+arm                                   
+direct         12         12  0.000000
+half           10         10  0.047730
+off             0          0  0.265450
+sham           11         11  0.089346
+mismatches 0 max timing difference 0.0

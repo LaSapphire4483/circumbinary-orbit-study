@@ -1,0 +1,49 @@
+coarse 32000 4 ok 270
+baseline maximum component error 0.0
+coarse 64000 4 domain_or_midpoint_110 242
+baseline maximum component error nan
+fine 32000 4 domain_or_midpoint_111 246
+baseline maximum component error nan
+fine 64000 4 domain_or_midpoint_106 188
+baseline maximum component error 0.0
+                       raw                            smooth                       final_e                
+                       min           max count           min           max count       min       max count
+arm    n                                                                                                  
+direct 32000  21075.711357  21540.616755     6  21067.962934  21548.365178     6  0.176272  0.247024     6
+       64000  21013.723971  21494.126215     6  21021.472394  21486.377792     6  0.202013  0.264487     6
+half   32000  21354.654596  21556.113601     5  21362.403019  21548.365178     5  0.190793  0.271528     6
+       64000  21401.145135  21850.553686     5  21408.893559  21858.302110     5  0.199018  0.259184     6
+off    32000           NaN           NaN     0           NaN           NaN     0  0.212466  0.263980     6
+       64000           NaN           NaN     0           NaN           NaN     0  0.212541  0.294659     6
+sham   32000  21168.692437  21602.604141     5  21160.944013  21610.352564     5  0.195289  0.232776     6
+       64000  21277.170363  21401.145135     6  21269.421939  21408.893559     6  0.175200  0.225170     6
+raw
+arm                         direct     half  off     sham
+seed   n     stride sign                                 
+coarse 32000 4      minus  21091.2  21447.6  NaN  21308.2
+                    plus   21525.1  21354.7  NaN      NaN
+                    ref    21075.7  21478.6  NaN  21168.7
+       64000 4      minus  21416.6  21618.1  NaN  21308.2
+                    plus   21323.7  21850.6  NaN  21354.7
+                    ref    21494.1  21416.6  NaN  21323.7
+fine   32000 4      minus  21416.6      NaN  NaN  21432.1
+                    plus   21540.6  21556.1  NaN  21602.6
+                    ref    21354.7  21385.6  NaN  21509.6
+       64000 4      minus  21463.1      NaN  NaN  21401.1
+                    plus   21013.7  21556.1  NaN  21277.2
+                    ref    21060.2  21401.1  NaN  21323.7
+smooth
+arm                         direct     half  off     sham
+seed   n     stride sign                                 
+coarse 32000 4      minus  21099.0  21455.4  NaN  21315.9
+                    plus   21517.4  21362.4  NaN      NaN
+                    ref    21068.0  21486.4  NaN  21160.9
+       64000 4      minus  21408.9  21625.8  NaN  21300.4
+                    plus   21315.9  21858.3  NaN  21362.4
+                    ref    21486.4  21408.9  NaN  21315.9
+fine   32000 4      minus  21408.9      NaN  NaN  21424.4
+                    plus   21548.4  21548.4  NaN  21610.4
+                    ref    21346.9  21377.9  NaN  21517.4
+       64000 4      minus  21455.4      NaN  NaN  21408.9
+                    plus   21021.5  21563.9  NaN  21269.4
+                    ref    21052.5  21408.9  NaN  21331.4

@@ -1,0 +1,238 @@
+[
+  {
+    "url": "https://api.crossref.org/works/10.1093/mnras/stt1438",
+    "utc": "2026-12-26T08:05:17.670108+00:00",
+    "papers": [
+      {
+        "title": [
+          "New developments for modern celestial mechanics – I. General coplanar three-body systems. Application to exoplanets"
+        ],
+        "DOI": "10.1093/mnras/stt1438",
+        "issued": {
+          "date-parts": [
+            [
+              2013,
+              9,
+              4
+            ]
+          ]
+        },
+        "author": [
+          {
+            "given": "Rosemary A.",
+            "family": "Mardling",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "update-to": null,
+        "relation": {},
+        "volume": "435",
+        "journal-issue": {
+          "issue": "3",
+          "published-online": {
+            "date-parts": [
+              [
+                2013,
+                9,
+                4
+              ]
+            ]
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2013,
+                11,
+                1
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=3&query.bibliographic=binary%20evection%20resonance%20capture%20circumbinary%20migration%20external%20companion",
+    "utc": "2026-12-26T08:05:19.191421+00:00",
+    "papers": [
+      {
+        "title": [
+          "Disruption of planetary orbits through evection resonance with an external companion: circumbinary planets and multiplanet systems"
+        ],
+        "DOI": "10.1093/mnras/stw890",
+        "issued": {
+          "date-parts": [
+            [
+              2016,
+              4,
+              15
+            ]
+          ]
+        },
+        "author": [
+          {
+            "given": "Wenrui",
+            "family": "Xu",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Dong",
+            "family": "Lai",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "update-to": null,
+        "relation": null,
+        "volume": "459",
+        "journal-issue": {
+          "issue": "3",
+          "published-online": {
+            "date-parts": [
+              [
+                2016,
+                5,
+                4
+              ]
+            ]
+          },
+          "published-print": {
+            "date-parts": [
+              [
+                2016,
+                7,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "title": [
+          "Secular dynamics of multiplanetary circumbinary systems: stationary solutions and binary-planet secular resonance"
+        ],
+        "DOI": "10.1007/s10569-017-9809-1",
+        "issued": {
+          "date-parts": [
+            [
+              2018,
+              1
+            ]
+          ]
+        },
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-1713-6660",
+            "authenticated-orcid": false,
+            "given": "Eduardo",
+            "family": "Andrade-Ines",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Philippe",
+            "family": "Robutel",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "update-to": null,
+        "relation": null,
+        "volume": "130",
+        "journal-issue": {
+          "issue": "1",
+          "published-print": {
+            "date-parts": [
+              [
+                2018,
+                1
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "title": [
+          "Dynamical influence of a wide binary companion on giant planet migration"
+        ],
+        "DOI": "10.5194/epsc2020-372",
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              2
+            ]
+          ]
+        },
+        "author": [
+          {
+            "given": "Arnaud",
+            "family": "Roisin",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Anne-Sophie",
+            "family": "Libert",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "update-to": null,
+        "relation": null,
+        "volume": null,
+        "journal-issue": null
+      }
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=3&query.bibliographic=Sutherland%20Kratter%20circumbinary%20mean%20motion%20resonance%20overlap",
+    "utc": "2026-12-26T08:05:25.812034+00:00",
+    "error": "The read operation timed out"
+  }
+]

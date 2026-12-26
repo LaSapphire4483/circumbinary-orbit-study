@@ -1,0 +1,16 @@
+fine 32000 4 1260 9.13
+coarse 32000 4 1260 11.19
+coarse 64000 4 1260 14.24
+fine 64000 4 1260 19.08
+fine 32000 4 1350 32.97
+coarse 32000 4 1350 44.86
+coarse 64000 4 1350 57.58
+fine 32000 4 1440 60.06
+coarse 32000 4 1440 72.97
+done fine 32000 4 domain_or_midpoint_111 246 [2.99990068e-16] 74.77
+fine 64000 4 1350 78.03
+done coarse 32000 4 ok 270 [2.99990068e-16] 93.08
+coarse 64000 4 1440 98.65
+done coarse 64000 4 domain_or_midpoint_110 242 [2.99985731e-16] 111.39
+done fine 64000 4 domain_or_midpoint_106 188 [2.99998741e-16] 112.39
+['ok', 'domain_or_midpoint_110', 'domain_or_midpoint_111', 'domain_or_midpoint_106']

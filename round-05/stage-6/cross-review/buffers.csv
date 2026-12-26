@@ -1,0 +1,17 @@
+pair,buffer,eligible,hit,three,five
+ias15_minus1e10,0.0,233,6,1,1
+ias15_minus1e10,15.5,232,5,0,0
+ias15_minus1e10,50.0,230,3,0,0
+ias15_minus1e10,100.0,227,1,0,0
+ias15_plus1e10,0.0,237,48,22,22
+ias15_plus1e10,15.5,236,47,21,21
+ias15_plus1e10,50.0,234,45,19,19
+ias15_plus1e10,100.0,231,42,16,16
+whfast_dt_minus1e10,0.0,231,12,1,0
+whfast_dt_minus1e10,15.5,230,11,0,0
+whfast_dt_minus1e10,50.0,228,9,0,0
+whfast_dt_minus1e10,100.0,225,7,0,0
+whfast_dt_plus1e10,0.0,231,127,40,35
+whfast_dt_plus1e10,15.5,230,127,40,35
+whfast_dt_plus1e10,50.0,228,127,40,35
+whfast_dt_plus1e10,100.0,225,126,40,35
