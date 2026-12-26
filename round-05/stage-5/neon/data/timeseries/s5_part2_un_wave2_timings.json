@@ -1,0 +1,10 @@
+{
+  "timings": {
+    "un_p7_whfast_dt_plus1e10": 142.48407358400436,
+    "un_p7_whfast_dt_ref": 142.76361567099957,
+    "un_p7_static_ias15_minus1e10": 229.35441123400233,
+    "un_p7_static_ias15_plus1e10": 230.56875256900094,
+    "un_p7_whfast_dt_minus1e10": 139.1875914179982
+  },
+  "wall_sec": 281.7318366679974
+}
