@@ -1,0 +1,6 @@
+4360934d9140d82c1ad4d0a460a0c024571922800db423ac63d0a8a18652d942  round-05/stage-7/neon/preregistration_p1_1a1b.zh.md
+271e72f4175af036954341e89dc8d479b9d991a81c59fc836b8b5caff2d68504  round-05/stage-7/neon/preregistration_p1_1a1b.en.md
+5515ab53f9ea3be59f458ec431f3f6576ac5e0cfca8a501ceaaf20ccd5f14bd3  round-05/stage-7/neon/src/hansen_coeffs_v2.h
+6687a064ae946fd5444c5cc2c8fd955f13f9186558d35900b0112fdfa8ce5277  round-05/stage-7/neon/src/canonical_s7.c
+81046c68c38448a5a498a4eb7292e55b59db9277e44558adcc9026ab87b91a2d  round-05/stage-7/neon/src/run_s7_p1a_late_unlock.py
+e9c391f80389398aa2b85850f9b0be8c2c4da075b68061409bf463fd45177594  round-05/stage-7/neon/src/run_s7_p1b_whfast_steps.py
