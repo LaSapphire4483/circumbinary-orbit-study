@@ -1,0 +1,35 @@
+{
+  "n_total_runs": 126,
+  "strength_monotonicity": {
+    "p01": {
+      "n_weights": 11,
+      "spearman_rho_tol12": -0.36324238699864525,
+      "spearman_p_tol12": 0.272196213274499,
+      "spearman_rho_tol13": -0.3770364016947964,
+      "spearman_p_tol13": 0.25302104551317495,
+      "n_inversions_ge300yr_tol12": 2,
+      "n_inversions_ge300yr_tol13": 2,
+      "max_tol_spread_drtl": 511.39593734298614
+    },
+    "p06": {
+      "n_weights": 10,
+      "spearman_rho_tol12": -0.8719674296463189,
+      "spearman_p_tol12": 0.0010044418544527152,
+      "spearman_rho_tol13": -0.8160123484559988,
+      "spearman_p_tol13": 0.0039891443952871685,
+      "n_inversions_ge300yr_tol12": 1,
+      "n_inversions_ge300yr_tol13": 1,
+      "max_tol_spread_drtl": 1146.7666473751815
+    },
+    "p09": {
+      "n_weights": 10,
+      "spearman_rho_tol12": -0.9999999999999999,
+      "spearman_p_tol12": 6.64689742203186e-64,
+      "spearman_rho_tol13": -0.996965091635306,
+      "spearman_p_tol13": 3.698093220209441e-10,
+      "n_inversions_ge300yr_tol12": 0,
+      "n_inversions_ge300yr_tol13": 0,
+      "max_tol_spread_drtl": 170.46531244766447
+    }
+  }
+}

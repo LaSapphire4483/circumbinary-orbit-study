@@ -1,0 +1,266 @@
+[
+  {
+    "phase": 1,
+    "arm": "base",
+    "hann_t_unlock": 20974.981854355516,
+    "e_max_dense": 0.3360464176757446,
+    "guard_hits": 0,
+    "chirikov_S_10_11_med": 0.25449901209954584,
+    "chirikov_S_10_11_max": 0.9099140038474053,
+    "chirikov_S_11_12_med": 0.1511708587310232,
+    "chirikov_S_11_12_max": 0.6316027628918913,
+    "harmonics": {
+      "k10": {
+        "median_half_width_da_over_a": 0.009856905086011615,
+        "max_half_width_da_over_a": 0.031187330525894882,
+        "min_abs_a_minus_ares_au": 0.01523125756049104,
+        "residence_yr_within_1width": 0.0,
+        "residence_yr_within_2width": 0.0,
+        "nu_min_rad_yr": -52.19492747371646,
+        "nu_max_rad_yr": -42.12752696257954,
+        "n_nu_zero_crossings": 0
+      },
+      "k11": {
+        "median_half_width_da_over_a": 0.005703856283108878,
+        "max_half_width_da_over_a": 0.02106553902008739,
+        "min_abs_a_minus_ares_au": 3.415120826577578e-06,
+        "residence_yr_within_1width": 650.8675566183464,
+        "residence_yr_within_2width": 1875.1184369242835,
+        "nu_min_rad_yr": -15.845682537658433,
+        "nu_max_rad_yr": -4.981899878545363,
+        "n_nu_zero_crossings": 0
+      },
+      "k12": {
+        "median_half_width_da_over_a": 0.003272206031714166,
+        "max_half_width_da_over_a": 0.014120643485058567,
+        "min_abs_a_minus_ares_au": 1.2419113451345165e-05,
+        "residence_yr_within_1width": 216.95585220611545,
+        "residence_yr_within_2width": 325.4337783091732,
+        "nu_min_rad_yr": 20.50391332410254,
+        "nu_max_rad_yr": 32.14750750376555,
+        "n_nu_zero_crossings": 0
+      }
+    },
+    "wall_sec": 15.05521867898642
+  },
+  {
+    "phase": 1,
+    "arm": "w11_0000",
+    "hann_t_unlock": NaN,
+    "e_max_dense": 0.36812010183563715,
+    "guard_hits": 0,
+    "chirikov_S_10_11_med": 0.43422607601963636,
+    "chirikov_S_10_11_max": 1.7937993670107129,
+    "chirikov_S_11_12_med": 0.2752608060375077,
+    "chirikov_S_11_12_max": 1.3546942310055505,
+    "harmonics": {
+      "k10": {
+        "median_half_width_da_over_a": 0.016363904621440883,
+        "max_half_width_da_over_a": 0.057408877932178665,
+        "min_abs_a_minus_ares_au": 0.012626482601159394,
+        "residence_yr_within_1width": 0.0,
+        "residence_yr_within_2width": 0.0,
+        "nu_min_rad_yr": -52.0029829614578,
+        "nu_max_rad_yr": -42.435214222764046,
+        "n_nu_zero_crossings": 0
+      },
+      "k11": {
+        "median_half_width_da_over_a": 0.010090848308456225,
+        "max_half_width_da_over_a": 0.042196431677897384,
+        "min_abs_a_minus_ares_au": 0.0001528130575997877,
+        "residence_yr_within_1width": 1363.7224995812971,
+        "residence_yr_within_2width": 2990.891391127163,
+        "nu_min_rad_yr": -15.534428937894376,
+        "nu_max_rad_yr": -5.280247396970935,
+        "n_nu_zero_crossings": 0
+      },
+      "k12": {
+        "median_half_width_da_over_a": 0.006178513016650935,
+        "max_half_width_da_over_a": 0.030777582743185306,
+        "min_abs_a_minus_ares_au": 7.302653315227614e-05,
+        "residence_yr_within_1width": 185.96215903381324,
+        "residence_yr_within_2width": 495.89909075683534,
+        "nu_min_rad_yr": 20.92205346266448,
+        "nu_max_rad_yr": 31.874719428822175,
+        "n_nu_zero_crossings": 0
+      }
+    },
+    "wall_sec": 62.33029640399036
+  },
+  {
+    "phase": 6,
+    "arm": "base",
+    "hann_t_unlock": 20525.573303357138,
+    "e_max_dense": 0.3578790059333173,
+    "guard_hits": 0,
+    "chirikov_S_10_11_med": 0.31061500968142275,
+    "chirikov_S_10_11_max": 0.9733454432902308,
+    "chirikov_S_11_12_med": 0.1890311118435733,
+    "chirikov_S_11_12_max": 0.6812475550668221,
+    "harmonics": {
+      "k10": {
+        "median_half_width_da_over_a": 0.011772224373825997,
+        "max_half_width_da_over_a": 0.03391192125932742,
+        "min_abs_a_minus_ares_au": 0.015522922997126432,
+        "residence_yr_within_1width": 0.0,
+        "residence_yr_within_2width": 0.0,
+        "nu_min_rad_yr": -53.56778064323123,
+        "nu_max_rad_yr": -41.93991076013853,
+        "n_nu_zero_crossings": 0
+      },
+      "k11": {
+        "median_half_width_da_over_a": 0.006969545558403933,
+        "max_half_width_da_over_a": 0.0230966216682472,
+        "min_abs_a_minus_ares_au": 6.623271564376587e-05,
+        "residence_yr_within_1width": 635.3707100321952,
+        "residence_yr_within_2width": 1487.697272270506,
+        "nu_min_rad_yr": -17.34292440844817,
+        "nu_max_rad_yr": -4.713550102537511,
+        "n_nu_zero_crossings": 0
+      },
+      "k12": {
+        "median_half_width_da_over_a": 0.004096048695913528,
+        "max_half_width_da_over_a": 0.015610977144809236,
+        "min_abs_a_minus_ares_au": 7.582500834879546e-05,
+        "residence_yr_within_1width": 278.94323855071985,
+        "residence_yr_within_2width": 526.8927839291375,
+        "nu_min_rad_yr": 18.888661378099812,
+        "nu_max_rad_yr": 32.48459242043222,
+        "n_nu_zero_crossings": 0
+      }
+    },
+    "wall_sec": 14.796986642002594
+  },
+  {
+    "phase": 6,
+    "arm": "w11_0000",
+    "hann_t_unlock": NaN,
+    "e_max_dense": 0.36619748617926157,
+    "guard_hits": 0,
+    "chirikov_S_10_11_med": 0.4443257502718463,
+    "chirikov_S_10_11_max": 1.579783325639756,
+    "chirikov_S_11_12_med": 0.28245298039175604,
+    "chirikov_S_11_12_max": 1.174236747349513,
+    "harmonics": {
+      "k10": {
+        "median_half_width_da_over_a": 0.016724234687058283,
+        "max_half_width_da_over_a": 0.05152629929502867,
+        "min_abs_a_minus_ares_au": 0.013311730305657465,
+        "residence_yr_within_1width": 0.0,
+        "residence_yr_within_2width": 0.0,
+        "nu_min_rad_yr": -52.03589721410518,
+        "nu_max_rad_yr": -42.053708886153316,
+        "n_nu_zero_crossings": 0
+      },
+      "k11": {
+        "median_half_width_da_over_a": 0.01035233674452216,
+        "max_half_width_da_over_a": 0.0372735676736171,
+        "min_abs_a_minus_ares_au": 9.30633184981211e-05,
+        "residence_yr_within_1width": 1317.231959822844,
+        "residence_yr_within_2width": 3006.388237713314,
+        "nu_min_rad_yr": -15.687247826875051,
+        "nu_max_rad_yr": -4.800261332006357,
+        "n_nu_zero_crossings": 0
+      },
+      "k12": {
+        "median_half_width_da_over_a": 0.006359998799214564,
+        "max_half_width_da_over_a": 0.026757212048501205,
+        "min_abs_a_minus_ares_au": 9.078217558328161e-05,
+        "residence_yr_within_1width": 216.95585220611545,
+        "residence_yr_within_2width": 418.4148578260798,
+        "nu_min_rad_yr": 20.73505607071749,
+        "nu_max_rad_yr": 32.44307301341436,
+        "n_nu_zero_crossings": 0
+      }
+    },
+    "wall_sec": 60.55019419400196
+  },
+  {
+    "phase": 9,
+    "arm": "base",
+    "hann_t_unlock": 21439.887251940054,
+    "e_max_dense": 0.32756759913648303,
+    "guard_hits": 0,
+    "chirikov_S_10_11_med": 0.24873789504120608,
+    "chirikov_S_10_11_max": 1.0520901952309811,
+    "chirikov_S_11_12_med": 0.147337628923216,
+    "chirikov_S_11_12_max": 0.7434965378649416,
+    "harmonics": {
+      "k10": {
+        "median_half_width_da_over_a": 0.009651858346124087,
+        "max_half_width_da_over_a": 0.03569879691975439,
+        "min_abs_a_minus_ares_au": 0.01562095069476549,
+        "residence_yr_within_1width": 0.0,
+        "residence_yr_within_2width": 0.0,
+        "nu_min_rad_yr": -50.03218914586276,
+        "nu_max_rad_yr": -41.75375181661644,
+        "n_nu_zero_crossings": 0
+      },
+      "k11": {
+        "median_half_width_da_over_a": 0.005569732979037104,
+        "max_half_width_da_over_a": 0.024549711547745347,
+        "min_abs_a_minus_ares_au": 4.2664969772399086e-05,
+        "residence_yr_within_1width": 774.8423293075552,
+        "residence_yr_within_2width": 1983.5963630273413,
+        "nu_min_rad_yr": -13.46108369181195,
+        "nu_max_rad_yr": -4.497429446132571,
+        "n_nu_zero_crossings": 0
+      },
+      "k12": {
+        "median_half_width_da_over_a": 0.0031898569388497415,
+        "max_half_width_da_over_a": 0.01675414565415269,
+        "min_abs_a_minus_ares_au": 6.536219641706253e-05,
+        "residence_yr_within_1width": 371.9243180676265,
+        "residence_yr_within_2width": 480.40224417068424,
+        "nu_min_rad_yr": 23.11002176223886,
+        "nu_max_rad_yr": 32.66421729768652,
+        "n_nu_zero_crossings": 0
+      }
+    },
+    "wall_sec": 13.876609793995158
+  },
+  {
+    "phase": 9,
+    "arm": "w11_0000",
+    "hann_t_unlock": NaN,
+    "e_max_dense": 0.33908365277641184,
+    "guard_hits": 0,
+    "chirikov_S_10_11_med": 0.3113152929138825,
+    "chirikov_S_10_11_max": 0.9916941029482769,
+    "chirikov_S_11_12_med": 0.18950394909222312,
+    "chirikov_S_11_12_max": 0.6957144281780073,
+    "harmonics": {
+      "k10": {
+        "median_half_width_da_over_a": 0.011990086467360505,
+        "max_half_width_da_over_a": 0.03383944763026738,
+        "min_abs_a_minus_ares_au": 0.013614076876587222,
+        "residence_yr_within_1width": 0.0,
+        "residence_yr_within_2width": 0.0,
+        "nu_min_rad_yr": -48.702198189196395,
+        "nu_max_rad_yr": -41.836691638642776,
+        "n_nu_zero_crossings": 0
+      },
+      "k11": {
+        "median_half_width_da_over_a": 0.007097356097110632,
+        "max_half_width_da_over_a": 0.023101318658810103,
+        "min_abs_a_minus_ares_au": 6.321900777039868e-06,
+        "residence_yr_within_1width": 1627.168891545866,
+        "residence_yr_within_2width": 3083.87247064407,
+        "nu_min_rad_yr": -12.008350002989829,
+        "nu_max_rad_yr": -4.6911756065291,
+        "n_nu_zero_crossings": 0
+      },
+      "k12": {
+        "median_half_width_da_over_a": 0.004167256364782632,
+        "max_half_width_da_over_a": 0.015650752622389637,
+        "min_abs_a_minus_ares_au": 0.00018472435669025788,
+        "residence_yr_within_1width": 216.95585220611545,
+        "residence_yr_within_2width": 294.440085136871,
+        "nu_min_rad_yr": 24.734429855688262,
+        "nu_max_rad_yr": 32.421550241685225,
+        "n_nu_zero_crossings": 0
+      }
+    },
+    "wall_sec": 59.68131664500106
+  }
+]
