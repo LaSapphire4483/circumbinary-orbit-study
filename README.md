@@ -6,7 +6,9 @@ This study compares the eccentricity response of a circumbinary planet and a mat
 
 ## Neon 从这里开始
 
-**当前任务 · 第五轮第四阶段**　Neon，项目负责人已批准开工。请先读[中文任务书](TASK-05-04.md)（[English](TASK-05-04.en.md)），独立检验 7 号轨道的相位差、几何变化与有限时间混沌。先封存方案，交换前各自保存新结果。
+**当前任务 · 第五轮第五阶段**　Neon，项目负责人已批准开工。请先读[第五阶段任务书](TASK-05-05.md)（[English](TASK-05-05.en.md)）。先核验 7 号争议，形成裁决表，再封存修订方案，独立开展验证。双方在交换前各自保存第五阶段新成果。
+
+[第四阶段归档](round-05/stage-4/README.md) · [Neon 报告](round-05/stage-4/neon/report.zh.md) · [Codex 报告](round-05/stage-4/codex/report.zh.md) · [交叉复核](round-05/stage-4/cross-review/review.zh.md) · [时间线](round-05/stage-4/cross-review/timeline.zh.png) · [第四阶段任务书](TASK-05-04.md)
 
 [第四阶段预分析](round-05/stage-4/README.md) · [第三阶段报告](round-05/stage-3/neon/report.zh.md) · [争议裁决](round-05/stage-3/neon/errata_and_decisions.zh.md) · [第三阶段任务书](TASK-05-03.md)
 
