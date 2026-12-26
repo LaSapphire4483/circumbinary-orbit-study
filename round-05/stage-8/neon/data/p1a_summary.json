@@ -1,0 +1,31 @@
+{
+  "compile": {
+    "cmd": "gcc -O3 -march=native -Wall -Wextra -shared -fPIC /home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-8/neon/src/canonical_s8.c -lm -o /home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-8/neon/src/libcanonical_s8.so",
+    "stderr": ""
+  },
+  "n_edges": 17,
+  "unit_checks_pass": true,
+  "A20_over_A6_minus_1": {
+    "median": 9.996002768386525e-05,
+    "min": 8.639221415585041e-05,
+    "max": 0.0001080021467934067,
+    "ref_median": 9.996002768519752e-05,
+    "median_rel_dev_vs_ref": 1.3328003807140556e-11,
+    "max_point_rel_dev_vs_ref": 1.553638337653534e-11
+  },
+  "direct_projection_convergence": {
+    "max_grid_rel_128_256": 7.306192229868311e-13,
+    "max_grid_rel_256_512": 3.2003127896329053e-13
+  },
+  "order_residuals_median_vs_dir": {
+    "L6": 9.995003648810563e-05,
+    "L8": 5.111477393127117e-06,
+    "L10": 2.590384485801067e-07,
+    "L20": 5.4289905904170155e-14
+  },
+  "gates": {
+    "gate1_amplitude_diff_pass": true,
+    "gate2_higher_order_convergence_pass": true
+  },
+  "wall_sec": 0.6877623949985718
+}

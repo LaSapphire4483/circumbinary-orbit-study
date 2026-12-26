@@ -1,0 +1,57 @@
+{
+  "compile": {
+    "cmd": "gcc -O3 -march=native -Wall -Wextra -shared -fPIC /home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-8/neon/src/canonical_s8.c -lm -o /home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-8/neon/src/libcanonical_s8.so",
+    "stderr": ""
+  },
+  "seg_dt_yr": 15.496846586151104,
+  "ref_L6_seg": 1463,
+  "ref_L20_seg": 1459,
+  "ref_shift_yr": 61.98738634460442,
+  "adaptive_gate": {
+    "res_pair": [
+      "tol12",
+      "tol13"
+    ],
+    "L6_segs": [
+      1463,
+      1463
+    ],
+    "L20_segs": [
+      1459,
+      1459
+    ],
+    "L6_t_yr": 22671.886555539062,
+    "L20_t_yr": 22609.899169194457,
+    "shift_segs": 4,
+    "shift_yr": 61.9873863446046,
+    "same_sign": true,
+    "guard_hits_sum": 0,
+    "primary_gate_pass": true,
+    "exact_edge_match": true
+  },
+  "fixed_common_driver_gate": {
+    "res_pair": [
+      "n64000",
+      "n128000"
+    ],
+    "L6_segs": [
+      1463,
+      1463
+    ],
+    "L20_segs": [
+      1459,
+      1459
+    ],
+    "L6_t_yr": 22671.886555539062,
+    "L20_t_yr": 22609.899169194457,
+    "shift_segs": 4,
+    "shift_yr": 61.9873863446046,
+    "same_sign": true,
+    "guard_hits_sum": 0,
+    "primary_gate_pass": true,
+    "exact_edge_match": true
+  },
+  "max_massive_body_diff_fixed": 0.0,
+  "max_massive_body_diff_adaptive": 3.032619862619601e-06,
+  "wall_sec": 52.81789812499483
+}
