@@ -1,0 +1,3 @@
+861ce6b462a5da6d47c032c5216e0c1db6ce7f9445bc51e7de5ab35ebb713a6a  round-05/stage-6/neon/preregistration_g4.zh.md
+64639f5a1bb6b56da7067c2b7958682fd8242c0cca66e8da29320af03fb7b76d  round-05/stage-6/neon/preregistration_g4.en.md
+23f3a8249318aa00bb2921d45958efe29eb92336b5711b63b9bd2299e1db21a6  round-05/stage-6/neon/src/run_s6_p1_group4_replication.py
