@@ -1,0 +1,7 @@
+# Round 05 Stage 7 (Neon Independent) — Exact Runtime Environment
+# OS: Ubuntu 24.04 (x86_64), gcc 13.3.0, Python 3.12.16
+rebound==5.2.5
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2

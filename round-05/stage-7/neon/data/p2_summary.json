@@ -1,0 +1,22 @@
+{
+  "n_own_phases_excluding_p7": 15,
+  "n_pre1230_ineligible_excl_p7": 0,
+  "n_locked_at_1230_excl_p7": 15,
+  "n_decidable_excl_p7": 15,
+  "w0_all15_category_counts": {
+    "strong_delay": 10,
+    "moderate_delay": 5
+  },
+  "w0_eligible_category_counts": {
+    "strong_delay": 10,
+    "moderate_delay": 5
+  },
+  "w0_positive_delay_both_tols": 15,
+  "w0_strong_delay_ge1500_both_tols": 10,
+  "w0_positive_rate_of_eligible": 1.0,
+  "w0_positive_rate_of_decidable": 1.0,
+  "total_late_runs": 200,
+  "total_full_runs": 20,
+  "any_guard_hits_late": 3980893158,
+  "any_early_stops_late": 20
+}
