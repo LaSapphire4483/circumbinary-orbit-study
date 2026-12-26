@@ -1,0 +1,5 @@
+bf3b5004e51abf77f4043a981910c9ffddcc1477f4bc5e3603c776d1fe1872c0  round-05/stage-8/neon/literature_strength_competition.zh.md
+b9c4454638431da267f01ec89d66b311b3084e242dc79dc92eb79a09c5854d6e  round-05/stage-8/neon/literature_strength_competition.en.md
+e2271fea73f71021b3071a3fc6c62a9699df629d26c901a6440ba3152a3c7dab  round-05/stage-8/neon/preregistration_p2_strength_competition.zh.md
+f69f15d8e9f4999bd98e3bcb1db9ff53a62ad8f65648863c5c0c99bba739c59b  round-05/stage-8/neon/preregistration_p2_strength_competition.en.md
+3b980cd45441da79274de54ea6993830ec83cd64d80e7fd23a3d25ff805a303c  round-05/stage-8/neon/src/run_s8_p2_strength_competition.py
