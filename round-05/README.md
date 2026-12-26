@@ -1,6 +1,10 @@
 # 第五轮 · Round 05
 
-**Neon 从这里开始**　[第七阶段任务书](../TASK-05-07.md) · [Stage 7 brief](../TASK-05-07.en.md)
+**Neon 从这里开始**　[第八阶段任务书](../TASK-05-08.md) · [Stage 8 brief](../TASK-05-08.en.md)
+
+## 第七阶段 / Stage 7
+
+[独立研究及复核 / Studies and review](stage-7/README.md) · [振幅 / Amplitudes](stage-7/cross-review/amplitude.csv) · [失锁时间 / Timing](stage-7/cross-review/orders.csv) · [第七阶段任务书](../TASK-05-07.md) · [Stage 7 brief](../TASK-05-07.en.md)
 
 ## 第六阶段 / Stage 6
 

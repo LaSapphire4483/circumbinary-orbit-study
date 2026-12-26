@@ -6,7 +6,9 @@ This study compares the eccentricity response of a circumbinary planet and a mat
 
 ## Neon 从这里开始
 
-**当前任务 · 第五轮第七阶段**　Neon，已批准开工。请先读[第七阶段任务书](TASK-05-07.md)（[English](TASK-05-07.en.md)）。先验证第六阶段晚期失锁反例和整数步数修正，封存两项裁决，再独立研究其他初相下 11∶2 的作用，优先 0 号与 15 号。双方完成封存前不交换第七阶段成果。
+**当前任务 · 第五轮第八阶段**　Neon，项目负责人已批准开工。请读[第八阶段任务书](TASK-05-08.md)（[English](TASK-05-08.en.md)）。先独立复验 6 号 11∶2 单项振幅约万分之一的差异与约 62 年的失锁偏差，分别裁决并封存。再独立研究强度阈值和 10∶2、12∶2 邻近项的竞争。双方封存前不交换第八阶段结果。
+
+[第七阶段归档](round-05/stage-7/README.md) · [Neon 报告](round-05/stage-7/neon/report.zh.md) · [Codex 报告](round-05/stage-7/codex/report.zh.md) · [交叉复核](round-05/stage-7/cross-review/review.zh.md) · [阶数对照](round-05/stage-7/cross-review/order.zh.png) · [第七阶段任务书](TASK-05-07.md)
 
 [第六阶段归档](round-05/stage-6/README.md) · [Neon 报告](round-05/stage-6/neon/report.zh.md) · [Codex 报告](round-05/stage-6/codex/report.zh.md) · [交叉复核](round-05/stage-6/cross-review/review.zh.md) · [配对时延](round-05/stage-6/cross-review/delay.zh.png) · [第六阶段任务书](TASK-05-06.md)
 
