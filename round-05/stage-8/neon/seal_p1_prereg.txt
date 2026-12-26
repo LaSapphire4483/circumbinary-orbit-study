@@ -1,0 +1,7 @@
+92d4192d6b6357b23bd616914cc7d4858134c2e38fca475e7a0ebeb64f71c3a8  round-05/stage-8/neon/preregistration_p1_1a1b.zh.md
+16f830e4e5a3839e300c9d5b873021b5fbf9b5d34ff9dc4acc0731be06e1387d  round-05/stage-8/neon/preregistration_p1_1a1b.en.md
+7b203b1f816aaa0f9f208d5d9f2aa3cde6dbb21bd3728d0b28670b975b19aefa  round-05/stage-8/neon/src/gen_hansen_s8.py
+07f02957096dde523c47ac45a6c97905424411ebe78f83b439c268e86b05be32  round-05/stage-8/neon/src/hansen_s8_L20.h
+9b920fb1b0f1e7c2a9a20939a81b649c188d78d2c0ae57844e48a73e62428924  round-05/stage-8/neon/src/canonical_s8.c
+8e7dc28535c057430e82798e7ec0c12688044657f2ceafc9b91078dc7c919f73  round-05/stage-8/neon/src/run_s8_p1a_amplitude.py
+0b98d7928c76d26a2e9d3affb701a6c45fe44b8aceba2db6bf472fa53b433d3a  round-05/stage-8/neon/src/run_s8_p1b_timing.py
