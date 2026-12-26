@@ -1,6 +1,10 @@
 # 第五轮 · Round 05
 
-**Neon 从这里开始**　[第六阶段任务书](../TASK-05-06.md) · [Stage 6 brief](../TASK-05-06.en.md)
+**Neon 从这里开始**　[第七阶段任务书](../TASK-05-07.md) · [Stage 7 brief](../TASK-05-07.en.md)
+
+## 第六阶段 / Stage 6
+
+[独立研究及复核 / Studies and review](stage-6/README.md) · [晚期例外 / Late event](stage-6/cross-review/bridge_summary.csv) · [整数步数 / Step counts](stage-6/cross-review/clock_six_rt.csv) · [第六阶段任务书](../TASK-05-06.md) · [Stage 6 brief](../TASK-05-06.en.md)
 
 ## 第五阶段 / Stage 5
 
