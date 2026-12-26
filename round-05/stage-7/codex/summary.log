@@ -1,0 +1,33 @@
+ phase  completed_eligible  baseline_events  half_events  off_events  sham_events  strong_repeats  minimum_delay_or_bound  all_strong  all_specific
+     0                   4                4            4           0            3               4                  1859.6        True         False
+     1                   2                2            1           0            1               2                  2231.5        True         False
+     2                   2                2            2           0            2               2                  1689.2        True          True
+     3                   2                2            2           0            2               2                  1611.7        True          True
+     4                   2                2            2           0            2               2                  1580.7        True          True
+     5                   2                2            2           0            2               2                  1704.7        True          True
+     6                   2                2            2           0            2               2                  2402.0        True          True
+     8                   2                2            2           0            1               2                  1751.1        True         False
+     9                   2                2            2           0            0               2                  1983.6        True         False
+    10                   2                2            2           0            2               2                  1751.1        True          True
+    11                   2                2            2           0            1               2                  1921.6        True         False
+    12                   2                1            2           0            1               1                  1983.6       False         False
+    13                   2                2            2           0            2               2                  1952.6        True          True
+    14                   2                2            2           0            2               2                  1828.6        True          True
+    15                   4                2            3           0            4               2                  1952.6       False         False
+eligible arms by group
+                total  completed  event  med_final  med_peak  max_peak
+group   arm                                                           
+extra   direct     26         26     25   0.212315  0.321708  0.354305
+        half       26         26     25   0.217180  0.345736  0.375162
+        off        26         26      0   0.250608  0.361038  0.404810
+        sham       26         26     20   0.214106  0.337479  0.356190
+main    direct      8          8      6   0.211697  0.328009  0.342310
+        half        8          8      7   0.225454  0.358712  0.371076
+        off         8          8      0   0.243561  0.373530  0.417698
+        sham        8          8      7   0.203778  0.324966  0.354757
+shadows direct     16         16     13   0.209899  0.327446  0.341588
+        half       16         16     16   0.233826  0.363056  0.377664
+        off        16         16      0   0.249220  0.354038  0.408320
+        sham       16         16     16   0.206266  0.322269  0.342439
+extension phases 13 all_strong 12 specific 8
+primary phases 2 all_strong 1 specific 0

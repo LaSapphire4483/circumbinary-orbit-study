@@ -1,0 +1,14 @@
+reference 34
+sampled_delta higher 34 range 0.005329 0.090022 median 0.034613
+edge_delta higher 31 range -0.017392 0.067453 median 0.042715
+kinematic_edge_delta higher 31 range -0.023322 0.048268 median 0.030205
+smoothed_delta higher 34 range 0.014471 0.06797 median 0.03272
+sampled_pre_delta higher 28 range -0.014028 0.039983 median 0.005144
+fixed_1344_delta higher 32 range -0.019901 0.045773 median 0.039609
+shadow 16
+sampled_delta higher 16 range 0.008207 0.076993 median 0.030134
+edge_delta higher 16 range 0.00399 0.062635 median 0.025023
+kinematic_edge_delta higher 13 range -0.010407 0.039196 median 0.015307
+smoothed_delta higher 16 range 0.0078 0.063679 median 0.034548
+sampled_pre_delta higher 14 range -0.00181 0.053186 median 0.008149
+fixed_1344_delta higher 16 range 0.038191 0.045543 median 0.044327

@@ -1,0 +1,9 @@
+tag,unlock,t_unlock_seg,same_edge
+s6ref_coarse_base_tol12,21044.7176639932,21044.717663993197,True
+s6ref_coarse_base_tol13,21153.195590096257,21153.195590096257,True
+s6ref_coarse_off_tol12,23121.295106537447,,False
+s6ref_coarse_off_tol13,,,True
+s6ref_fine_base_tol12,21199.686129854712,21199.68612985471,True
+s6ref_fine_base_tol13,21478.62936840543,21292.667209371615,False
+s6ref_fine_off_tol12,,,True
+s6ref_fine_off_tol13,,,True

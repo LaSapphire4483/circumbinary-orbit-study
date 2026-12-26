@@ -1,0 +1,95 @@
+S6 original {'t_unlock_seg': np.float64(23121.295106537447), 'seg_unlock': 1492, 'sign_unlock': 1, 't_valid_end': np.float64(23245.269879226653), 'early_stop': False, 'e_end': np.float64(0.27201382859429984), 'e_max_post1230': np.float64(0.3845619104765671), 't_unlock_med3': np.float64(23121.295106537447)}
+First saved planet position separation [AU] 6.979765551856801e-11
+from edge 1230            size  count
+arm                   
+base          8      8
+base_fix      2      2
+off          10      0
+off_fix       2      0
+off_ramp2     4      0
+                    tag       unlock  t_unlock_seg  same_edge
+s6ref_coarse_base_tol12 21044.717664  21044.717664       True
+s6ref_coarse_base_tol13 21153.195590  21153.195590       True
+ s6ref_coarse_off_tol12 23121.295107           NaN      False
+ s6ref_coarse_off_tol13          NaN           NaN       True
+  s6ref_fine_base_tol12 21199.686130  21199.686130       True
+  s6ref_fine_base_tol13 21478.629368  21292.667209      False
+   s6ref_fine_off_tol12          NaN           NaN       True
+   s6ref_fine_off_tol13          NaN           NaN       True
+local {'tag': 'tol12', 'neon_boundary': np.float64(23121.295106537447), 'codex_boundary': np.float64(23121.295106537447), 'neon_fixed': np.float64(23129.043529830524), 'codex_fixed': np.float64(23129.043529830524), 'neon_sliding': 23118.1860516911, 'codex_sliding': np.float64(23118.1860516911), 'neon_peak': 0.4259865633761299, 'codex_peak': np.float64(0.42598656339119956), 'can_sampled_loss': np.float64(23116.452341979275), 'can_end_deg': np.float64(496.94432454868206), 'phys_sampled_loss': np.float64(23115.48378906764), 'phys_end_deg': np.float64(498.38335048347597)}
+local {'tag': 'tol13', 'neon_boundary': np.float64(23121.295106537447), 'codex_boundary': np.float64(23121.295106537447), 'neon_fixed': np.float64(23129.043529830524), 'codex_fixed': np.float64(23129.043529830524), 'neon_sliding': 23118.1860516911, 'codex_sliding': np.float64(23118.1860516911), 'neon_peak': 0.425986563387201, 'codex_peak': np.float64(0.42598656338203433), 'can_sampled_loss': np.float64(23116.452341979275), 'can_end_deg': np.float64(657.7468624365338), 'phys_sampled_loss': np.float64(23115.48378906764), 'phys_end_deg': np.float64(659.8947684087509)}
+clock t_est six,all,largest discrepancy 0.00018015738057108877 0.000190864930429413 5.654143819810997e-12
+clock t_counted six,all,largest discrepancy 6.377148231706542e-08 7.872554341759042e-08 6.929568030500377e-12
+IAS15, resets 1.0261269167699538e-08 9.893107461548224e-08
+Neon scores, early, guard 220                     early_stop       guard
+kind arm                                  
+full base                    0           0
+     ctrl_10to2_w0           0           0
+     sham                    3   452489127
+     w0                      0           0
+     w0p5                    0           0
+late base                    0           0
+     ctrl_10to2_w0           0           0
+     sham                   17  3972062460
+     w0                      0           0
+     w0p5                    3     8830698
+Reported removal loss cases kind  source  phase arm   tol  guard  t_unlock_seg  seg_unlock  sign_unlock  t_valid_end  early_stop    e_end  e_max_post1230  t_unlock_med3
+late own_p01      1  w0 tol12      0  22950.829794        1481            1 23245.269879       False 0.215232        0.330295   22950.829794
+late own_p06      6  w0 tol13      0  22671.886556        1463            1 23245.269879       False 0.231660        0.324436   22671.886556
+Codex edges rescored 200
+ctrl_10to2_w0 pair types {'observed': 23, 'lower': 7} positive detected 18 negative detected 12 strong 6 guarded 0 stopped 0
+medians of reported values (includes bounds) {'tol12': 154.9684658615115, 'tol13': 216.9558522061161}
+sham pair types {'observed': 25, 'upper': 5} positive detected 0 negative detected 30 strong 0 guarded 12 stopped 12
+medians of reported values (includes bounds) {'tol12': -1177.7603405474802, 'tol13': -1069.2824144444276}
+w0 pair types {'lower': 28, 'observed': 2} positive detected 30 negative detected 0 strong 25 guarded 0 stopped 0
+medians of reported values (includes bounds) {'tol12': 1813.1310505796791, 'tol13': 1859.6215903381344}
+w0p5 pair types {'observed': 28, 'lower': 2} positive detected 16 negative detected 11 strong 1 guarded 3 stopped 3
+medians of reported values (includes bounds) {'tol12': 15.496846586149331, 'tol13': 46.49053975845527}
+half pair types {'observed': 29, 'upper': 3, 'lower': 2} strong 2 negative 11
+median including bounds 131.72319598228205
+off pair types {'lower': 31, 'unknown': 3} strong 31 negative 0
+median including bounds 1921.6089766827354
+sham pair types {'observed': 25, 'lower': 6, 'upper': 2, 'unknown': 1} strong 6 negative 10
+median including bounds 77.48423293075393
+Neon e diff, #positive, median [('e_peak_diff', np.int64(26), np.float64(0.03391894079504787)), ('e_end_diff', np.int64(24), np.float64(0.03577749150246472))]
+Codex e diff, #positive, median [('e_peak_diff', np.int64(31), np.float64(0.042715428489005364)), ('e_end_diff', np.int64(29), np.float64(0.03746975663806634))]
+ phase              neon                                 codex  neon_strong  codex_strong  both  codex_specific
+     0 >1441.2 / >1859.6 >2107.6 / >2107.6 / >1859.6 / >1906.1        False          True False           False
+     1  1968.1 / >2262.5                     >2355.5 / >2231.5         True          True  True           False
+     2 >1642.7 / >1813.1                     >1689.2 / >1720.1         True          True  True            True
+     3 >1751.1 / >1704.7                     >1611.7 / >1658.2         True          True  True            True
+     4 >1580.7 / >1642.7                     >1596.2 / >1580.7         True          True  True            True
+     5 >1906.1 / >1906.1                     >1720.1 / >1704.7         True          True  True            True
+     6  >2603.5 / 2138.6                     >2541.5 / >2402.0         True          True  True            True
+     8 >1193.3 / >1906.1                     >1751.1 / >1766.6        False          True False           False
+     9 >1813.1 / >1813.1                     >1999.1 / >1983.6         True          True  True           False
+    10 >1968.1 / >2030.1                     >2045.6 / >1751.1         True          True  True            True
+    11 >1317.2 / >1766.6                     >1983.6 / >1921.6        False          True False           False
+    12 >2092.1 / >2092.1                           ? / >1983.6         True         False False           False
+    13 >1890.6 / >1115.8                     >1952.6 / >1952.6        False          True False            True
+    14 >1797.6 / >1379.2                     >1828.6 / >1875.1        False          True False            True
+    15 >2061.1 / >2061.1             >1983.6 / >1952.6 / ? / ?         True         False False           False
+Strong phases, own histories {'neon_strong': 10, 'codex_strong': 13, 'both': 8, 'codex_specific': 8}
+       source              neon             codex
+ codex_p0_32k >2107.6 / >2107.6 >2107.6 / >2107.6
+ codex_p0_64k >1921.6 / >2045.6 >1859.6 / >1906.1
+codex_p15_32k >1735.6 / >1952.6 >1983.6 / >1952.6
+codex_p15_64k        >991.8 / ?             ? / ?
+Validated replay arms, batches, batches with unscored failures 30 26 7
+All archived stage-7 edge-event checks passed. Timing failures in the post-exchange integrator comparison are retained.
+verified orders 16 event labels and 4 matched massive histories
+verified controls 20 event labels and 10 matched massive histories
+Late phase evidence. References only, no calibration.
+               t_unlock_seg  t_unlock_med3
+arm                                       
+base                     30             30
+ctrl_10to2_w0            23             23
+sham                     30             30
+w0                        2              2
+w0p5                     28             28
+        t_unlock_seg  t_unlock_med3
+arm                                
+direct            31             31
+half              32             32
+off                0              0
+sham              27             27

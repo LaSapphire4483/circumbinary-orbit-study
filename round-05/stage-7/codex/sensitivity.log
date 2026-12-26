@@ -1,0 +1,12 @@
+ phase  edge         year  planet_distance  planet_velocity_gap  outer_distance  binary_angle_rad       e1       e2
+     0  1230 19061.121301         0.514983            19.008008        0.000038         -0.247998 0.204524 0.197503
+    15  1230 19061.121301         0.225887             8.787797        0.000034         -0.248201 0.218919 0.210476
+     tier  edge         year  n  lower  both_censored  observed  strong_raw
+extension  1418 21974.528459 26     25              1         0           0
+  primary  1418 21974.528459  8      6              2         0           0
+extension  1450 22470.427550 26     25              1         0           3
+  primary  1450 22470.427550  8      6              2         0           0
+extension  1475 22857.848715 26     25              1         0          12
+  primary  1475 22857.848715  8      6              2         0           5
+extension  1500 23245.269879 26     25              1         0          25
+  primary  1500 23245.269879  8      6              2         0           6

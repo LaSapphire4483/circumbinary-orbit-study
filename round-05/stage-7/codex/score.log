@@ -1,0 +1,50 @@
+jobs, seconds sum 34 1549.24 guards 0
+maxima {'peak_binary_e': 6.184498821166428e-06, 'max_step_E': 2.379138528849179e-11, 'max_step_L': 1.679992008128492e-13, 'midpoint': 2.999987411267391e-16}
+eligible refs
+ phase  archive     n  eligible  complete    base  off    half    sham raw_kind  raw_delay  strong  specific
+     0    32000 32000      True      True 21137.7  NaN 21075.7     NaN    lower     2107.6    True     False
+     0    32000 64000      True      True 21137.7  NaN 21354.7 21633.6    lower     2107.6    True      True
+     0    64000 32000      True      True 21385.6  NaN 21106.7 21804.1    lower     1859.6    True      True
+     0    64000 64000      True      True 21339.2  NaN 21075.7 21819.6    lower     1906.1    True      True
+     1        0 16000      True      True 20889.7  NaN     NaN     NaN    lower     2355.5    True     False
+     1        0 32000      True      True 21013.7  NaN 20998.2 22005.5    lower     2231.5    True      True
+     2        0 16000      True      True 21556.1  NaN 21602.6 21478.6    lower     1689.2    True      True
+     2        0 32000      True      True 21525.1  NaN 21788.6 21308.2    lower     1720.1    True      True
+     3        0 16000      True      True 21633.6  NaN 21897.0 21323.7    lower     1611.7    True      True
+     3        0 32000      True      True 21587.1  NaN 21463.1 21587.1    lower     1658.2    True      True
+     4        0 16000      True      True 21649.1  NaN 21463.1 21432.1    lower     1596.2    True      True
+     4        0 32000      True      True 21664.6  NaN 21974.5 21447.6    lower     1580.7    True      True
+     5        0 16000      True      True 21525.1  NaN 21447.6 21401.1    lower     1720.1    True      True
+     5        0 32000      True      True 21540.6  NaN 21432.1 21571.6    lower     1704.7    True      True
+     6        0 16000      True      True 20703.8  NaN 21215.2 21633.6    lower     2541.5    True      True
+     6        0 32000      True      True 20843.3  NaN 21060.2 21184.2    lower     2402.0    True      True
+     8        0 16000      True      True 21494.1  NaN 21494.1 21974.5    lower     1751.1    True      True
+     8        0 32000      True      True 21478.6  NaN 21478.6     NaN    lower     1766.6    True     False
+     9        0 16000      True      True 21246.2  NaN 21649.1     NaN    lower     1999.1    True     False
+     9        0 32000      True      True 21261.7  NaN 21649.1     NaN    lower     1983.6    True     False
+    10        0 16000      True      True 21199.7  NaN 21664.6 21494.1    lower     2045.6    True      True
+    10        0 32000      True      True 21494.1  NaN 21633.6 21509.6    lower     1751.1    True      True
+    11        0 16000      True      True 21261.7  NaN 21695.6     NaN    lower     1983.6    True     False
+    11        0 32000      True      True 21323.7  NaN 21726.6 21943.5    lower     1921.6    True      True
+    12        0 16000      True      True     NaN  NaN 21509.6     NaN  unknown        NaN   False     False
+    12        0 32000      True      True 21261.7  NaN 21540.6 21339.2    lower     1983.6    True      True
+    13        0 16000      True      True 21292.7  NaN 21602.6 21323.7    lower     1952.6    True      True
+    13        0 32000      True      True 21292.7  NaN 21416.6 21292.7    lower     1952.6    True      True
+    14        0 16000      True      True 21416.6  NaN 21463.1 21246.2    lower     1828.6    True      True
+    14        0 32000      True      True 21370.2  NaN 21432.1 21292.7    lower     1875.1    True      True
+    15    32000 32000      True      True 21261.7  NaN 21540.6 21277.2    lower     1983.6    True      True
+    15    32000 64000      True      True 21292.7  NaN     NaN 21401.1    lower     1952.6    True      True
+    15    64000 32000      True      True     NaN  NaN 21323.7 21478.6  unknown        NaN   False     False
+    15    64000 64000      True      True     NaN  NaN 21478.6 21649.1  unknown        NaN   False     False
+class disagreements raw vs smoothed 0 vs velocity 0
+max early drift 0.3084518220055424 0.021419568603131545
+max event time difference 7.748423293076485 15.496846586149331
+primary
+              eligible  complete  strong  specific  off  half  sham  base
+phase member                                                             
+0     minus          4         4       4         4    0     4     4     4
+      plus           4         4       3         3    0     4     4     3
+      ref            4         4       4         3    0     4     3     4
+15    minus          4         4       3         3    0     4     4     3
+      plus           4         4       3         3    0     4     4     3
+      ref            4         4       2         2    0     3     4     2

@@ -1,0 +1,5 @@
+x86_64 3.12.14
+numpy 2.3.5
+pandas 2.2.3
+matplotlib 3.10.8
+gcc (Debian 14.2.0-19) 14.2.0
