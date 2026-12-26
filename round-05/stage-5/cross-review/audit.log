@@ -1,0 +1,83 @@
+seal_prereg.txt 14 OK
+seal_final.txt 70 OK
+MANIFEST.sha256 80 OK
+max abs stretch errors, six endpoints (True) / other 244 (False)
+       err_nominal  err_archived  err_step_time       err_ias
+False     0.000356      0.000229   7.872554e-08  1.157921e-08
+True      0.000267      0.000153   6.377148e-08  1.026112e-08
+max abs time offsets (yr), reported-nominal, step-reported, step-nominal 0.00012404502740537282 0.00015213283768389374 0.00026835787866730243
+            case      rel_csv  rel_alternative     rel_late     rel_full
+ ias15_eps11_dx0 1.992731e-02     6.312488e-10 9.348599e-10 1.633518e-09
+  ias15_eps9_dx0 4.050416e-02     1.581617e-10 6.823431e-13 6.352224e-10
+static_ias15_dx0 1.929069e-02     7.843004e-10 1.722644e-08 9.432248e-09
+  whfast_dt2_dx0 9.393898e-09     1.135933e-08 3.663914e-10 2.769686e-09
+   whfast_dt_dx0 6.042000e-09     5.886322e-09 2.323387e-09 3.385601e-09
+    kepler_ias15 2.510934e-09     2.227212e-09 1.442466e-08 1.077616e-08
+kepler_whfast_dt 9.893107e-08     1.025862e-07 3.885033e-08 3.234846e-10
+Neon p7 14
+early 0.0002299002300369379 0.0005279407019716131 min/base 1.9773032825885466
+precursor 0.0009114757007292397 0.0023497793106407694 min/base 12.464258717038627
+late 0.006497151246834663 0.01553781249044658 min/base 110.21128916781184
+full 0.002264734205140355 0.003721079194608013 min/base 3.469802244126401
+Codex p7 2
+early 0.00021399950129676973 0.00036059603245725333 min/base 1.8405458590381958
+precursor 0.0020024623095452362 0.0020138485797228504 min/base 27.38329532791881
+late 0.009556603187667299 0.013090622773984572 min/base 159.56262715855524
+full 0.002978981623155573 0.003559879197676147 min/base 4.562529425555294
+   window    ratio    start   method  interaction   tolerance0   tolerance1  ias9_start_change_max  within_start_change_max
+    early 0.014414 0.000023 0.999766     0.000211 1.401991e-09 4.957287e-10               0.000008                 0.000008
+precursor 0.661264 0.137122 0.575525     0.287354 5.671437e-04 3.183463e-04               0.000461                 0.001022
+     late 1.454110 0.598744 0.045515     0.355742 1.778277e-03 2.118531e-03               0.002314                 0.009041
+     full 1.331359 0.546416 0.095517     0.358068 4.439742e-04 2.850221e-04               0.000401                 0.001456
+                             min       max
+window    omitted_axis                    
+early     dx            0.011147  0.017106
+          solver        0.009020  0.020748
+full      dx            0.828946  1.593684
+          solver        1.212458  1.513255
+late      dx            1.083091  1.601192
+          solver        1.144415  1.582449
+precursor dx            0.552112  0.811039
+          solver        0.423054  0.895398
+                   s4              s5 window      old      new        change
+            whfast_dt   whfast_dt_dx0   late 0.011867 0.011867  1.460671e-09
+           whfast_dt2  whfast_dt2_dx0   late 0.010368 0.010368 -6.993146e-10
+                ias15  ias15_eps9_dx0   late 0.019578 0.009791 -4.999014e-01
+        ias15_eps1e11 ias15_eps11_dx0   late 0.011497 0.008013 -3.030551e-01
+ias15_shadow_plus1e10 ias15_eps9_dxp1   late 0.009377 0.008691 -7.315058e-02
+S4 A3 ias15 0.5501309289680546 0.5325926853250001
+S4 A3 ias15_eps1e11 0.20386208428780778 0.17371340446930456
+same direction, same x, all six implementations
+           case  precursor     late     full
+ias15_eps11_dx0   0.001783 0.008013 0.002617
+ ias15_eps9_dx0   0.002350 0.009791 0.003061
+ whfast_dt2_dx0   0.001001 0.010368 0.002777
+  whfast_dt_dx0   0.002072 0.011867 0.003423
+         coarse   0.002002 0.009557 0.002979
+           fine   0.002014 0.013091 0.003560
+range/mean [('early', np.float64(0.9520230972763487)), ('precursor', np.float64(0.7211952749939852)), ('late', np.float64(0.4860274497101399)), ('full', np.float64(0.30711295317198406))]
+Kepler ordinary / tangent [29.41293324814991, 104.232895838861, 13.234290837851296, 27.291116283474466]
+free shadows
+      solver  sign     position      G_first       unlock  n_pre_1pct  pre_max   all_max    B1    B2
+   whfast_dt     1 15481.349806 18999.134018 21091.208246           4 1.669235 28.386848 False False
+   whfast_dt    -1 16256.192173 20998.227247 21091.208246           1 1.818615 28.219596  True False
+       ias15     1 16132.217296 20502.328033 21184.189283           2 7.139475 25.862261  True  True
+       ias15    -1 16395.663688 21494.126215 21122.201897           0 0.540467 30.126917 False False
+static_ias15     1          NaN          NaN          NaN           0 0.000099  0.000099 False False
+static_ias15    -1          NaN          NaN          NaN           0 0.000098  0.000098 False False
+matched copies 80 {'de_absdiff': 1.5265995172747578e-06, 'dag_absdiff': 1.5895447323943657e-06, 'dr_absdiff': 2.3140512371989507e-07}
+complete 20 yr windows, original Codex              B1  B2
+n     kicks        
+32000 False   4   2
+      True    4   2
+64000 False   4   2
+      True    4   2
+     case  sign   de_neon  de_codex   dr_neon  dr_codex     G_pct
+    ias15    -1  0.043399  0.043609  3.959322  3.959280  1.666367
+    ias15     1  0.609843  0.609852  0.635161  0.635160  0.163643
+whfast_dt    -1  4.273452  4.270824  3.989335  3.985790  2.679338
+whfast_dt     1 14.071083 14.066060 10.240986 10.239282 10.883909
+Codex additional phases               min          max
+case                          
+p0    2247.042755  3409.306249
+p15   2711.948153  5268.927839

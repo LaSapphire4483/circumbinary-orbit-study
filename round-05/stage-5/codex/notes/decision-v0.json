@@ -1,0 +1,12 @@
+{
+  "Q1": true,
+  "Q2": false,
+  "Q3_p4_retest": true,
+  "Q4": true,
+  "advance": true,
+  "thresholds": {
+    "precursor": 0.0003656357054504356,
+    "late": 0.000299462454267914
+  },
+  "relative_full_spread": 0.5804973350432998
+}

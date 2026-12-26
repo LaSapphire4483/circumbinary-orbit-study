@@ -1,0 +1,9 @@
+Direct regular maxima {'full': 0.06290400645070535, 'pre': 0.06309568763581544}
+       tag     full      pre    A1    scale  cadence    A2
+ whfast_dt 0.019675 0.018488 False 0.968495 1.010107 False
+whfast_dt2 0.021801 0.019628 False 0.904390 1.010244 False
+     ias15 0.006222 0.004982 False 1.321417 0.607020 False
+direct A3 0.9798680270940894 1.111898953243859
+variational A3 ias15 0.5501309289680589 0.5325926853250039
+variational A3 ias15_eps1e11 0.2038620842878079 0.17371340446931408
+raw comparison {'B1': 4, 'B2': 2, 'B1_5yr': 5}

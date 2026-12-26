@@ -1,0 +1,27 @@
+primary 1798261902.1923773 deadline 1798262622.1923773
+kepler 300 16.31
+static 300 27.51
+kepler 600 32.0
+coarse 300 36.86
+kepler 900 47.62
+fine 300 47.79
+coarse 600 61.03
+kepler 1200 64.24
+static 600 65.45
+kepler 1500 74.49
+kepler finished 1500 74.62
+fine 600 93.67
+coarse 900 94.4
+static 900 102.19
+coarse 1200 115.93
+coarse 1500 138.46
+coarse finished 1500 138.61
+static 1200 143.31
+fine 900 169.43
+static 1500 174.7
+static finished 1500 174.79
+fine 1200 201.21
+fine 1500 231.77
+fine finished 1500 231.84
+['finished', 'finished', 'finished', 'finished']
+batch seconds 231.90780973434448

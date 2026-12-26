@@ -1,0 +1,49 @@
+force relative error 1.2355631631190165e-15
+analytic Kepler 0.0006478894622791957 max position error 5.650964472895752e-07
+Kepler max absolute log diff 2.308297197828324e-07
+kepler max abs stage 4 state difference 0.0
+static max abs stage 4 state difference 0.0
+coarse max abs stage 4 state difference 0.0
+fine max abs stage 4 state difference 0.0
+offsets   case  lag  amplitude      offset     tangent  offset_abs_error  offset_rel_error  peak_at_boundary   ordinary  ordinary_abs_error tenfold
+kepler    6      1e-10 0.000647408 0.000647889       4.81228e-07       0.000742763       1.46752e-06  0.0190563           0.0184084    True
+kepler    6      1e-12 0.000647885 0.000647889       4.78218e-09       7.38117e-06       1.46752e-08  0.0675314           0.0668835    True
+kepler   32      1e-10 0.000630843 0.000647889       1.70468e-05         0.0263113       7.98562e-06 0.00857436          0.00792647    True
+kepler   32      1e-12 0.000647748 0.000647889       1.40976e-07       0.000217593       7.98562e-08  0.0176816           0.0170337    True
+kepler    1      1e-10 0.000647867 0.000647889       2.21457e-08       3.41813e-05       2.49465e-07        NaN                 NaN     NaN
+kepler    1      1e-09 0.000647668 0.000647889       2.21767e-07       0.000342291       2.49465e-06        NaN                 NaN     NaN
+kepler    4      1e-10 0.000647694 0.000647889       1.95497e-07       0.000301745       9.47054e-07        NaN                 NaN     NaN
+kepler    4      1e-09 0.000645895 0.000647889       1.99418e-06        0.00307797       9.47054e-06        NaN                 NaN     NaN
+  fine    6      1e-10   0.0035594  0.00355988       4.79836e-07        0.00013479       1.51971e-06  0.0248317           0.0212718    True
+  fine    6      1e-12  0.00355987  0.00355988       4.69454e-09       1.31874e-06       1.51971e-08   0.073509           0.0699491    True
+  fine   32      1e-10  0.00356884  0.00355988       8.95756e-06        0.00251625       0.000280874  0.0114829          0.00792299    True
+  fine   32      1e-12  0.00356002  0.00355988       1.43697e-07       4.03658e-05       2.80783e-06  0.0198591           0.0162992    True
+  fine    1      1e-10  0.00355981  0.00355988       6.58354e-08       1.84937e-05       2.56227e-07        NaN                 NaN     NaN
+  fine    1      1e-09  0.00355921  0.00355988       6.69442e-07       0.000188052       2.56227e-06        NaN                 NaN     NaN
+  fine    4      1e-10  0.00355961  0.00355988       2.64797e-07       7.43837e-05       1.03919e-06        NaN                 NaN     NaN
+  fine    4      1e-09  0.00355717  0.00355988       2.70981e-06       0.000761208       1.03919e-05        NaN                 NaN     NaN
+  case   method    scale   period  passes
+kepler   offset 0.013507 0.012978    True
+kepler ordinary 1.020568 1.069297   False
+static   offset 0.013326 0.012733    True
+static ordinary 0.942888 1.067294   False
+coarse   offset 0.002236 0.002119    True
+coarse ordinary 0.921901 1.015620   False
+  fine   offset 0.001171 0.001346    True
+  fine ordinary 0.879894 1.033272   False
+  case  start      r1a      r1b      r4a      r4b       gap   spread  passes
+kepler  12000 0.000067 0.000067 0.000074 0.000074  0.000000 0.095824   False
+kepler  19000 0.000049 0.000049 0.000042 0.000042  0.000000 0.156806   False
+static  12000 0.000078 0.000078 0.000051 0.000051 -0.000022 0.418805   False
+static  19000 0.000056 0.000056 0.000055 0.000055  0.000007 0.019412   False
+coarse  12000 0.002010 0.002010 0.002035 0.002035  0.001943 0.012483    True
+coarse  19000 0.009375 0.009375 0.009548 0.009548  0.009326 0.018296    True
+  fine  12000 0.002005 0.002006 0.002096 0.002096  0.001938 0.044475    True
+  fine  19000 0.012683 0.012684 0.012873 0.012873  0.012634 0.014887    True
+  case  precursor     late     full   full32  cadence_abs
+kepler   0.000073 0.000034 0.000648 0.000648 3.623275e-11
+static   0.000064 0.000060 0.000653 0.000653 1.513391e-11
+coarse   0.002002 0.009557 0.002979 0.002979 2.011877e-11
+  fine   0.002014 0.013091 0.003560 0.003560 1.476144e-11
+Q2 validated count 4
+{'Q1': True, 'Q2': True, 'Q3_p4_retest': True, 'Q4': True, 'advance': True, 'thresholds': {'precursor': 0.0003656357054504356, 'late': 0.000299462454267914}, 'relative_full_spread': 0.5804973350432998}

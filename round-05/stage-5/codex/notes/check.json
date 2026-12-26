@@ -1,0 +1,477 @@
+{
+ "queries": [
+  "有限时间李雅普诺夫指数 变分方程 引力多体 舍入误差",
+  "Lyapunov characteristic exponents Skokos review numerical computation",
+  "Second-order variational equations for N-body simulations",
+  "roundoff two nearby trajectories finite time Lyapunov two-particle method"
+ ],
+ "results": [
+  {
+   "url": "https://api.crossref.org/works?rows=3&query.bibliographic=%E6%9C%89%E9%99%90%E6%97%B6%E9%97%B4%E6%9D%8E%E9%9B%85%E6%99%AE%E8%AF%BA%E5%A4%AB%E6%8C%87%E6%95%B0%20%E5%8F%98%E5%88%86%E6%96%B9%E7%A8%8B%20%E5%BC%95%E5%8A%9B%E5%A4%9A%E4%BD%93%20%E8%88%8D%E5%85%A5%E8%AF%AF%E5%B7%AE",
+   "time": "2026-12-26T13:08:17.347558+08:00",
+   "failure": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "url": "https://api.crossref.org/works?rows=3&query.bibliographic=Lyapunov%20characteristic%20exponents%20Skokos%20review%20numerical%20computation",
+   "time": "2026-12-26T13:08:17.348383+08:00",
+   "articles": [
+    {
+     "title": [
+      "The Lyapunov Characteristic Exponents and Their Computation"
+     ],
+     "author": [
+      {
+       "given": "Ch.",
+       "family": "Skokos",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2009,
+        11,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-642-04458-8_2",
+     "update-to": null,
+     "relation": {
+      "is-part-of": [
+       {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1007/978-3-642-04458-8",
+        "asserted-by": "object"
+       }
+      ]
+     }
+    },
+    {
+     "title": [
+      "Computation of Lyapunov Characteristic Exponents Using Parallel Computing"
+     ],
+     "author": [
+      {
+       "given": "Hubertus F.",
+       "family": "von Bremen",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "California State Polytechnic University, Pomona, Pomona, CA"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Michael J.",
+       "family": "Bonilla",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "California State Polytechnic University, Pomona, Pomona, CA"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        11,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1115/imece2017-71757",
+     "update-to": null,
+     "relation": null
+    },
+    {
+     "title": [
+      "On the efficient numerical computation of covariant Lyapunov vectors"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-7810-1843",
+       "authenticated-orcid": false,
+       "given": "Jean-Jacq",
+       "family": "du Plessis",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-1313-2670",
+       "authenticated-orcid": false,
+       "given": "Malcolm",
+       "family": "Hillebrand",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2276-8251",
+       "authenticated-orcid": false,
+       "given": "Charalampos",
+       "family": "Skokos",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.physd.2026.135237",
+     "update-to": null,
+     "relation": null
+    }
+   ]
+  },
+  {
+   "url": "https://api.crossref.org/works?rows=3&query.bibliographic=Second-order%20variational%20equations%20for%20N-body%20simulations",
+   "time": "2026-12-26T13:08:17.348944+08:00",
+   "articles": [
+    {
+     "title": [
+      "Second-order variational equations for<i>N</i>-body simulations"
+     ],
+     "author": [
+      {
+       "given": "Hanno",
+       "family": "Rein",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Daniel",
+       "family": "Tamayo",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2016,
+        3,
+        17
+       ]
+      ]
+     },
+     "DOI": "10.1093/mnras/stw644",
+     "update-to": null,
+     "relation": null
+    },
+    {
+     "title": [
+      "Variational Evolution Problems"
+     ],
+     "author": null,
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        11,
+        23
+       ]
+      ]
+     },
+     "DOI": "10.1142/9789813229181_0010",
+     "update-to": null,
+     "relation": {
+      "is-part-of": [
+       {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1142/10686",
+        "asserted-by": "object"
+       }
+      ]
+     }
+    },
+    {
+     "title": [
+      "Variational Elliptic Problems"
+     ],
+     "author": null,
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        11,
+        23
+       ]
+      ]
+     },
+     "DOI": "10.1142/9789813229181_0009",
+     "update-to": null,
+     "relation": {
+      "is-part-of": [
+       {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1142/10686",
+        "asserted-by": "object"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "url": "https://api.crossref.org/works?rows=3&query.bibliographic=roundoff%20two%20nearby%20trajectories%20finite%20time%20Lyapunov%20two-particle%20method",
+   "time": "2026-12-26T13:08:17.349496+08:00",
+   "articles": [
+    {
+     "title": [
+      "Lyapunov indices with two nearby trajectories in a curved spacetime"
+     ],
+     "author": [
+      {
+       "given": "X.",
+       "family": "Wu",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "T.-Y.",
+       "family": "Huang",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "H.",
+       "family": "Zhang",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2006,
+        10,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.1103/physrevd.74.083001",
+     "update-to": null,
+     "relation": null
+    },
+    {
+     "title": [
+      "Finite-Time Lagrangian Transport Analysis: Stable and Unstable Manifolds of Hyperbolic Trajectories and Finite-Time Lyapunov Exponents"
+     ],
+     "author": [
+      {
+       "given": "Michal",
+       "family": "Branicki",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Stephen",
+       "family": "Wiggins",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2009,
+        8,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.21236/ada513245",
+     "update-to": null,
+     "relation": null
+    },
+    {
+     "title": [
+      "Finite time Lyapunov exponent estimation from sparse Lagrangian trajectories data using radial basis functions"
+     ],
+     "author": [
+      {
+       "given": "Yu Keung",
+       "family": "Ng",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "DOI": "10.14711/thesis-991012655669303412",
+     "update-to": null,
+     "relation": null
+    }
+   ]
+  },
+  {
+   "url": "https://arxiv.org/abs/1603.03424",
+   "time": "2026-12-26T13:08:17.782453+08:00",
+   "abstract": " Abstract:First-order variational equations are widely used in N-body simulations to study how nearby trajectories diverge from one another. These allow for efficient and reliable determinations of chaos indicators such as the Maximal Lyapunov characteristic Exponent (MLE) and the Mean Exponential Growth factor of Nearby Orbits (MEGNO). In this paper we lay out the theoretical framework to extend the idea of variational equations to higher order. We explicitly derive the differential equations that govern the evolution of second-order variations in the N-body problem. Going to second order opens the door to new applications, including optimization algorithms that require the first and second derivatives of the solution, like the classical Newton&#39;s method. Typically, these methods have faster convergence rates than derivative-free methods. Derivatives are also required for Riemann manifold Langevin and Hamiltonian Monte Carlo methods which provide significantly shorter correlation times than standard methods. Such improved optimization methods can be applied to anything from radial-velocity/transit-timing-variation fitting to spacecraft trajectory optimization to asteroid deflection. We provide an implementation of first and second-order variational equations for the publicly available REBOUND integrator package. Our implementation allows the simultaneous integration of any number of first and second-order variational equations with the high-accuracy IAS15 integrator. We also provide routines to generate consistent and accurate initial conditions without the need for finite differencing. ",
+   "title": "[1603.03424] Second-order variational equations for N-body simulations"
+  },
+  {
+   "url": "https://arxiv.org/abs/0811.0882",
+   "time": "2026-12-26T13:08:17.978218+08:00",
+   "abstract": " Abstract: We present a survey of the theory of the Lyapunov Characteristic Exponents (LCEs) for dynamical systems, as well as of the numerical techniques developed for the computation of the maximal, of few and of all of them. After some historical notes on the first attempts for the numerical evaluation of LCEs, we discuss in detail the multiplicative ergodic theorem of Oseledec \\cite{O_68}, which provides the theoretical basis for the computation of the LCEs. Then, we analyze the algorithm for the computation of the maximal LCE, whose value has been extensively used as an indicator of chaos, and the algorithm of the so--called `standard method&#39;, developed by Benettin et al. \\cite{BGGS_80b}, for the computation of many LCEs. We also consider different discrete and continuous methods for computing the LCEs based on the QR or the singular value decomposition techniques. Although, we are mainly interested in finite--dimensional conservative systems, i. e. autonomous Hamiltonian systems and symplectic maps, we also briefly refer to the evaluation of LCEs of dissipative systems and time series. The relation of two chaos detection techniques, namely the fast Lyapunov indicator (FLI) and the generalized alignment index (GALI), to the computation of the LCEs is also discussed. ",
+   "title": "[0811.0882] The Lyapunov Characteristic Exponents and their computation"
+  },
+  {
+   "url": "https://ui.adsabs.harvard.edu/abs/2016MNRAS.459.2275R/abstract",
+   "time": "2026-12-26T13:08:18.208848+08:00",
+   "failure": "'NoneType' object is not subscriptable"
+  },
+  {
+   "url": "https://api.openalex.org/works?per_page=3&search=%E6%9C%89%E9%99%90%E6%97%B6%E9%97%B4%E6%9D%8E%E9%9B%85%E6%99%AE%E8%AF%BA%E5%A4%AB%E6%8C%87%E6%95%B0%20%E5%8F%98%E5%88%86%E6%96%B9%E7%A8%8B%20%E5%BC%95%E5%8A%9B%E5%A4%9A%E4%BD%93%20%E8%88%8D%E5%85%A5%E8%AF%AF%E5%B7%AE",
+   "time": "2026-12-26T13:08:19.355789+08:00",
+   "titles": [
+    "第一章:时钟的房间——思想实验",
+    "螺旋全息数学原理:从自指到素数分布与 BSD 猜想的严密演绎 Principles of Spiral Holographic Mathematics:A Rigorous Deduction from Self-Reference to Prime Distribution and the BSD Conjecture",
+    "嬗变:无人可逃"
+   ]
+  },
+  {
+   "url": "https://api.crossref.org/works/10.1007/BF02128237",
+   "time": "2026-12-26T13:08:20.252333+08:00",
+   "failure": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "url": "https://api.crossref.org/works/10.1007/BF02128236",
+   "time": "2026-12-26T13:08:20.413899+08:00",
+   "failure": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "url": "https://api.crossref.org/works/10.1016/0375-9601(90)90092-3",
+   "time": "2026-12-26T13:08:20.772393+08:00",
+   "articles": [
+    {
+     "title": [
+      "Construction of higher order symplectic integrators"
+     ],
+     "author": [
+      {
+       "given": "Haruo",
+       "family": "Yoshida",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        1990,
+        11
+       ]
+      ]
+     },
+     "DOI": "10.1016/0375-9601(90)90092-3",
+     "update-to": null,
+     "relation": {}
+    }
+   ]
+  }
+ ]
+}

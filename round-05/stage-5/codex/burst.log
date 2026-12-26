@@ -1,0 +1,15 @@
+whfast_dt 104
+whfast_dt2 104
+ias15 104
+start              B1  B2
+n     kicks        
+32000 False   4   2
+      True    4   2
+64000 False   4   2
+      True    4   2
+complete              B1  B2
+n     kicks        
+32000 False   4   2
+      True    4   2
+64000 False   4   2
+      True    4   2
