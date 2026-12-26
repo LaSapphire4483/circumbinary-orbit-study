@@ -1,0 +1,56 @@
+{
+  "stage": "Stage6_Part2_R1_v2_Revisit",
+  "original_stage5_R1_preserved": "FAIL (2.67e-4 > 1e-4 on kepler_whfast_dt vs t_target; linear interp on s30 1224)",
+  "clock_audit": {
+    "kepler_ias15_2probe": {
+      "max_err_t_target": 1.0261269167699538e-08,
+      "max_err_t_recorded": 1.0261269167699538e-08
+    },
+    "kepler_whfast_dt_2probe": {
+      "max_err_t_target": 0.0002668476187537294,
+      "max_err_t_recorded": 0.0001532644002768535,
+      "max_err_t_int_step": 0.00018015737772003604
+    }
+  },
+  "max_s6_vs_s30_exact_rel_diff": 9.893107484934028e-08,
+  "max_kick_j_err": 0.0,
+  "max_star_var": 0.0,
+  "probe_count_1_vs_2_p7_ias15": {
+    "390_774": {
+      "rate_2probe": 0.00023267402953280395,
+      "rate_1probe": 0.00023267355994767335,
+      "abs_diff": 4.69585130600126e-10,
+      "rel_diff": 2.0182103328980284e-06
+    },
+    "780_1224": {
+      "rate_2probe": 0.0023497793106407694,
+      "rate_1probe": 0.0017431206781974293,
+      "abs_diff": 0.00060665863244334,
+      "rel_diff": 0.25817685503321086
+    },
+    "1230_1500": {
+      "rate_2probe": 0.009791050334062162,
+      "rate_1probe": 0.005958610575645643,
+      "abs_diff": 0.0038324397584165197,
+      "rel_diff": 0.39142274093759016
+    },
+    "0_1500": {
+      "rate_2probe": 0.0030611149993552476,
+      "rate_1probe": 0.0022262597945513804,
+      "abs_diff": 0.0008348552048038672,
+      "rel_diff": 0.27272912157162016
+    }
+  },
+  "R1_v2_pass": false,
+  "wall_sec": 292.6536201220006,
+  "units": {
+    "length": "AU",
+    "time": "yr",
+    "mass": "M_sun",
+    "velocity": "AU/yr",
+    "angle": "rad",
+    "G_ASTRO": 39.47841760435743,
+    "L0_SCALE_AU": 0.2999893524657287,
+    "V0_SCALE_AU_YR": 11.471677996038316
+  }
+}

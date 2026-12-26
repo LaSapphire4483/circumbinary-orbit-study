@@ -1,0 +1,7 @@
+# Round 05 Stage 6 (Neon Independent) — Exact Reproducibility Environment
+# Python 3.12.16 | GCC 13.3.0 (Ubuntu 24.04)
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
+rebound==5.2.5
