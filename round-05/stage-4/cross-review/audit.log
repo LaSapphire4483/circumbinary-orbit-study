@@ -1,0 +1,75 @@
+seal_prereg.txt 8 8bf22127b5538d2b8a62dbe6c4619cbd43808a39dee7d9e1771df15868f023a9
+seal_final.txt 62 3ace7a1a74f28a0837d68eab75c56e42a090056ee79fb8d9ea54419bad6ba236
+MANIFEST.sha256 55 a5b39668a70bb597ad55b64d207fefa3c43c4cfa21fac9d67413d09e0c902704
+T, H 23245.269879226656 15.496846586151104
+reconstructed probes 36
+                       ftle_mid_6k_12k  ftle_onset_12k_19k  ftle_unlock_19k_end  ftle_full_0_end
+tag                                                                                             
+ias15                        0.0002130           0.0022534            0.0185752        0.0047936
+ias15_eps1e11                0.0002487           0.0016749            0.0117336        0.0033058
+ias15_fd_safe                0.0002402           0.0020451            0.0092185        0.0031701
+ias15_shadow_plus1e10        0.0002513           0.0019983            0.0091847        0.0029267
+kepler_ias15                 0.0001148           0.0000728            0.0000307        0.0006485
+kepler_whfast_dt             0.0001148           0.0000728            0.0000306        0.0006485
+whfast_dt                    0.0005622           0.0020376            0.0114056        0.0034235
+whfast_dt2                   0.0003821           0.0010863            0.0095723        0.0027775
+A1 ratio vs maximum Kepler onset [27.99512716 14.92417758 30.95901351]
+A3 ias15 0.5501309289680545 0.5325926853249999
+A3 ias15_eps1e11 0.20386208428780767 0.17371340446930456
+original FD medians across direction scale               d1e-10              d1e-12          
+interval               s32        s6       s32        s6
+case                                                    
+ias15             0.002952  0.003017  0.009287  0.020161
+kepler_ias15      0.002022  0.001810  0.009818  0.024589
+kepler_whfast_dt  0.007721  0.015691  0.016861  0.062887
+whfast_dt         0.010000  0.020217  0.018917  0.068344
+whfast_dt2        0.011381  0.023453  0.020275  0.072049
+A2 relative difference of scale medians by interval
+whfast_dt [np.float64(1.0868649760339757), np.float64(0.6166828459141872)]
+whfast_dt2 [np.float64(1.0177113509726532), np.float64(0.5619107192586161)]
+ias15 [np.float64(1.4793703890135748), np.float64(1.0351958354832507)]
+     case    window  first  last        start          end     rate
+whfast_dt     early    390   774  6043.770251 11994.559343 0.000527
+whfast_dt precursor    780  1224 12087.540342 18968.140269 0.002072
+whfast_dt      late   1230  1500 19061.121393 23245.269973 0.011867
+whfast_dt      full      0  1500     0.000000 23245.269973 0.003423
+window                     early       full       late  precursor
+case                                                             
+codex_coarse          0.00036060 0.00297898 0.00955660 0.00200246
+codex_fine            0.00021400 0.00355988 0.01309062 0.00201385
+codex_kepler          0.00011627 0.00064789 0.00003429 0.00007313
+codex_static          0.00010844 0.00065292 0.00005989 0.00006375
+ias15                 0.00023267 0.00479366 0.01957824 0.00217484
+ias15_eps1e11         0.00023267 0.00330584 0.01149700 0.00183924
+ias15_shadow_plus1e10 0.00023540 0.00292671 0.00937698 0.00198287
+kepler_ias15          0.00011627 0.00064789 0.00003429 0.00007313
+kepler_whfast_dt      0.00011627 0.00064788 0.00003418 0.00007309
+whfast_dt             0.00052735 0.00342349 0.01186669 0.00207190
+whfast_dt2            0.00040758 0.00277747 0.01036821 0.00100095
+orthogonal, parallel, mean squared orthogonal whfast_dt 0.06186348929091222 0.9954222196613471 0.008553672040902141
+orthogonal, parallel, mean squared orthogonal whfast_dt2 0.05310519550758431 0.9982899978205643 0.003414549142457344
+orthogonal, parallel, mean squared orthogonal ias15 0.0526083125566188 0.9984040439727689 0.0031877984479923636
+      case sign  first_D  unlock  D_lead  phase_wrapped  phase_hybrid  lag_hybrid  first_geometry     lag    B1    B2  B1_5yr  max_pre_dr  max_pre_de  max_pre_dag  n_check  max_binary_vector_diff_au
+ whfast_dt    +  15481.3 21091.2 5609.86        15496.8       15000.9     6493.18         21494.1 5997.28 False False    True 0.000857368  0.00325002  0.000480309       36                          0
+ whfast_dt    -  16256.2 21091.2 4835.02        15496.8       15000.9     5997.28         20998.2 5501.38  True False    True  0.00164053  0.00786249  0.000814481       36                          0
+whfast_dt2    +  17712.9 21044.7 3331.82        17495.9       17495.9     3502.29         20998.2 3502.29  True  True    True  0.00225571   0.0112791   0.00034419       36                          0
+whfast_dt2    -  17232.5 21091.2 3858.71          17000       16504.1     4494.09         20998.2 3998.19  True False    True  0.00121434  0.00580684    0.0028625       36                          0
+     ias15    +  16132.2 21184.2 5051.97        15992.7       15992.7     5005.48         20998.2 5005.48  True  True    True  0.00320127   0.0119292    0.0013372       36                4.85482e-08
+     ias15    -  16395.7 21122.2 4726.54        15496.8       15496.8     5997.28         21494.1 5997.28 False False   False 0.000358082  0.00079502  0.000203768       36                5.90751e-08
+archived angle cadence / samples / theta 0.09999999999854481 42453 21348.3
+window, psi, lag 50 21390.0 -41.70000000000073
+window, psi, lag 100 21340.0 8.299999999999272
+100-yr bins 21400.0 21300.0 -100.0
+            case sign        phase_col    geom_col  n     first      last  slope_phase  R2_phase  slope_geom  R2_geom
+     4body_ias15    - dlam_wrapped_rad de_vec_20yr  6 1.199e+04 1.451e+04    0.0004407     0.321   0.0006726   0.6959
+     4body_ias15    -           hybrid de_vec_20yr  5 1.199e+04 1.399e+04    0.0005591    0.5489   0.0003599   0.5164
+     4body_ias15    + dlam_wrapped_rad de_vec_20yr  6 1.199e+04 1.451e+04    0.0007595    0.7933   0.0003912   0.6972
+     4body_ias15    +           hybrid de_vec_20yr  5 1.199e+04 1.399e+04    0.0005792     0.568   0.0003856     0.56
+ 4body_whfast_dt    - dlam_wrapped_rad de_vec_20yr  6 1.199e+04 1.451e+04    0.0005194    0.3263   0.0008497   0.2247
+ 4body_whfast_dt    -           hybrid de_vec_20yr  5 1.199e+04 1.399e+04    0.0004867    0.8591  -0.0003193   0.0773
+ 4body_whfast_dt    + dlam_wrapped_rad de_vec_20yr  6 1.199e+04 1.451e+04    0.0004745    0.2803    0.000805   0.2123
+ 4body_whfast_dt    +           hybrid de_vec_20yr  5 1.199e+04 1.399e+04    0.0004745    0.8688  -0.0003575   0.1042
+4body_whfast_dt2    - dlam_wrapped_rad de_vec_20yr  6 1.199e+04 1.451e+04   -0.0004133    0.1749   0.0004698   0.6562
+4body_whfast_dt2    -           hybrid de_vec_20yr  6 1.199e+04 1.451e+04    0.0004651     0.635   0.0004698   0.6562
+4body_whfast_dt2    + dlam_wrapped_rad de_vec_20yr 10 1.199e+04  1.65e+04    0.0004533    0.3299   0.0004087   0.7869
+4body_whfast_dt2    +           hybrid de_vec_20yr  6 1.199e+04 1.451e+04    8.521e-05    0.0125   0.0003359   0.4908

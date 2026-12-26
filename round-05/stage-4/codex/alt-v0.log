@@ -1,0 +1,9 @@
+start WH 64000 1798208427.2807708
+Traceback (most recent call last):
+  File "/workspace/r05-private4/src/alternate.py", line 40, in <module>
+    if __name__=='__main__':test(int(sys.argv[1]))
+                            ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/r05-private4/src/alternate.py", line 30, in test
+    if not np.isfinite(p).all():raise ValueError('invalid orbit')
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid orbit

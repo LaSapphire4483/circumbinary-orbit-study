@@ -1,0 +1,94 @@
+{
+  "10.1016/0375-9601(90)90092-3": {
+    "title": [
+      "Construction of higher order symplectic integrators"
+    ],
+    "container-title": [
+      "Physics Letters A"
+    ],
+    "DOI": "10.1016/0375-9601(90)90092-3",
+    "page": "262-268",
+    "issued": {
+      "date-parts": [
+        [
+          1990,
+          11
+        ]
+      ]
+    }
+  },
+  "10.1007/BF02128237": {
+    "title": [
+      "Lyapunov Characteristic Exponents for smooth dynamical systems and for hamiltonian systems; A method for computing all of them. Part 2: Numerical application"
+    ],
+    "container-title": [
+      "Meccanica"
+    ],
+    "DOI": "10.1007/bf02128237",
+    "page": "21-30",
+    "issued": {
+      "date-parts": [
+        [
+          1980,
+          3
+        ]
+      ]
+    }
+  },
+  "10.1007/BF02128236": {
+    "title": [
+      "Lyapunov Characteristic Exponents for smooth dynamical systems and for hamiltonian systems; a method for computing all of them. Part 1: Theory"
+    ],
+    "container-title": [
+      "Meccanica"
+    ],
+    "DOI": "10.1007/bf02128236",
+    "page": "9-20",
+    "issued": {
+      "date-parts": [
+        [
+          1980,
+          3
+        ]
+      ]
+    }
+  },
+  "10.1093/mnras/stv1257": {
+    "title": [
+      "whfast: a fast and unbiased implementation of a symplectic Wisdom–Holman integrator for long-term gravitational simulations"
+    ],
+    "container-title": [
+      "Monthly Notices of the Royal Astronomical Society"
+    ],
+    "DOI": "10.1093/mnras/stv1257",
+    "page": "376-388",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          7,
+          4
+        ]
+      ]
+    }
+  },
+  "10.3847/1538-3881/abcbfb": {
+    "title": [
+      "On the Estimation of Circumbinary Orbital Properties"
+    ],
+    "container-title": [
+      "The Astronomical Journal"
+    ],
+    "DOI": "10.3847/1538-3881/abcbfb",
+    "page": "25",
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          12,
+          11
+        ]
+      ]
+    }
+  }
+}

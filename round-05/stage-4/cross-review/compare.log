@@ -1,0 +1,62 @@
+max endpoint discrepancies in AU
+                         median           max  <lambda_0>
+case         sign                                        
+ias15        +     9.097395e-07  1.128043e-02           6
+             -     9.128164e-07  6.634920e-04           2
+kepler_ias15 +     5.731785e-10  2.487078e-09           0
+             -     5.769975e-10  2.475671e-09           0
+whfast_dt    +     1.325771e-05  9.640981e-04           4
+             -     1.307967e-05  2.795703e-03           9
+whfast_dt2   +     3.286043e-06  3.224438e-04           3
+             -     3.285115e-06  1.690939e-03           5
+primary
+        case sign window mask  G_limit   D_year   G_year      lag       G_at_D       peak_G  missing_groups
+codex_coarse    +   full  all     0.01 16697.85 21036.97 4339.117 0.0006183631    0.3046153               0
+codex_coarse    -   full  all     0.01 16310.43 20494.58 4184.149 0.0008916028    0.2986719               0
+  codex_fine    +   full  all     0.01  16465.4 20494.58  4029.18 0.0002739715      0.30843               0
+  codex_fine    -   full  all     0.01 15535.59    20882 5346.412 0.0002016769    0.3180571               0
+codex_kepler    +   full  all     0.01      NaN      NaN      NaN          NaN 6.765186e-10               0
+codex_kepler    -   full  all     0.01      NaN      NaN      NaN          NaN 6.735779e-10               0
+codex_static    +   full  all     0.01      NaN      NaN      NaN          NaN 9.843647e-07               0
+codex_static    -   full  all     0.01      NaN      NaN      NaN          NaN 9.826591e-07               0
+       ias15    +   full  all     0.01 16697.85 20727.03  4029.18 0.0004755813    0.3123247               0
+       ias15    -   full  all     0.01  16465.4 21036.97  4571.57 0.0001552359    0.3170135               0
+kepler_ias15    +   full  all     0.01      NaN      NaN      NaN          NaN 6.755937e-10               0
+kepler_ias15    -   full  all     0.01      NaN      NaN      NaN          NaN 6.754583e-10               0
+   whfast_dt    +   full  all     0.01 15535.59 18634.96 3099.369 0.0002059948    0.2929249               0
+   whfast_dt    -   full  all     0.01 16310.43 21036.97 4726.538 0.0003302543    0.2911281               0
+  whfast_dt2    +   full  all     0.01 18789.93 21036.97 2247.043 0.0004010516    0.3034192               0
+  whfast_dt2    -   full  all     0.01 17317.73 20804.52  3486.79 0.0006810342     0.308401               0
+sensitivity check
+                                min          max  count
+window mask    G_limit                                 
+full   all     0.005    1317.231960  4571.569743     10
+               0.010    2247.042763  5346.412072     10
+               0.020    2247.042763  5656.349064     10
+       exclude 0.005    1317.231960  4571.569743     10
+               0.010    2247.042763  5346.412072     10
+               0.020    2247.042763  5656.349064     10
+half   all     0.005    1317.231960  4571.569743     10
+               0.010    2247.042763  5346.412072     10
+               0.020    2247.042763  5656.349064     10
+       exclude 0.005    1317.231960  4571.569743     10
+               0.010    2247.042763  5346.412072     10
+               0.020    2247.042763  5656.349064     10
+                            min           max
+case         sign                            
+codex_coarse +     21036.969241  21036.969241
+             -     20494.579610  20494.579610
+codex_fine   +     20494.579610  20494.579610
+             -     20882.000775  20882.000775
+codex_kepler +              NaN           NaN
+             -              NaN           NaN
+codex_static +              NaN           NaN
+             -              NaN           NaN
+ias15        +     20727.032309  20727.032309
+             -     21036.969241  21036.969241
+kepler_ias15 +              NaN           NaN
+             -              NaN           NaN
+whfast_dt    +     18634.958085  18634.958085
+             -     21036.969309  21036.969309
+whfast_dt2   +     21036.969281  21036.969281
+             -     20804.516583  20804.516583

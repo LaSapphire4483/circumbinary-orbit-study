@@ -1,0 +1,18 @@
+ias15 + 80 max high-res mismatch 0.00015311819053640083 max D and G changes 0.0017321116780506518 0.0001919238036905968
+ias15 - 80 max high-res mismatch 1.0706883678404743e-05 max D and G changes 0.00037300247710905787 1.3968192313390526e-05
+whfast_dt + 88 max high-res mismatch 0.00027374336570106693 max D and G changes 0.00021174860693065622 1.576674983454207e-05
+whfast_dt - 88 max high-res mismatch 0.00043844388994243095 max D and G changes 0.00028230126137351874 1.6379315790522597e-05
+whfast_dt2 + 78 max high-res mismatch 4.7142182279864166e-05 max D and G changes 0.0001900713158655698 1.223298598213192e-05
+whfast_dt2 - 78 max high-res mismatch 0.0001438631329159499 max D and G changes 0.00011111814172889978 5.477570324192993e-05
+ias15 + D event shift 0.0
+ias15 + G event shift 0.0
+ias15 - D event shift 0.0
+ias15 - G event shift 0.0
+whfast_dt + D event shift 0.0
+whfast_dt + G event shift 0.0
+whfast_dt - D event shift 0.0
+whfast_dt - G event shift 0.0
+whfast_dt2 + D event shift 0.0
+whfast_dt2 + G event shift 0.0
+whfast_dt2 - D event shift 0.0
+whfast_dt2 - G event shift 0.0

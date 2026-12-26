@@ -1,0 +1,6 @@
+Secondary cross-method diagnostic for P4. WHFast, 64000 steps/segment, four reset shadows, no free shadows. Specified during primary run before processing any outcomes.
+2026-12-25T22:20:26+08:00
+6bebd0d2279a6cecceb6d73d77c29490812482cb36c351684122fa462ab8bf96  src/alternate.py
+V0 invalid in WHFast. Two massless particles at each amplitude occupied identical initial locations. Split by reset period so there are no coincident particles. Preserve the two amplitudes in each. No change to primary calculation.
+2026-12-25T22:20:47+08:00
+3cc878c0d6b8f880e8e06012af862878b1725bdcca04b76b1458e20442513e07  src/alternate.py

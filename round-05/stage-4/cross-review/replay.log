@@ -1,0 +1,13 @@
+kepler_ias15 ref 1500 max endpoint error 2.4048973911876064e-09
+whfast_dt2 ref 1500 max endpoint error 0.000256713140480315
+ias15 plus1e10 1500 max endpoint error 0.011280434061712141
+ias15 ref 1500 max endpoint error 0.00013456974472374864
+whfast_dt ref 1500 max endpoint error 0.0009640980667777031
+kepler_ias15 plus1e10 1500 max endpoint error 2.4870780003030912e-09
+whfast_dt plus1e10 1500 max endpoint error 0.0002610547175577703
+whfast_dt2 plus1e10 1500 max endpoint error 0.00032244382272482967
+ias15 minus1e10 1500 max endpoint error 0.0006634920333004841
+kepler_ias15 minus1e10 1500 max endpoint error 2.4756707240830105e-09
+whfast_dt minus1e10 1500 max endpoint error 0.0027957026031525723
+whfast_dt2 minus1e10 1500 max endpoint error 0.0016909388666759499
+seconds 199.9735391139984

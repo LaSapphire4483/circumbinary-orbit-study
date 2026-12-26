@@ -1,0 +1,27 @@
+start 1798208381.8151894
+kepler 300 3.76
+static 300 5.66
+kepler 600 7.5
+coarse 300 9.12
+kepler 900 10.06
+kepler 1200 12.28
+kepler 1500 14.71
+fine 300 14.79
+kepler finished 1500 15.04
+coarse 600 15.19
+static 600 15.5
+coarse 900 21.68
+static 900 26.14
+coarse 1200 27.93
+fine 600 34.0
+coarse 1500 34.19
+coarse finished 1500 34.42
+static 1200 35.05
+static 1500 41.22
+static finished 1500 41.57
+fine 900 45.83
+fine 1200 57.45
+fine 1500 69.89
+fine finished 1500 70.34
+['finished', 'finished', 'finished', 'finished']
+done 1798208452.2022383
