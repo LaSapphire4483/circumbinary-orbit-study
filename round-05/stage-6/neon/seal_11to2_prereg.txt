@@ -1,0 +1,10 @@
+23368ddd0a1f69d72d0a30ec453462b03524fceaf0f2ae5fd3e86f6224f94eff  round-05/stage-6/neon/literature_11to2.zh.md
+3110d196f36d7dd5c7398bae0c51a9d8c296d2b3c71961114a7a765238f48fc5  round-05/stage-6/neon/literature_11to2.en.md
+0ee6d9a0767d07e83b4a840de555aa6b6783ab284dc3996e1f121cc0d3f0f8c3  round-05/stage-6/neon/preregistration_11to2.zh.md
+7520395c485ab26bbae314f7ab690be2986b12ba27fcef5eb793f57155200da7  round-05/stage-6/neon/preregistration_11to2.en.md
+b78774873e1d5afeaf18a990dd44d527aa82fef2df2229d2f48e996bade7d6cf  round-05/stage-6/neon/src/gen_hansen_header.py
+454c8be6c765afd2de1d250dff1cefd68fda329e39d06344d05dd40a3433a74b  round-05/stage-6/neon/src/hansen_coeffs.h
+af88f3ad1a7e6f09044c9ef342938d837d81f4573da1b2836a6cfb6267d83157  round-05/stage-6/neon/src/canonical_11to2.c
+5d8cf693f3c905b4657c2dd85dcddb466146d74e14aa441123940534504f2f83  round-05/stage-6/neon/src/run_s6_p2_r1_revisit.py
+2c7c98c1ea645e165d77fd357f865b0f9e41598eec35e2a3a7308428a37d3efb  round-05/stage-6/neon/src/run_s6_p2_11to2_causal.py
+16d5a1d9d374f4d480ffb2a8ac1aacbb37145c9028aedb6145635b60d1ff55a2  round-05/stage-6/neon/src/run_s6_p2_p0_p15_extension.py
