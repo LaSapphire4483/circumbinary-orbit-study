@@ -1,0 +1,10 @@
+{
+  "seam_state_diff": 0.0,
+  "seam_time_diff": 0.0,
+  "t_1300": 20145.900561996434,
+  "s11_vs_s10_3seg_rk8_64k_max_diff": 0.0,
+  "max_dbin_1301_err_rk8_128k_AU": 6.50868248186498e-15,
+  "exact_128k_steps_all_arms": true,
+  "exact_2_homothety_kicks_per_seg": true,
+  "pass": true
+}
