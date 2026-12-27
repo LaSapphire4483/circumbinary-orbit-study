@@ -1,0 +1,10 @@
+item,neon_s11_blinded_verdict,stage10_codex_or_review,comparison_status,root_cause_or_detail
+p1a_quarter_050_025,1380 (7/7 settings),1380 (Codex 32k/64k all 4 clocks),exact_match,Exact 0-edge agreement across all clocks and settings
+p1a_base_control,1384 (tol14 & rk8_64k-160k); 1385 (tol13); 1387 (tol12),1384 (Codex 32k/64k),exact_match_highres,5/6 high-precision settings match 1384 exactly (+1 on tol13)
+p1a_half_050_050,1406 (tol14 & rk8_64k-160k); 1407 (tol13); 1435 (tol12),1406 (Codex 32k/64k all 4 clocks),exact_match_highres,5/6 high-precision settings match 1406 exactly (+1 on tol13)
+p1a_gap_403yr,26 segs / 402.918 yr (5/6 high-res); 27 segs (tol13),26 segs / 402.918 yr (smooth_pair.csv),replicated_within_26pm1,Ordering 7/7; gap 26+/-1 on 6/6 high-res; 1301 diffs match smooth_pair.csv to 7-8 digits
+p1a_1301_da_de_douter,"da=+3.967e-6 AU, de=-1.239e-5, dth=+0.092190 deg","da=+3.967e-6 AU, de=-1.239e-5, dth=+0.092190 deg",exact_7digit_match,dpsi10=-0.009648 deg and dpsi11=-0.019832 deg also match smooth_pair.csv to 7 digits
+p1b_ramp050_m025,1425 (rk8_96k/128k/160k/192k); 1446 (64k); adaptive scattered,1424 (Codex 64k); 1425 (Codex 96k/128k/160k),resolved_across_teams,22-edge 64k discrepancy disappears upon refinement; both codebases lock on 1425 at 96k-192k
+p1b_m025_ordering_vs_step,ramp < step (<-75 segs on 96k-160k; step >1500 6/6 high-res),ramp < step (Codex 32k-160k; step >1500),exact_match,Negative ordering T(0.25,0.5) < T(0.25,0) fully confirmed across both codebases
+p1b_ramp010_m050,Crosses 1423 (96k-160k) / 1429 (192k) / 1412 (tol14) / 1424 (tol145),Censored >1500 (Codex 64k-160k; abs_max=81.057 deg),unresolved_fp64_roundoff_split,Opposite-sign FP64 binary phase roundoff (~2e-6 rad by seg 1400; |d_ab|~1e-12 AU over 43k binary orbits) splits N160 vs C160 at seg 1395-1405 separatrix
+s10_sec41_erratum,"max 4.065404 deg (1300) / 2.119996 deg (1360); 0/42 event changes","4.065404 deg (1300) / 2.119996 deg (1360); 0 event changes",exact_match,Erratum confirmed: Stage 10 prose Sec 4.1 misquoted Part 1 ceiling (2.13 deg); archived CSV was accurate
