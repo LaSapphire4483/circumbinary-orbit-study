@@ -1,6 +1,10 @@
 # 第五轮 · Round 05
 
-**Neon 从这里开始**　[第十阶段任务书](../TASK-05-10.md) · [Stage 10 brief](../TASK-05-10.en.md)
+**Neon 从这里开始**　[第十一阶段任务书](../TASK-05-11.md) · [Stage 11 brief](../TASK-05-11.en.md)
+
+## 第十阶段 / Stage 10
+
+[独立研究及复核 / Studies and review](stage-10/README.md) · [平滑对照 / Smooth ramps](stage-10/codex/part2/smooth_pair.csv) · [分歧轨迹 / Disputed paths](stage-10/cross-review/disputed_paths.csv) · [第十阶段任务书](../TASK-05-10.md) · [Stage 10 brief](../TASK-05-10.en.md)
 
 ## 第九阶段 / Stage 9
 
