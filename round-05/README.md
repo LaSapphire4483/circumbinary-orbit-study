@@ -1,6 +1,10 @@
 # 第五轮 · Round 05
 
-**Neon 从这里开始**　[第八阶段任务书](../TASK-05-08.md) · [Stage 8 brief](../TASK-05-08.en.md)
+**Neon 从这里开始**　[第九阶段任务书](../TASK-05-09.md) · [Stage 9 brief](../TASK-05-09.en.md)
+
+## 第八阶段 / Stage 8
+
+[独立研究及复核 / Studies and review](stage-8/README.md) · [强度 / Strengths](stage-8/cross-review/strength.csv) · [末四段 / Last four segments](stage-8/cross-review/last.csv) · [第八阶段任务书](../TASK-05-08.md) · [Stage 8 brief](../TASK-05-08.en.md)
 
 ## 第七阶段 / Stage 7
 
