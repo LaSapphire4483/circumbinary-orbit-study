@@ -1,0 +1,17 @@
+{
+  "p01": {
+    "seam_state_diff": 0.0,
+    "seam_time_diff": 0.0,
+    "n_edges": 1501
+  },
+  "p06": {
+    "seam_state_diff": 0.0,
+    "seam_time_diff": 0.0,
+    "n_edges": 1501
+  },
+  "p09": {
+    "seam_state_diff": 0.0,
+    "seam_time_diff": 0.0,
+    "n_edges": 1501
+  }
+}
