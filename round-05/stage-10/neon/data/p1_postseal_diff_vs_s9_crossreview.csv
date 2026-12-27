@@ -1,0 +1,14 @@
+item,neon_s10_blinded_value,s9_crossreview_value,diff_or_relation,explanation
+crossing_edge_tol13_s1,1416,1416 (Neon S9 / Codex),exact_match,Identical first crossing edge (-180 deg) with 0 returns and 0 guards
+crossing_edge_tol13_s16k,1416,1416 (Codex free / bridges),exact_match,Single-pass dense adaptive tol13 stays locked to edge 1416
+crossing_edge_rk8_64k_s1_and_s16k,1416,1416 (Codex RK8 32k/64k),exact_match,Fixed-step RK8 64k matches edge 1416 at both s1 and s16k with zero drift
+crossing_edge_tol12_s1,1416,1416 (Neon S9 tol12),exact_match,Edge-only tol12 matches Stage 9 exactly (s10_vs_s9 max state diff = 0.0)
+crossing_edge_tol12_s16k,1414,1416 (bridges.csv per-seg reset tol12),minus_2_segments,Single-pass dense tol12 step-resets perturb adaptive trajectory by -2 segs; bridges.csv reset each segment to Neon S9 s1 edge states
+peak_S10_11_tol13_s16k,0.497108,0.497390 (n=32k) / 0.497633 (n=64k),-0.000282 / -0.000525,Pure cadence difference near sharp start peak at seg 1360.006 (16k vs 32k/64k samples/seg); both strictly << 1
+peak_S10_11_rk8_64k_s16k,0.497108,0.497 (Codex free),-0.0005 vs bridges 64k,Matches Codex free-integrated 0.497 to 3 significant figures
+peak_S11_12_tol13_incl_cross,0.752953 (strict_pre 0.752334),0.753184 (bridges tol13 n=32k/64k) / 0.753 (Codex free),-0.000231,Virtually exact agreement between single-pass free integration and per-segment bridges
+peak_S11_12_rk8_64k_incl_cross,0.753432 (strict_pre 0.751353),0.753 (Codex free) / 0.753184 (bridges tol13),+0.000248,Matches Codex independent free trajectory (~0.753) and tol13 bridges to ~2e-4
+peak_S11_12_tol12_incl_cross,0.862244 (strict_pre 0.855582),0.759178 (bridges tol12 n=32k/64k),+0.103066,Trajectory shift on free dense tol12_s16k (crosses at 1414 instead of 1416) raises peak S11_12 to 0.862; still strictly < 1
+joint_occupancy_1360_no10_ramp1,0 samples (all 3 dense settings),0 samples (all bridges & Codex 58+6 runs),exact_match,Zero simultaneous two-band occupancy across every active pair and setting
+joint_occupancy_1360_base,0 samples (all 3 dense settings),0 samples (Codex 1381-1385 dense check),exact_match,Even when S10_11 > 1 on baseline (peak 1.447) joint occupancy stays strictly 0
+post_cross_returns_1360_no10_ramp1,0 returns through seg 1500 (all 6 runs),not crossed back (continuous escape past -180),consistent,first_cross_edge == first_3consec_edge on all 6 runs; canonical and physical-velocity edges identical
