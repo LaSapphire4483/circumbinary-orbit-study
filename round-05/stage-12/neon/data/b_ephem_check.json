@@ -1,0 +1,32 @@
+{
+  "anchors_sha256": "93cb90f83ad87dcb386016f766df70b208c6ca5754fffc52ea50197de9b9bdf9",
+  "anchors_sha256_matches_task": true,
+  "manifest_files_verified": 15,
+  "cells_blocks_verified": 200,
+  "cell_block_nbytes": 22609920,
+  "probes_verified_rows": 336,
+  "probes_verified_hex_values": 4032,
+  "ep_double_seg1300_i0_c0_diff_vs_post_opening_kick": 8.881784197001252e-16,
+  "ep_double_seg1300_i0_c0_diff_vs_raw_edge1300": 5.1974977642643694e-05,
+  "edge1300_massive_bitwise_matches_p09_states70": true,
+  "gcc_version": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "compile_flags": [
+    "-std=c11",
+    "-O3",
+    "-march=native",
+    "-fno-math-errno",
+    "-ffp-contract=off",
+    "-fno-fast-math",
+    "-Wall",
+    "-Wextra",
+    "-shared",
+    "-fPIC"
+  ],
+  "float_precisions": {
+    "rk8_d": "IEEE-754 binary64 (53-bit mantissa, eps=2.220e-16)",
+    "gl6_d": "IEEE-754 binary64 (53-bit mantissa, 3-stage symplectic IRK6)",
+    "rk8_ld": "x87 80-bit extended long double (64-bit mantissa, eps=1.084e-19)",
+    "rk8_q128": "IEEE-754 binary128 __float128 (113-bit mantissa, eps=1.926e-34)"
+  },
+  "cache_dir": "/tmp/s12_ephem_cache"
+}

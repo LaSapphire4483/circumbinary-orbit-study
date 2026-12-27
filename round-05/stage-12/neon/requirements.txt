@@ -1,0 +1,8 @@
+# Stage 12 Neon Independent — Runtime & Build Environment
+# OS: Ubuntu 24.04 (x86_64)
+# Compiler: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 (with libquadmath, libm)
+# Python: 3.12.16
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2

@@ -1,0 +1,25 @@
+{
+  "qwide_vs_q64_max_edge_diff": 0.0,
+  "completed_counts": {
+    "common_ep_double_runs": 22,
+    "segregated_ep_extended_runs": 3,
+    "segregated_ftle_perturbation_runs": 8,
+    "total_partB_full_200seg_runs": 33
+  },
+  "budget_stopped_runs": [
+    {
+      "tag": "b_w10_rk8_q128_q128_epdbl_96000_and_128000",
+      "reason": "1-segment benchmark took 36.45 s -> projected 200-segment runtime ~7,289 s (96k) / ~9,719 s (128k), exceeding preregistered 500 s batch budget",
+      "seg0_calibration": {
+        "wall_sec_1seg_96k": 36.45,
+        "seg1301_pos_diff_vs_rk8_ld_epdbl_96k_AU": 4.202295205518533e-15,
+        "seg1301_max_state_diff_vs_rk8_ld_epdbl_96k": 1.687538997430238e-13,
+        "guards": 0
+      }
+    },
+    {
+      "tag": "b_w10_rk8_ld_ld_epext_160000",
+      "reason": "Projected ~755 s wall time (based on 453.6 s at 96k) exceeded 600 s single-command ceiling; ep_extended 96k & 128k both completed and converged to 1.685e-15 AU at edge 1301 and 6.44 deg at edge 1500"
+    }
+  ]
+}
