@@ -1,0 +1,12 @@
+team   start
+Codex  1300     30
+       1360      4
+Neon   1300     42
+       1360     12
+post   1300     16
+dtype: int64
+Returns, guards, nonmatching clocks 0 0 0
+Max time residual 7.275957614183426e-12 Max physical residual 1.7763568394002505e-15
+Max physical angular difference step0 tol12 4.065404141247427
+Max physical angular difference full tol12_s16k 2.1199958143051845
+Max physical angular difference w10 rk8_64k 3.8012185979172273

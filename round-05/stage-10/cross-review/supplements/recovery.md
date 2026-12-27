@@ -1,0 +1,5 @@
+# Output recovery · 输出恢复
+
+First launch used the archived original.py. A legacy star import replaced the solver module name with a same-named function. Workers computed trajectories but attempted to write to part2/ instead of supplements/. No sealed inputs were written. An early check during execution revealed the error. The missing directory was created within the isolated review directory to retain subsequent finished trials. Saved files are copied intact. Only omitted files are rerun using the same jobs, limits, tests, source, starting states and numerical settings. The technical retry has a separate 600-second upper bound with at most four worker processes. No changes to event, guard or comparison rules. The corrected postcheck.py imports the solver by explicit alias after importing the observer and asserts the destination before launch. The original driver and launch log are retained.
+
+补算第一批中部分文件写出失败。原因是旧版通配导入将同名模块覆盖。修正单独的复核驱动程序并验证输出目录，保留首次运行日志和可用数据，仅重算未写出的任务。第二次运行单独计时，未更改原始封存包及积分设置。

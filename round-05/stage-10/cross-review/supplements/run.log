@@ -1,0 +1,52 @@
+part2/m497_96000.npz ok 1500 0 129.7 s
+part2/m503_96000.npz ok 1500 0 121.4 s
+part2/w02_96000.npz ok 1500 0 110.4 s
+part2/m506_96000.npz ok 1500 0 132.4 s
+part2/step50_96000.npz ok 1500 0 79.7 s
+part2/w10_96000.npz ok 1500 0 107.7 s
+part2/m494_64000.npz ok 1500 0 69.7 s
+part2/m497_64000.npz ok 1500 0 81.4 s
+part2/m506_64000.npz ok 1500 0 75.1 s
+part2/m503_64000.npz ok 1500 0 76.9 s
+part2/w02_64000.npz ok 1500 0 72.7 s
+part2/w10_64000.npz ok 1500 0 59.3 s
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "/workspace/stage10-review/round-05/stage-10/cross-review/src/integrate.py", line 86, in follow
+    np.savez_compressed(fn,states=states,stats=stats,cols=cols,dense=dense,fine=fine,peak=peak,offsets=fractions,
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 766, in savez_compressed
+    _savez(file, args, kwds, True, allow_pickle=allow_pickle)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 792, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 112, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/zipfile/__init__.py", line 1353, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'part2/m494_96000.npz'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/stage10-review/round-05/stage-10/cross-review/postcheck.py", line 31, in <module>
+    if __name__=='__main__':
+                             
+  File "/workspace/stage10-review/round-05/stage-10/cross-review/postcheck.py", line 22, in run
+    until=time.monotonic()+600
+                               
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/multiprocessing/pool.py", line 774, in get
+    raise self._value
+FileNotFoundError: [Errno 2] No such file or directory: 'part2/m494_96000.npz'

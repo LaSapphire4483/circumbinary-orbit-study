@@ -1,0 +1,5 @@
+# Stage 10 only · 封存后的定向复算
+
+The six Neon probes and both teams' results are known. This is a post-exchange check with the unchanged Codex Stage 10 DOP853 source, restricted to V1 phase 9 at edge 1300. No blind or novel predictions. Rerun all six Neon probes at 64000 and 96000 steps per segment. Repeat the central step at 96000 (use sealed 64000 as paired control). For the ambiguous w=0.1 probe add 128000 and 160000. For the m=0.25, w=0.5 common arm, add 160000 to the previously archived 32000 through 128000. Use the original guards and history, four workers, 600 s total cutoff. Keep all censored, failed or inconsistent results. Compare edge clocks, physical velocity, signs and returns on common valid windows. Report all offsets, with no ranking by agreement. A tie at the horizon is unresolved. Any change between event and no event, or a spread above three edges, is flagged. No claim of asymptotic convergence or mechanism identification.
+
+只使用已交换的第十阶段试验条件。已见双方报告，补算为知情复验，不能回填到双方的原始盲验记录。完整保留数值分歧。时间见同目录记录。

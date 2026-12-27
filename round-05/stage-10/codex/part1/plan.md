@@ -1,0 +1,9 @@
+# 第十阶段第一部分 · Stage 10, Part 1
+
+2026-12-27 AWST. V1 p09 only. Known target, self-replication using the previous Codex force and a single-tracer implementation. I saw Stage 9 and wrote its review. No Stage 10 Neon data. Preserve the decisions even if they disagree.
+
+再检验 1360 起点的渐退反例。两档固定步长各作原引力与渐退，按第十阶段任务书检验。已知上轮读数，属于公开目标的自检。预测两档渐退在 1416 附近首次越线，越线段结束前 10 与 11、11 与 12 的有效名义重叠指标均低于 1，无共同占带。若任一有效指标触及 1、两带有共同命中、越线缺失或不稳定，保留分歧。文献背景沿用第九阶段的宽度近似，详细机制待检。
+
+- Free DOP853 propagation from edge 1360 to 1500, H/32000 and H/64000. B is unmodified. R removes 10 over one segment by a half cosine. Keep the same contraction at both ends of each whole segment. Stop at the last valid edge before a failed force or sample check (prograde, 0 < a < 5 AU, e ≤ 0.44 and d/(2a) ≤ 0.21). Save partial work on reaching 300 s wall time for the four integrations on at most four workers. Never use invalid states for inference.
+- First canonical crossing and three-edge persistence, returns to the band and physical-velocity crossing per brief. Report exact edge agreement and allow one edge for numerical event resolution separately. Compare retained S on fully sampled paths through and excluding the crossing segment. Report inactive pairs separately. The comparison resolves the geometric claim only if both maxima stay below unity by more than their inter-resolution change. Require no joint occupancy. Test decimation over every offset at H/500.
+- Verify H and initial seams, zero perturbation, unit plateau and midpoint, edge vs complex-angle scorer, clock continuity, binary plus companion energy and angular momentum changes within each gravitational leg (flag relative errors >1e-8). Cross-check peak widths by distinct quadrature (absolute S tolerance 1e-5, much smaller than the known gap). Store segment records, sampled states and peak exemplars. Distinguish missing internal peaks from mathematical exclusion. Compare with earlier free runs only after the initial verdict.

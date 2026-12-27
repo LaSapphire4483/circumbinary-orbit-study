@@ -1,0 +1,4 @@
+part1/base_32000.npz ok 1500 0 6.2 s
+part1/base_64000.npz ok 1500 0 19.6 s
+part1/full_32000.npz ok 1500 0 25.6 s
+part1/full_64000.npz ok 1500 0 44.3 s

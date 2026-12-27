@@ -1,0 +1,6 @@
+Missing outputs before technical retry [(1300, 96000, 'm494'), (1300, 160000, 'ramp25'), (1300, 128000, 'w10'), (1300, 160000, 'w10')]
+supplements/m494_96000.npz ok 1500 0 110.4 s
+supplements/w10_128000.npz ok 1500 0 143.7 s
+supplements/ramp25_160000.npz ok 1500 0 167.5 s
+supplements/w10_160000.npz ok 1500 0 177.9 s
+Recomputed 16

@@ -1,0 +1,458 @@
+[
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=planetary%20resonance%20capture%20migration%20rates%20eccentricity%20phase%20review%20separatrix%20crossing",
+    "time": "2026-12-27T12:53:37.162417+08:00",
+    "code": 200,
+    "hash": "df1e990fa3c15d14b197fdb42dde65abe7aa858fc208baba6dc7fd8a3412e35a",
+    "hits": [
+      {
+        "title": [
+          "Eccentricity Excitation and Apsidal Resonance Capture in the Planetary System υ Andromedae"
+        ],
+        "DOI": "10.1086/341617",
+        "issued": {
+          "date-parts": [
+            [
+              2002,
+              9
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 54,
+        "relation": null,
+        "authors": [
+          "Chiang",
+          "Murray"
+        ]
+      },
+      {
+        "title": [
+          "Resonant Capture and Separatrix Crossing in Dual-Spin Spacecraft"
+        ],
+        "DOI": "10.1023/a:1008393913849",
+        "issued": {
+          "date-parts": [
+            [
+              1999,
+              2
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 19,
+        "relation": null,
+        "authors": [
+          "Haberman",
+          "Rand",
+          "Yuster"
+        ]
+      },
+      {
+        "title": [
+          "Acceleration of planetary migration: Resonance crossing and planetesimal ring"
+        ],
+        "DOI": "10.1051/0004-6361/202554818",
+        "issued": {
+          "date-parts": [
+            [
+              2025,
+              9,
+              30
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 1,
+        "relation": null,
+        "authors": [
+          "Li",
+          "Zhou",
+          "Zhang"
+        ]
+      },
+      {
+        "title": [
+          "EFFECTS OF TURBULENCE, ECCENTRICITY DAMPING, AND MIGRATION RATE ON THE CAPTURE OF PLANETS INTO MEAN MOTION RESONANCE"
+        ],
+        "DOI": "10.1088/0004-637x/726/1/53",
+        "issued": {
+          "date-parts": [
+            [
+              2010,
+              12,
+              14
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 27,
+        "relation": null,
+        "authors": [
+          "Ketchum",
+          "Adams",
+          "Bloch"
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=circumbinary%20evection%20resonance%20capture%20migration%20phase%20forcing",
+    "time": "2026-12-27T12:53:37.164037+08:00",
+    "code": 200,
+    "hash": "6ae488125caddbc5d1b2da03eeb731ccf999cfb2431bf44ed177cd81bf9cce04",
+    "hits": [
+      {
+        "title": [
+          "Disruption of planetary orbits through evection resonance with an external companion: circumbinary planets and multiplanet systems"
+        ],
+        "DOI": "10.1093/mnras/stw890",
+        "issued": {
+          "date-parts": [
+            [
+              2016,
+              4,
+              15
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 23,
+        "relation": null,
+        "authors": [
+          "Xu",
+          "Lai"
+        ]
+      },
+      {
+        "title": [
+          "Analytical Model for the Tidal Evolution of the Evection Resonance and the Timing of Resonance Escape"
+        ],
+        "DOI": "10.1029/2019je006266",
+        "issued": {
+          "date-parts": [
+            [
+              2020,
+              6
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 15,
+        "relation": null,
+        "authors": [
+          "Ward",
+          "Canup",
+          "Rufu"
+        ]
+      },
+      {
+        "title": [
+          "Tidal Evolution of the Evection Resonance/Quasi‐Resonance and the Angular Momentum of the Earth‐Moon System"
+        ],
+        "DOI": "10.1029/2019je006312",
+        "issued": {
+          "date-parts": [
+            [
+              2020,
+              8
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 41,
+        "relation": null,
+        "authors": [
+          "Rufu",
+          "Canup"
+        ]
+      },
+      {
+        "title": [
+          "About the dynamics of the evection resonance"
+        ],
+        "DOI": "10.1051/0004-6361/200913048",
+        "issued": {
+          "date-parts": [
+            [
+              2010,
+              6
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 20,
+        "relation": null,
+        "authors": [
+          "Frouard",
+          "Fouchard",
+          "Vienne"
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=%E8%A1%8C%E6%98%9F%20%E5%85%B1%E6%8C%AF%E6%8D%95%E8%8E%B7%20%E8%BF%81%E7%A7%BB%E9%80%9F%E5%BA%A6%20%E5%88%9D%E5%A7%8B%E7%9B%B8%E4%BD%8D%20%E5%8F%8C%E6%98%9F",
+    "time": "2026-12-27T12:53:37.168089+08:00",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=orbital%20resonance%20passage%20phase%20dependence%20capture%20failure%20rate",
+    "time": "2026-12-27T12:53:37.168622+08:00",
+    "code": 200,
+    "hash": "eb1401f9535aba323cbeba3745d15eac1e853dfd4dcb998739492dbd09ecab5a",
+    "hits": [
+      {
+        "title": [
+          "Second order shadowing approximations for passage through resonance and capture at resonance"
+        ],
+        "DOI": "10.31274/rtd-180813-9261",
+        "issued": {
+          "date-parts": [
+            [
+              null
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 0,
+        "relation": null,
+        "authors": [
+          "Ho"
+        ]
+      },
+      {
+        "title": [
+          "Irregular satellite capture during planetary resonance passage"
+        ],
+        "DOI": "10.1016/j.icarus.2006.03.005",
+        "issued": {
+          "date-parts": [
+            [
+              2006,
+              8
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 14,
+        "relation": null,
+        "authors": [
+          "Ćuk",
+          "Gladman"
+        ]
+      },
+      {
+        "title": [
+          "Orbital evolution of the Galilean satellites: Capture into resonance"
+        ],
+        "DOI": "10.1016/0019-1035(83)90020-9",
+        "issued": {
+          "date-parts": [
+            [
+              1983,
+              1
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 27,
+        "relation": null,
+        "authors": [
+          "Henrard"
+        ]
+      },
+      {
+        "title": [
+          "Capture Rate Study, Phase III, Post-World War II Capture Rates"
+        ],
+        "DOI": "10.21236/ada401064",
+        "issued": {
+          "date-parts": [
+            [
+              2000,
+              11,
+              10
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 0,
+        "relation": null,
+        "authors": [
+          "Lawrence",
+          "Anderson",
+          "Jr"
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=4&search=planetary%20resonance%20capture%20migration%20rates%20eccentricity%20phase%20review%20separatrix%20crossing",
+    "time": "2026-12-27T12:53:37.508338+08:00",
+    "code": 200,
+    "hash": "28951707c1f8f28245fc8e98bbbcce37cdad429a4efafb2ac07914c4fe578218",
+    "hits": [
+      {
+        "title": "A general model of resonance capture in planetary systems: first- and second-order resonances",
+        "doi": "https://doi.org/10.1111/j.1365-2966.2011.18201.x",
+        "is_retracted": false
+      },
+      {
+        "title": "Analytical treatment of planetary resonances",
+        "doi": "https://doi.org/10.1051/0004-6361/201220907",
+        "is_retracted": false
+      },
+      {
+        "title": "Brownian Motion in Planetary Migration",
+        "doi": "https://doi.org/10.1086/507514",
+        "is_retracted": false
+      },
+      {
+        "title": "Dynamics of Convergent Migration and Mean Motion Resonances in Planetary Systems",
+        "doi": null,
+        "is_retracted": false
+      }
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=4&search=circumbinary%20evection%20resonance%20capture%20migration%20phase%20forcing",
+    "time": "2026-12-27T12:53:38.015104+08:00",
+    "code": 200,
+    "hash": "fbbcb504e662aff7394d2a5b8098665be73180ec3953872096793997d62fe306",
+    "hits": [
+      {
+        "title": "Eccentric Mergers of Intermediate-Mass Black Holes from Evection Resonances in AGN Disks",
+        "doi": "https://doi.org/10.48550/arxiv.2204.06002",
+        "is_retracted": false
+      },
+      {
+        "title": "Exomoons of Circumbinary Planets",
+        "doi": "https://doi.org/10.3847/1538-4357/ae4c49",
+        "is_retracted": false
+      },
+      {
+        "title": "Circumbinary Accretion: From Binary Stars to Massive Binary Black Holes",
+        "doi": "https://doi.org/10.1146/annurev-astro-052622-022933",
+        "is_retracted": false
+      },
+      {
+        "title": "Capture into Apsidal Resonance and the Decimation of Planets around Inspiraling Binaries",
+        "doi": "https://doi.org/10.3847/2041-8213/ae21d8",
+        "is_retracted": false
+      }
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=4&search=%E8%A1%8C%E6%98%9F%20%E5%85%B1%E6%8C%AF%E6%8D%95%E8%8E%B7%20%E8%BF%81%E7%A7%BB%E9%80%9F%E5%BA%A6%20%E5%88%9D%E5%A7%8B%E7%9B%B8%E4%BD%8D%20%E5%8F%8C%E6%98%9F",
+    "time": "2026-12-27T12:53:38.476012+08:00",
+    "code": 200,
+    "hash": "cbb3e1463a4a0ee910f8069048941a5122ea35dda04fc099b6dd300680456ffb",
+    "hits": [
+      {
+        "title": "类地行星的形成演化及其宜居性",
+        "doi": "https://doi.org/10.1360/sste-2025-0231",
+        "is_retracted": false
+      },
+      {
+        "title": "张果星宗_精校本_v2.1",
+        "doi": "https://doi.org/10.5281/zenodo.23663704",
+        "is_retracted": false
+      },
+      {
+        "title": "星间激光通信关键技术与展望",
+        "doi": "https://doi.org/10.3788/lop241861",
+        "is_retracted": false
+      },
+      {
+        "title": "文明跃迁的底层原则与起步方向",
+        "doi": "https://doi.org/10.5281/zenodo.18553153",
+        "is_retracted": false
+      }
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/1308.0607",
+    "time": "2026-12-27T12:53:38.863993+08:00",
+    "code": 200,
+    "hash": "300beb1ef15a8bcb0ae2d09ee1c206bfa19cfc187cfe72b079d1ae5a5c711331",
+    "title": [
+      "[1308.0607] New developments for modern celestial mechanics. I. General coplanar three-body systems. Application to exoplanets"
+    ],
+    "doi": [
+      "10.1093/mnras/stt1438"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/1602.04751",
+    "time": "2026-12-27T12:53:39.084344+08:00",
+    "code": 200,
+    "hash": "3bfc7c0ade0d9a6317150e88e5faa4de1d4b68197a44784fc8dd70e8bc539944",
+    "title": [
+      "[1602.04751] Disruption of Planetary Orbits Through Evection Resonance with an External Companion: Circumbinary Planets and Multiplanet Systems"
+    ],
+    "doi": [
+      "10.1093/mnras/stw890"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/1012.3079",
+    "time": "2026-12-27T12:53:39.269009+08:00",
+    "code": 200,
+    "hash": "bc79651b80b52f3d97a6a1598085bbbc5ca9fee4126ddc6e01447738ccb1a0a1",
+    "title": [
+      "[1012.3079] A general model of resonance capture in planetary systems: First and second order resonances"
+    ],
+    "doi": [
+      "10.1111/j.1365-2966.2011.18201.x"
+    ]
+  },
+  {
+    "url": "https://ui.adsabs.harvard.edu/abs/2013MNRAS.435.2187M/abstract",
+    "time": "2026-12-27T12:53:39.389304+08:00",
+    "code": 200,
+    "hash": "8dfab3d0dbf1547f4d41c19d574486ef1f96b3b3701323035a16a42bd9db0e04",
+    "title": [],
+    "doi": []
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1093/mnras/stt1438",
+    "time": "2026-12-27T12:53:40.447802+08:00",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1093/mnras/stw890",
+    "time": "2026-12-27T12:53:40.475291+08:00",
+    "code": 200,
+    "hash": "3cc05ec42387120d95afdb80c92eca4f7d078311c5ca7fd2e4fb50bd417f9a35",
+    "hits": [
+      {
+        "title": [
+          "Disruption of planetary orbits through evection resonance with an external companion: circumbinary planets and multiplanet systems"
+        ],
+        "DOI": "10.1093/mnras/stw890",
+        "issued": {
+          "date-parts": [
+            [
+              2016,
+              4,
+              15
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 23,
+        "relation": {},
+        "authors": [
+          "Xu",
+          "Lai"
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1111/j.1365-2966.2011.18201.x",
+    "time": "2026-12-27T12:53:40.608679+08:00",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]

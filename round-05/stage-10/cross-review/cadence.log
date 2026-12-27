@@ -1,0 +1,10 @@
+Reconstructed 33 active peaks, max error 1.8984813721090177e-14
+ arm  pair     window  stride  offset     peak   peak_edge  joint  over
+full 10_11 strict_pre       1       0 0.497108 1360.006063      0     0
+full 11_12 strict_pre       1       0 0.751224 1414.844687      0     0
+full 10_11 incl_cross       1       0 0.497108 1360.006063      0     0
+full 11_12 incl_cross       1       0 0.753404 1415.038250      0     0
+base 10_11 strict_pre       1       0 1.428569 1384.986562      0   615
+base 11_12 strict_pre       1       0 1.048625 1384.986562      0    23
+base 10_11 incl_cross       1       0 1.428569 1384.986562      0   900
+base 11_12 incl_cross       1       0 1.048625 1384.986562      0    37

@@ -1,0 +1,11 @@
+start,n,arm,edges,max_abs_state_gap,identical
+1360,32000,base,141,0.0,True
+1360,32000,full,141,0.0,True
+1360,64000,base,141,0.0,True
+1360,64000,full,141,0.0,True
+1300,32000,base,201,0.0,True
+1300,32000,full,201,0.0,True
+1300,32000,step0,201,0.0,True
+1300,64000,base,201,0.0,True
+1300,64000,full,201,0.0,True
+1300,64000,step0,201,0.0,True

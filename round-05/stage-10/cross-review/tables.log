@@ -1,0 +1,14 @@
+Same fixed step count     arm  codex  neon relation  delta    dx1301_AU  first_separation_above_1e_3_AU
+   base   1384  1384        =    0.0 2.318907e-11                            1373
+  step0   1377  1377        =    0.0 3.915399e-11                            1382
+ step25     -1    -1        ?    NaN 1.628561e-11                            1436
+ step50     -1    -1        ?    NaN 5.859217e-11                            1439
+ step75   1391  1391        =    0.0 3.095854e-11                            1405
+step100   1417  1417        =    0.0 2.318907e-11                            1441
+ ramp25   1424  1446        =   22.0 1.159094e-11                            1388
+ ramp50   1406  1406        =    0.0 5.355311e-12                            1388
+ ramp75     -1    -1        ?    NaN 2.254295e-11                            1415
+   full   1390  1390        =    0.0 2.482247e-12                            1397
+Max switch discrepancies in norm of dv, angle jump, psi11 3.219127013565082e-10 2.3925913417155442e-08 6.795990167063337e-06
+Max Neon short window vs long path, deg 1.4911270866946325e-06 2.782196659723013e-07
+Max 11-12 threshold 0.8622442313847923

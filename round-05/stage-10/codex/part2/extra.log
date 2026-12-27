@@ -1,0 +1,6 @@
+part2/short_32000.npz ok 1500 0 34.1 s
+part2/medium_64000.npz ok 1500 0 65.4 s
+part2/quarter_64000.npz ok 1500 0 70.8 s
+part2/medium_32000.npz ok 1500 0 36.9 s
+part2/short_64000.npz ok 1500 0 81.7 s
+part2/quarter_32000.npz ok 1500 0 25.7 s

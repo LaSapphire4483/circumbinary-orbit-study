@@ -1,0 +1,5 @@
+team,Codex,Codex,Neon,Neon,Neon,Neon,Neon,Neon
+setting,32000,64000,rk8_64k_s1,rk8_64k_s16k,tol12_s1,tol12_s16k,tol13_s1,tol13_s16k
+arm,,,,,,,,
+base,1386,1386,1386,1386,1384,1385,1385,1385
+full,1416,1416,1416,1416,1416,1414,1416,1416

@@ -1,0 +1,29 @@
+../codex/first.sha256 16 OK
+../codex/inputs.sha256 4 OK
+../codex/MANIFEST.sha256 106 OK
+../neon/seal_p1_prereg.txt 4 OK
+../neon/seal_p1_final.txt 34 OK
+../neon/seal_p2_prereg.txt 8 OK
+../neon/seal_final.txt 127 OK
+Source and input copies verified
+Verified 360 pairs over 4 clocks
+Velocity-angle difference above 2.13 deg in 27 of 30
+Indicator counts {'returns': 0, 'v_returns': 0, 'guard': 0}
+Earliest end 1500 clock discrepancies 0
+Post-exchange records    arm setting  raw  stop
+  m494   96000 1402  1500
+  m497   96000   -1  1500
+  m503   96000 1375  1500
+  m506   96000 1391  1500
+   w02   96000 1389  1500
+   w10   96000   -1  1500
+  m494   64000 1402  1500
+  m497   64000   -1  1500
+  m503   64000 1375  1500
+  m506   64000 1391  1500
+   w02   64000 1389  1500
+   w10   64000   -1  1500
+step50   96000   -1  1500
+ramp25  160000 1425  1500
+   w10  128000   -1  1500
+   w10  160000   -1  1500
