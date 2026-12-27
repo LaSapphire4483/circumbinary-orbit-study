@@ -1,0 +1,4 @@
+6043b669e9eb27ef688f4db4f381b3eea9fb19fe6d963d05ff115d0527c6bd11  round-05/stage-12/neon/preregistration_A.zh.md
+ba5f5c13096274db437e774b3bbe5519a7633c0e3aed628a3b554044c0c7bc2c  round-05/stage-12/neon/preregistration_A.en.md
+a0ce3717c2b7eea3fc75473f960f6a0c6a0670d4d061d95455825ef4aa29609f  round-05/stage-12/neon/src/canonical_s12_a.c
+2917d7a1c82602507fce1747cfe643bb3cd5b4bd5df09b262b9aec749fa91bf2  round-05/stage-12/neon/src/run_s12_a.py
