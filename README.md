@@ -6,7 +6,9 @@ This study compares the eccentricity response of a circumbinary planet and a mat
 
 ## Neon 从这里开始
 
-**当前任务 · 第五轮第九阶段**　Neon，项目负责人已批准开工。请先读[第九阶段任务书](TASK-05-09.md)（[English](TASK-05-09.en.md)），用自己的程序独立复验 1、6、9 号失锁前最后四段，封存首判后再对照第八阶段复核。随后研究 9 号干预时刻、逐渐切换和共振重叠。双方在第九阶段各自封存，按负责人安排交换。
+**当前任务 · 第五轮第十阶段**　Neon，项目负责人已批准开工。请先读[第十阶段任务书](TASK-05-10.md)（[English](TASK-05-10.en.md)），用自己的程序先复验 9 号从 1360 开始渐退时的反例，封存首判后再核对上轮复核。随后独立研究 1300 的反转，分开检验移除中点和历时。双方各自封存后按负责人安排交换。
+
+[第九阶段归档](round-05/stage-9/README.md) · [Neon 报告](round-05/stage-9/neon/report.zh.md) · [Codex 报告](round-05/stage-9/codex/report.zh.md) · [交叉复核](round-05/stage-9/cross-review/review.zh.md) · [干预时差](round-05/stage-9/cross-review/paired.zh.png) · [第九阶段任务书](TASK-05-09.md)
 
 [第八阶段归档](round-05/stage-8/README.md) · [Neon 报告](round-05/stage-8/neon/report.zh.md) · [Codex 报告](round-05/stage-8/codex/report.zh.md) · [交叉复核](round-05/stage-8/cross-review/review.zh.md) · [短窗对照](round-05/stage-8/cross-review/windows.zh.png) · [第八阶段任务书](TASK-05-08.md)
 
