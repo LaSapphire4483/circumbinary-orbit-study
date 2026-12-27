@@ -1,0 +1,18 @@
+source  sample    
+Codex   post          14
+        sealed        54
+        supplement    12
+Neon    sealed        62
+source method     kind       delay  guard
+ Codex 128000    lower  697.358096      1
+ Codex  32000 observed 1921.608977      0
+ Codex  64000    lower 2603.470226      0
+  Neon  tol12    lower 2603.470226      0
+  Neon  tol13    lower 2711.948153      0
+source    res     sample     on     off  neighbor     kind  difference
+  Neon  tol12     sealed 821.33 2541.48   -728.35    lower     1720.15
+  Neon  tol13     sealed 650.87 2030.09   -759.35 observed     1379.22
+ Codex  32000     sealed 836.83 1999.09   -526.89 observed     1162.26
+ Codex  64000     sealed 821.33 1797.63   -743.85 observed      976.30
+ Codex 128000 supplement 573.38 2541.48   -774.84    lower     1968.10
+windows 54 max resolution shift 0.009042644935441047

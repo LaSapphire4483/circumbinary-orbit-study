@@ -1,0 +1,10 @@
+0 The read operation timed out
+1 HTTP Error 429: Too Many Requests
+2 [{'title': ['Stable Climates for Temperate Rocky Circumbinary Planets'], 'DOI': '10.1029/2020je006712', 'issued': {'date-parts': [[2020, 10, 29]]}, 'update-to': None}, {'title': ['Stable climates for temperate rocky circumbinary planets'], 'DOI': '10.1002/essoar.10504505.1', 'issued': {'date-parts': [[2020, 10, 9]]}, 'update-to': None}, {'title': ['The non-resonant, relativistic dynamics of circumbinary pla
+3 The read operation timed out
+4 HTTP Error 429: Too Many Requests
+5 []
+6 ['[1308.0607] New developments for modern celestial mechanics. I. General coplanar three-body systems. Application to exoplanets']
+7 ['[1602.04751] Disruption of Planetary Orbits Through Evection Resonance with an External Companion: Circumbinary Planets and Multiplanet Systems']
+8 [{'title': ['New developments for modern celestial mechanics – I. General coplanar three-body systems. Application to exoplanets'], 'DOI': '10.1093/mnras/stt1438', 'issued': {'date-parts': [[2013, 9, 4]]}, 'update-to': None}]
+9 [{'title': ['Disruption of planetary orbits through evection resonance with an external companion: circumbinary planets and multiplanet systems'], 'DOI': '10.1093/mnras/stw890', 'issued': {'date-parts': [[2016, 4, 15]]}, 'update-to': None}]

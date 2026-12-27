@@ -1,0 +1,8 @@
+check/neighbor.npz ok 270 stops 0 s 80.4
+ slot  w11  w10          raw       smooth  stop  fail           dE
+    0  1.0  1.0 21478.629368 21486.377792  1500     0 5.793144e-13
+    1  0.5  1.0 22052.012692 22059.761115  1500     0 5.793144e-13
+    2  1.0  0.0 20703.787039 20711.535462  1500     0 5.793144e-13
+    3  0.5  0.0          NaN          NaN  1500     0 5.793144e-13
+raw restricted gains 573.3833236875907 2541.4828401287814 interaction 1968.0995164411906 uncapped status lower
+smooth restricted gains 573.3833236875907 2525.9859935426284 interaction 1952.6026698550377 uncapped status lower

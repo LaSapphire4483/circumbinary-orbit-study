@@ -1,0 +1,11 @@
+phase 1 strong,strong,below,below,below,below,below,unresolved,below bracket False reversal votes [0, 0, 0, 0, 0, 0, 4, 0]
+phase 6 strong,below,below,below,below,below,below,below,below bracket False reversal votes [0, 0, 0, 0, 4, 0, 0, 0]
+phase 9 strong,unresolved,below,below,below,below,below,below,below bracket False reversal votes [0, 0, 0, 0, 0, 0, 0, 0]
+ phase  neighbor  w11  span      minimum      maximum  complete  all_observed    verdict
+     1        10  0.0  1500 -2479.495454 -2092.074289      True         False    reduced
+     1        12  0.0  1500 -2479.495454   325.433778      True         False unresolved
+     6        10  0.0  1500  -929.810795  -836.829716      True         False    reduced
+     6        12  0.0  1500  -108.477926   232.452699      True         False unresolved
+     9        10  0.0  1500   526.892784   743.848636      True         False  increased
+     9        12  0.0  1500  -836.829716  -557.886477      True         False    reduced
+events, stops, max dE dL residual 90 10 4.18554080283684e-13 1.5232259897857148e-13 2.9999847007619595e-16

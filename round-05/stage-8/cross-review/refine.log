@@ -1,0 +1,31 @@
+/workspace/review-r8/round-05/stage-8/cross-review/runs/p1_32000.npz ok 270 stops 1 s 14.5
+/workspace/review-r8/round-05/stage-8/cross-review/runs/p1_64000.npz ok 270 stops 0 s 21.0
+/workspace/review-r8/round-05/stage-8/cross-review/runs/p6_32000.npz ok 270 stops 2 s 14.5
+/workspace/review-r8/round-05/stage-8/cross-review/runs/p9_64000.npz ok 270 stops 0 s 30.6
+/workspace/review-r8/round-05/stage-8/cross-review/runs/p6_64000.npz ok 270 stops 2 s 34.2
+/workspace/review-r8/round-05/stage-8/cross-review/runs/p9_32000.npz ok 270 stops 0 s 13.8
+ phase     n  w11  edge raw_kind  raw_delay  smooth_delay  fail  stop  repeat
+     1 32000 0.81  1360 observed     309.94        325.43     0  1500   False
+     1 32000 0.88  1376 observed     557.89        573.38     1  1429    True
+     1 32000 0.94  1348 observed     123.97        139.47     0  1500   False
+     1 32000 1.00  1340 observed       0.00          0.00     0  1500    True
+     1 64000 0.81    -1    lower    2092.07       2092.07     0  1500   False
+     1 64000 0.88    -1    lower    2092.07       2092.07     0  1500    True
+     1 64000 0.94    -1    lower    2092.07       2092.07     0  1500   False
+     1 64000 1.00  1365 observed       0.00          0.00     0  1500    True
+     6 32000 0.12  1397 observed     898.82        883.32     1  1397    True
+     6 32000 0.19  1463 observed    1921.61       1906.11     0  1500   False
+     6 32000 0.25  1404 observed    1007.30       1007.30     1  1406    True
+     6 32000 1.00  1339 observed       0.00          0.00     0  1500    True
+     6 64000 0.12  1396 observed     991.80        991.80     1  1399    True
+     6 64000 0.19    -1    lower    2603.47       2587.97     0  1500   False
+     6 64000 0.25  1375 observed     666.36        650.87     1  1378    True
+     6 64000 1.00  1332 observed       0.00          0.00     0  1500    True
+     9 32000 0.12  1500 observed    1999.09       1999.09     0  1500    True
+     9 32000 0.19  1470 observed    1534.19       1549.68     0  1500   False
+     9 32000 0.25  1450 observed    1224.25       1239.75     0  1500    True
+     9 32000 1.00  1371 observed       0.00          0.00     0  1500    True
+     9 64000 0.12  1473 observed    1379.22       1394.72     0  1500    True
+     9 64000 0.19  1465 observed    1255.24       1270.74     0  1500   False
+     9 64000 0.25  1458 observed    1146.77       1146.77     0  1500    True
+     9 64000 1.00  1384 observed       0.00          0.00     0  1500    True

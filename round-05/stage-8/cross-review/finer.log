@@ -1,0 +1,16 @@
+/workspace/review-r8/round-05/stage-8/cross-review/runs/p1_128000.npz ok 270 stops 0 s 42.7
+/workspace/review-r8/round-05/stage-8/cross-review/runs/p9_128000.npz ok 270 stops 0 s 48.7
+/workspace/review-r8/round-05/stage-8/cross-review/runs/p6_128000.npz ok 270 stops 3 s 48.7
+ phase    w11  edge raw_kind   raw_delay  smooth_delay  fail  repeat
+     1 0.8125  1365 observed   30.993693     30.993693     0   False
+     1 0.8750    -1    lower 2123.067982   2123.067982     0    True
+     1 0.9375  1349 observed -216.955852   -216.955852     0   False
+     1 1.0000  1363 observed    0.000000      0.000000     0    True
+     6 0.1250    -1    lower 1131.269801   1115.772954     1   False
+     6 0.1875    -1    lower  697.358096    681.861250     1   False
+     6 0.2500    -1    lower  619.873863    604.377017     1   False
+     6 1.0000  1324 observed    0.000000      0.000000     0    True
+     9 0.1250    -1    lower 1766.640511   1751.143664     0    True
+     9 0.1875  1463 observed 1193.257187   1193.257187     0   False
+     9 0.2500  1454 observed 1053.785568   1038.288721     0    True
+     9 1.0000  1386 observed    0.000000      0.000000     0    True

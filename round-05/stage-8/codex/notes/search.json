@@ -1,0 +1,161 @@
+[
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=%E7%8E%AF%E5%8F%8C%E6%98%9F%E8%A1%8C%E6%98%9F%20%E9%AB%98%E9%98%B6%E5%B9%B3%E5%9D%87%E8%BF%90%E5%8A%A8%E5%85%B1%E6%8C%AF%20%E9%82%BB%E8%BF%91%E5%85%B1%E6%8C%AF%20%E9%87%8D%E5%8F%A0",
+    "time": "2026-12-26T22:51:30.981263+08:00",
+    "error": "The read operation timed out"
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=circumbinary%20planet%20mean%20motion%20resonances%20overlap%20migration%20Sutherland%20Kratter",
+    "time": "2026-12-26T22:51:30.981998+08:00",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=circumbinary%20planets%20resonance%20overlap%20high%20order%20perturbation%20multiplets",
+    "time": "2026-12-26T22:51:30.982559+08:00",
+    "code": 200,
+    "hits": [
+      {
+        "title": [
+          "Stable Climates for Temperate Rocky Circumbinary Planets"
+        ],
+        "DOI": "10.1029/2020je006712",
+        "issued": {
+          "date-parts": [
+            [
+              2020,
+              10,
+              29
+            ]
+          ]
+        },
+        "update-to": null
+      },
+      {
+        "title": [
+          "Stable climates for temperate rocky circumbinary planets"
+        ],
+        "DOI": "10.1002/essoar.10504505.1",
+        "issued": {
+          "date-parts": [
+            [
+              2020,
+              10,
+              9
+            ]
+          ]
+        },
+        "update-to": null
+      },
+      {
+        "title": [
+          "The non-resonant, relativistic dynamics of circumbinary planets"
+        ],
+        "DOI": "10.1111/j.1365-2966.2010.17702.x",
+        "issued": {
+          "date-parts": [
+            [
+              2010,
+              11,
+              29
+            ]
+          ]
+        },
+        "update-to": null
+      },
+      {
+        "title": [
+          "1:1 orbital resonance of circumbinary planets"
+        ],
+        "DOI": "10.1051/0004-6361/201936478",
+        "issued": {
+          "date-parts": [
+            [
+              2019,
+              9,
+              23
+            ]
+          ]
+        },
+        "update-to": null
+      }
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=circumbinary%20evection%20resonance%20external%20companion%20Xu%20Lai",
+    "time": "2026-12-26T22:51:30.983310+08:00",
+    "error": "The read operation timed out"
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=4&search=circumbinary%20planets%20resonance%20overlap%20high%20order%20perturbation%20multiplets",
+    "time": "2026-12-26T22:51:31.554901+08:00",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://ui.adsabs.harvard.edu/abs/2013MNRAS.435.2187M/abstract",
+    "time": "2026-12-26T22:51:31.879237+08:00",
+    "code": 200,
+    "title": []
+  },
+  {
+    "url": "https://arxiv.org/abs/1308.0607",
+    "time": "2026-12-26T22:51:33.001678+08:00",
+    "code": 200,
+    "title": [
+      "[1308.0607] New developments for modern celestial mechanics. I. General coplanar three-body systems. Application to exoplanets"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/1602.04751",
+    "time": "2026-12-26T22:51:33.219145+08:00",
+    "code": 200,
+    "title": [
+      "[1602.04751] Disruption of Planetary Orbits Through Evection Resonance with an External Companion: Circumbinary Planets and Multiplanet Systems"
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1093/mnras/stt1438",
+    "time": "2026-12-26T22:51:33.460468+08:00",
+    "code": 200,
+    "hits": [
+      {
+        "title": [
+          "New developments for modern celestial mechanics – I. General coplanar three-body systems. Application to exoplanets"
+        ],
+        "DOI": "10.1093/mnras/stt1438",
+        "issued": {
+          "date-parts": [
+            [
+              2013,
+              9,
+              4
+            ]
+          ]
+        },
+        "update-to": null
+      }
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1093/mnras/stw890",
+    "time": "2026-12-26T22:51:33.835862+08:00",
+    "code": 200,
+    "hits": [
+      {
+        "title": [
+          "Disruption of planetary orbits through evection resonance with an external companion: circumbinary planets and multiplanet systems"
+        ],
+        "DOI": "10.1093/mnras/stw890",
+        "issued": {
+          "date-parts": [
+            [
+              2016,
+              4,
+              15
+            ]
+          ]
+        },
+        "update-to": null
+      }
+    ]
+  }
+]

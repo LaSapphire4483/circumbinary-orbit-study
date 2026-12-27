@@ -1,0 +1,17 @@
+check/p9.npz ok 270 stops 0 s 88.2
+check/p6.npz ok 270 stops 0 s 102.6
+check/p1.npz ok 270 stops 0 s 105.3
+ phase mode  baseline  tested     kind       value             criterion
+     1  raw     1.000   0.000 observed 1472.200426                 below
+     1  raw     1.000   0.750 observed -511.395937                 below
+     1  raw     1.000   0.875    lower 2123.067982                strong
+     1  raw     0.750   0.875    lower 2634.463920              reversal
+     6  raw     1.000   0.000    lower 2727.444999                strong
+     6  raw     1.000   0.500 observed  123.974773                 below
+     6  raw     1.000   0.625 observed  278.943239                 below
+     6  raw     0.500   0.625 observed  154.968466 no_confirmed_reversal
+     9  raw     1.000   0.000    lower 1766.640511                strong
+     9  raw     1.000   0.125    lower 1766.640511                strong
+     9  raw     1.000   0.250 observed 1053.785568                 below
+     9  raw     0.125   0.250    upper -712.854943 no_confirmed_reversal
+max dE,dL,res 7.30748794808278e-13 2.565725409908737e-13 2.999987411267391e-16 guards 0

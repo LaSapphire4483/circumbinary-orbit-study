@@ -1,0 +1,13 @@
+ph,n,arm,exact,max_abs
+1,32000,massive,True,0.0
+1,32000,full,True,0.0
+1,32000,removed,True,0.0
+1,64000,massive,True,0.0
+1,64000,full,True,0.0
+1,64000,removed,True,0.0
+6,32000,massive,True,0.0
+6,32000,full,True,0.0
+6,32000,removed,True,0.0
+6,64000,massive,True,0.0
+6,64000,full,True,0.0
+6,64000,removed,True,0.0

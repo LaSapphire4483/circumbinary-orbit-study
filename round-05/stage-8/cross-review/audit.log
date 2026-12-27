@@ -1,0 +1,35 @@
+A 9.996002768386525e-05 9.996002768386525e-05 max rel 4.6211923176997516e-12
+p2_p01_L20_w11_0250_tol12 finite beyond cut 1 1380
+p2_p01_L20_w11_0250_tol13 finite beyond cut 1 1425
+p2_p01_L20_w11_0375_tol12 finite beyond cut 1 1406
+p2_p01_L20_w11_0375_tol13 finite beyond cut 1 1486
+p2_p01_L20_w11_0500_tol12 finite beyond cut 1 1495
+p2_p06_L20_w11_0125_tol12 finite beyond cut 1 1433
+p2_p06_L20_w11_0250_tol12 finite beyond cut 1 1377
+p2_p06_L20_w11_0250_tol13 finite beyond cut 1 1390
+p2_p06_L20_w11_0625_tol13 finite beyond cut 1 1460
+p2_p09_L20_w11_0125_tol12 finite beyond cut 1 1485
+states 157 guards 13 hits 101
+start  L   seg_unlock
+1451   6   1463          6
+       8   1459          6
+       10  1459          5
+       20  1459          6
+1453   6   1463          4
+       20  1463          4
+suite     unlocked
+comp10    True        2
+strength  False       3
+          True        8
+w11  unrestricted_kind
+0.0  unknown              12
+0.5  lower                 4
+     observed              3
+     unknown               5
+ phase   res censored  effect_if_on  effect_if_off  restricted_I unrestricted_kind
+     1 tol12       ND       -139.47           0.00        139.47           unknown
+     1 tol13       ND        -30.99           0.00         30.99           unknown
+     6 tol12       ND          0.00           0.00          0.00           unknown
+     6 tol13        D        108.48        1751.14       1642.67             lower
+     9 tol12        D        821.33        2541.48       1720.15             lower
+     9 tol13                 650.87        2030.09       1379.22          observed
