@@ -1,0 +1,30 @@
+{
+  "generated_before_holdout_run": true,
+  "primary_scan_basis": "13-point uniform scan [0.4970, 0.5030] at rk8_96k & rk8_128k",
+  "predictions": [
+    {
+      "arm": "hold_m49725",
+      "m_seg": 0.49725,
+      "neighbors": "0.4970 (split: >1500/1433) and 0.4975 (locked >1500)",
+      "predicted_class": "boundary_locked_or_split"
+    },
+    {
+      "arm": "hold_m49875",
+      "m_seg": 0.49875,
+      "neighbors": "0.4985 (locked >1500) and 0.4990 (locked >1500)",
+      "predicted_class": "locked_converged"
+    },
+    {
+      "arm": "hold_m50125",
+      "m_seg": 0.50125,
+      "neighbors": "0.5010 (crossed 1381/1381) and 0.5015 (crossed 1380/1380)",
+      "predicted_class": "crossed_converged_near_1380_1381"
+    },
+    {
+      "arm": "hold_m50275",
+      "m_seg": 0.50275,
+      "neighbors": "0.5025 (locked >1500) and 0.5030 (crossed 1375/1375)",
+      "predicted_class": "cliff_transition_bracket"
+    }
+  ]
+}
