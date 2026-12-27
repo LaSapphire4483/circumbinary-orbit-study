@@ -1,0 +1,91 @@
+Projection stress tests {'rel_series': 6.093792137562559e-12, 'rel_direct': 5.911499068034232e-10, 'abs_grid': 1.9949319973733282e-17}
+branches, recorded first losses and guards 64 58 2
+failures  start     n arm  stop  fail  guard_step  hit
+  1230 64000  Dr  1443     1       22881 1415
+  1300 64000   T  1493     1       33848 1347
+velocity event differences 4 max velocity change 0.3828194041670621
+max conservation and angle jumps {'dE': 1.77280412572145e-12, 'dL': 5.171418848703979e-13, 'maxjump': 0.22811143606045903}
+baselines  start     n  hit  ref_shift by1385
+  1230 32000 1389       62.0     no
+  1230 64000 1390       77.5     no
+  1300 32000 1384      -15.5    yes
+  1300 64000 1384      -15.5    yes
+  1360 32000 1386       15.5     no
+  1360 64000 1386       15.5     no
+  1381 32000 1385        0.0    yes
+  1381 64000 1385        0.0    yes
+edge delays arm                D       Dr       N      Nr       S       T      Tr
+start n                                                              
+1230  32000  1720.15   402.92 -821.33  -92.98 -619.87  588.88  294.44
+      64000  1704.65   387.42 -836.83   46.49 -635.37  867.82  278.94
+1300  32000   511.40   836.83 -108.48   92.98 -263.45 -573.38  216.96
+      64000   914.31   836.83 -108.48   92.98 -263.45 -573.38  604.38
+1360  32000   883.32   619.87  526.89  464.91 -247.95 -185.96 -216.96
+      64000   883.32   619.87  526.89  464.91 -247.95 -185.96 -216.96
+1381  32000  1782.14  1782.14   61.99  712.85  -15.50  480.40   61.99
+      64000  1782.14  1782.14   61.99  712.85  -15.50  480.40   61.99
+bound types arm                 D        Dr         N        Nr         S         T        Tr
+start n                                                                          
+1230  32000     lower  observed  observed  observed  observed  observed  observed
+      64000     lower  observed  observed  observed  observed  observed  observed
+1300  32000  observed  observed  observed  observed  observed  observed  observed
+      64000  observed  observed  observed  observed  observed  observed  observed
+1360  32000  observed  observed  observed  observed  observed  observed  observed
+      64000  observed  observed  observed  observed  observed  observed  observed
+1381  32000     lower     lower  observed  observed  observed  observed  observed
+      64000     lower     lower  observed  observed  observed  observed  observed
+factorial  start     n protocol censored  gain_on  gain_off  restricted     kind
+  1230 32000     step        D    588.9    2541.5      1952.6    lower
+  1230 32000     ramp             294.4     495.9       201.5 observed
+  1230 64000     step        D    867.8    2541.5      1673.7    lower
+  1230 64000     ramp             278.9     340.9        62.0 observed
+  1300 32000     step            -573.4     619.9      1193.3 observed
+  1300 32000     ramp             217.0     743.8       526.9 observed
+  1300 64000     step            -573.4    1022.8      1596.2 observed
+  1300 64000     ramp             604.4     743.8       139.5 observed
+  1360 32000     step            -186.0     356.4       542.4 observed
+  1360 32000     ramp            -217.0     155.0       371.9 observed
+  1360 64000     step            -186.0     356.4       542.4 observed
+  1360 64000     ramp            -217.0     155.0       371.9 observed
+  1381 32000     step        D    480.4    1720.1      1239.7    lower
+  1381 32000     ramp        D     62.0    1069.3      1007.3    lower
+  1381 64000     step        D    480.4    1720.1      1239.7    lower
+  1381 64000     ramp        D     62.0    1069.3      1007.3    lower
+first 4 segment repeat errors     n arm  max_position  max_momentum
+32000   B  0.000000e+00  0.000000e+00
+32000   N  0.000000e+00  0.000000e+00
+32000   T  0.000000e+00  0.000000e+00
+64000   B  3.968001e-09  4.525078e-07
+64000   N  3.860316e-09  4.525078e-07
+64000   T  2.179334e-09  4.525078e-07
+early vs late reversal check
+N mode            hann      raw   triple velocity
+start n                                        
+1230  32000  earlier  earlier  earlier  earlier
+      64000  earlier  earlier  earlier  earlier
+1300  32000  earlier  earlier  earlier  earlier
+      64000  earlier  earlier  earlier  earlier
+1360  32000    later    later    later    later
+      64000    later    later    later    later
+1381  32000    later    later    later    later
+      64000    later    later    later    later
+Nr mode            hann      raw   triple velocity
+start n                                        
+1230  32000  earlier  earlier  earlier  earlier
+      64000    later    later    later    later
+1300  32000    later    later    later    later
+      64000    later    later    later    later
+1360  32000    later    later    later    later
+      64000    later    later    later    later
+1381  32000    later    later    later    later
+      64000    later    later    later    later
+S mode            hann      raw   triple velocity
+start n                                        
+1230  32000  earlier  earlier  earlier  earlier
+      64000  earlier  earlier  earlier  earlier
+1300  32000  earlier  earlier  earlier  earlier
+      64000  earlier  earlier  earlier  earlier
+1360  32000  earlier  earlier  earlier  earlier
+      64000  earlier  earlier  earlier  earlier
+1381  32000  earlier  earlier  earlier  earlier
+      64000  earlier  earlier  earlier  earlier

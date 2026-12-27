@@ -1,0 +1,6 @@
+       turn_err   end_err            dE            dL       end_gap
+n                                                                  
+16000  0.000907  0.014476  5.755725e-10  1.640663e-10  2.602222e-06
+32000  0.000909  0.014385  1.690204e-12  4.850564e-13  8.464383e-08
+interresolution maxima {'turns11': 1.548436826226407e-05, 'final': 0.0005067250037598114}
+hit match 36 velocity match 36 max switch speed 0.0166878556967623 velocity end shift 0.8055817733443007

@@ -1,0 +1,308 @@
+[
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=circumbinary%20planets%20mean%20motion%20resonances%20resonance%20overlap%20secular%20review",
+    "time": "2026-12-27T11:52:14.057386+08:00",
+    "code": 200,
+    "hash": "9cc72ecfd6dd563c28ff39cb5d6ffb3a2a75ea4685d9884f979252a6a52b667c",
+    "hits": [
+      {
+        "title": [
+          "Circumbinary planets: migration, trapping in mean-motion resonances, and ejection"
+        ],
+        "DOI": "10.1051/0004-6361/202244902",
+        "issued": {
+          "date-parts": [
+            [
+              2023,
+              1
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 10,
+        "relation": null,
+        "authors": [
+          "Gianuzzi",
+          "Giuppone",
+          "Cuello"
+        ]
+      },
+      {
+        "title": [
+          "Secular Perturbations Near Mean Motion Resonances"
+        ],
+        "DOI": "10.1007/978-94-011-4527-5_65",
+        "issued": {
+          "date-parts": [
+            [
+              1999
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 0,
+        "relation": {
+          "is-part-of": [
+            {
+              "id-type": "doi",
+              "id": "https://doi.org/10.1007/978-94-011-4527-5",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "authors": [
+          "Christou"
+        ]
+      },
+      {
+        "title": [
+          "PLANETS NEAR MEAN-MOTION RESONANCES"
+        ],
+        "DOI": "10.1088/0004-637x/770/1/24",
+        "issued": {
+          "date-parts": [
+            [
+              2013,
+              5,
+              21
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 107,
+        "relation": null,
+        "authors": [
+          "Petrovich",
+          "Malhotra",
+          "Tremaine"
+        ]
+      },
+      {
+        "title": [
+          "Secular Perturbations near Mean Motion Resonances"
+        ],
+        "DOI": "10.1017/s0252921100073000",
+        "issued": {
+          "date-parts": [
+            [
+              1999
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 0,
+        "relation": null,
+        "authors": [
+          "Christou"
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=timing%20migration%20adiabatic%20orbital%20resonance%20capture%20planetary%20systems%20Mustill%20Wyatt",
+    "time": "2026-12-27T11:52:14.058208+08:00",
+    "error": "The read operation timed out"
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=%E7%8E%AF%E5%8F%8C%E6%98%9F%E8%A1%8C%E6%98%9F%20%E5%B9%B3%E5%9D%87%E8%BF%90%E5%8A%A8%E5%85%B1%E6%8C%AF%20%E5%85%B1%E6%8C%AF%E9%87%8D%E5%8F%A0%20%E6%8D%95%E8%8E%B7%20%E8%BF%81%E7%A7%BB",
+    "time": "2026-12-27T11:52:14.058815+08:00",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=circumbinary%20evection%20resonance%20companions%20orbital%20evolution",
+    "time": "2026-12-27T11:52:14.059369+08:00",
+    "error": "The read operation timed out"
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=4&search=circumbinary%20planets%20mean%20motion%20resonances%20resonance%20overlap%20secular%20review",
+    "time": "2026-12-27T11:52:14.535859+08:00",
+    "code": 200,
+    "hash": "391199b41d70e4c06a2e1e251399fb1f6557b2276894d59e14c1f15d9fd38c7a",
+    "hits": [
+      {
+        "title": "Resonance Overlap Is Responsible for Ejecting Planets in Binary Systems",
+        "doi": "https://doi.org/10.1086/499347",
+        "is_retracted": false
+      },
+      {
+        "title": "Running the gauntlet – survival of small circumbinary planets migrating through destabilizing resonances",
+        "doi": "https://doi.org/10.1093/mnras/stac090",
+        "is_retracted": false
+      },
+      {
+        "title": "Secular and tidal evolution of circumbinary systems",
+        "doi": "https://doi.org/10.1007/s10569-016-9709-9",
+        "is_retracted": false
+      },
+      {
+        "title": "Habitability Properties of Circumbinary Planets",
+        "doi": "https://doi.org/10.3847/1538-3881/aa71b2",
+        "is_retracted": false
+      }
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=4&search=timing%20migration%20adiabatic%20orbital%20resonance%20capture%20planetary%20systems%20Mustill%20Wyatt",
+    "time": "2026-12-27T11:52:15.121452+08:00",
+    "code": 200,
+    "hash": "49f32a3e87be78cc6551e0306ed682424d6f07a6d5bedc05dcf7bc3e8e0d25e9",
+    "hits": [
+      {
+        "title": "Origin scenarios for the Kepler 36 planetary system",
+        "doi": "https://doi.org/10.1093/mnras/stt1442",
+        "is_retracted": false
+      },
+      {
+        "title": "Post-main-sequence planetary system evolution",
+        "doi": "https://doi.org/10.1098/rsos.150571",
+        "is_retracted": false
+      },
+      {
+        "title": "Planet-Disk Interactions and Early Evolution of Planetary Systems",
+        "doi": "https://doi.org/10.2458/azu_uapress_9780816531240-ch029",
+        "is_retracted": false
+      },
+      {
+        "title": "TRANSIT TIMING OBSERVATIONS FROM KEPLER. IV. CONFIRMATION OF FOUR MULTIPLE-PLANET SYSTEMS BY SIMPLE PHYSICAL MODELS",
+        "doi": "https://doi.org/10.1088/0004-637x/750/2/114",
+        "is_retracted": false
+      }
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=4&search=%E7%8E%AF%E5%8F%8C%E6%98%9F%E8%A1%8C%E6%98%9F%20%E5%B9%B3%E5%9D%87%E8%BF%90%E5%8A%A8%E5%85%B1%E6%8C%AF%20%E5%85%B1%E6%8C%AF%E9%87%8D%E5%8F%A0%20%E6%8D%95%E8%8E%B7%20%E8%BF%81%E7%A7%BB",
+    "time": "2026-12-27T11:52:15.800127+08:00",
+    "code": 200,
+    "hash": "3c2eb488a1b26ffde907d2f8faefcfe3da30f64dd0cf23f8bd2c7a98bae2b3ac",
+    "hits": [
+      {
+        "title": "致密天体的固子星-元光子星模型",
+        "doi": "https://doi.org/10.5281/zenodo.22681853",
+        "is_retracted": false
+      },
+      {
+        "title": "基于FST流体空间涡旋共振机制的暗物质本源与宇宙演化统一理论",
+        "doi": "https://doi.org/10.5281/zenodo.19788557",
+        "is_retracted": false
+      },
+      {
+        "title": "类地行星的形成演化及其宜居性",
+        "doi": "https://doi.org/10.1360/sste-2025-0231",
+        "is_retracted": false
+      },
+      {
+        "title": "振阵:道家振动科学体系及其与现代AI模型架构的同构性研究",
+        "doi": "https://doi.org/10.5281/zenodo.21841447",
+        "is_retracted": false
+      }
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/1308.0607",
+    "time": "2026-12-27T11:52:16.340352+08:00",
+    "code": 200,
+    "hash": "300beb1ef15a8bcb0ae2d09ee1c206bfa19cfc187cfe72b079d1ae5a5c711331",
+    "title": [
+      "[1308.0607] New developments for modern celestial mechanics. I. General coplanar three-body systems. Application to exoplanets"
+    ],
+    "doi": [
+      "10.1093/mnras/stt1438"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/1602.04751",
+    "time": "2026-12-27T11:52:16.561841+08:00",
+    "code": 200,
+    "hash": "3bfc7c0ade0d9a6317150e88e5faa4de1d4b68197a44784fc8dd70e8bc539944",
+    "title": [
+      "[1602.04751] Disruption of Planetary Orbits Through Evection Resonance with an External Companion: Circumbinary Planets and Multiplanet Systems"
+    ],
+    "doi": [
+      "10.1093/mnras/stw890"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/1012.3079",
+    "time": "2026-12-27T11:52:16.865899+08:00",
+    "code": 200,
+    "hash": "bc79651b80b52f3d97a6a1598085bbbc5ca9fee4126ddc6e01447738ccb1a0a1",
+    "title": [
+      "[1012.3079] A general model of resonance capture in planetary systems: First and second order resonances"
+    ],
+    "doi": [
+      "10.1111/j.1365-2966.2011.18201.x"
+    ]
+  },
+  {
+    "url": "https://ui.adsabs.harvard.edu/abs/2013MNRAS.435.2187M/abstract",
+    "time": "2026-12-27T11:52:17.064968+08:00",
+    "code": 200,
+    "hash": "eb7f554e55bea959defe34ac19c9d9b47db77859ebcc28ef2004eaf499dbd61e",
+    "title": [],
+    "doi": []
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1093/mnras/stt1438",
+    "time": "2026-12-27T11:52:18.246906+08:00",
+    "code": 200,
+    "hash": "6e0de32e0644625f52b8e4a485090117c8cc454d3f3abc55a183e40bb2e5c499",
+    "hits": [
+      {
+        "title": [
+          "New developments for modern celestial mechanics – I. General coplanar three-body systems. Application to exoplanets"
+        ],
+        "DOI": "10.1093/mnras/stt1438",
+        "issued": {
+          "date-parts": [
+            [
+              2013,
+              9,
+              4
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 47,
+        "relation": {},
+        "authors": [
+          "Mardling"
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1093/mnras/stw890",
+    "time": "2026-12-27T11:52:18.678170+08:00",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1111/j.1365-2966.2011.18201.x",
+    "time": "2026-12-27T11:52:18.930748+08:00",
+    "code": 200,
+    "hash": "a7b8d823dc5c0326ceb043ff810c4b6026b5de16343b09bee6cd6f5932529716",
+    "hits": [
+      {
+        "title": [
+          "A general model of resonance capture in planetary systems: first- and second-order resonances"
+        ],
+        "DOI": "10.1111/j.1365-2966.2011.18201.x",
+        "issued": {
+          "date-parts": [
+            [
+              2011,
+              3,
+              7
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 69,
+        "relation": {},
+        "authors": [
+          "Mustill",
+          "Wyatt"
+        ]
+      }
+    ]
+  }
+]

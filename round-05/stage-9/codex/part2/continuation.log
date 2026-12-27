@@ -1,0 +1,18 @@
+queued [(7104000, PosixPath('part2/partial/s1230_64000.npz')), (5856000, PosixPath('part2/partial/s1300_32000.npz')), (5504000, PosixPath('part2/partial/s1381_64000.npz')), (4480000, PosixPath('part2/partial/s1360_32000.npz')), (3808000, PosixPath('part2/partial/s1381_32000.npz')), (704000, PosixPath('part2/partial/s1300_64000.npz'))]
+s1360_32000.npz reached 1410
+s1300_32000.npz reached 1367
+s1381_64000.npz reached 1464
+s1360_32000.npz reached 1460
+s1300_32000.npz reached 1417
+s1360_32000.npz 1360 -> 1500 ok s 176.68
+s1230_64000.npz reached 1439
+s1300_32000.npz reached 1467
+s1381_64000.npz 1414 -> 1500 ok s 214.09
+s1300_32000.npz 1317 -> 1500 ok s 230.85
+s1300_64000.npz 1489 -> 1500 ok s 25.53
+s1381_32000.npz reached 1431
+s1381_32000.npz reached 1481
+s1381_32000.npz 1381 -> 1500 ok s 135.41
+s1230_64000.npz reached 1489
+s1230_64000.npz 1389 -> 1500 ok s 333.57
+wall 333.61565632600013

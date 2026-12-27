@@ -1,0 +1,7 @@
+s1230_64000.npz 159 prefix preserved
+s1300_32000.npz 17 prefix preserved
+s1300_64000.npz 189 prefix preserved
+s1360_32000.npz 0 prefix preserved
+s1381_32000.npz 0 prefix preserved
+s1381_64000.npz 33 prefix preserved
+schedule, lengths, validity masks and full initial states OK

@@ -1,0 +1,115 @@
+[
+  {
+    "url": "https://api.crossref.org/works/10.1051/0004-6361/202244902",
+    "time": "2026-12-27T11:52:52.443869+08:00",
+    "code": 200,
+    "hash": "4207c3a5729d3daa704deb6caf7afe0f27c4eba3fcba34ae426a01dc3965bb0e",
+    "hits": [
+      {
+        "title": [
+          "Circumbinary planets: migration, trapping in mean-motion resonances, and ejection"
+        ],
+        "DOI": "10.1051/0004-6361/202244902",
+        "issued": {
+          "date-parts": [
+            [
+              2023,
+              1
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 10,
+        "relation": {},
+        "authors": [
+          "Gianuzzi",
+          "Giuppone",
+          "Cuello"
+        ]
+      }
+    ],
+    "oa_query": "https://api.openalex.org/works/https://doi.org/10.1051/0004-6361/202244902",
+    "open_url": "https://www.aanda.org/articles/aa/pdf/2023/01/aa44902-22.pdf",
+    "retracted": false,
+    "versions": [
+      "https://doi.org/10.1051/0004-6361/202244902",
+      "http://hdl.handle.net/11336/226171",
+      "http://arxiv.org/abs/2211.08520",
+      "https://hal.science/hal-04970207"
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1093/mnras/stac090",
+    "time": "2026-12-27T11:52:52.444780+08:00",
+    "code": 200,
+    "hash": "18d4eab272b7744e5efcde99da476e33b151fc8f7eee3666ba236d946d5164fe",
+    "hits": [
+      {
+        "title": [
+          "Running the gauntlet – survival of small circumbinary planets migrating through destabilizing resonances"
+        ],
+        "DOI": "10.1093/mnras/stac090",
+        "issued": {
+          "date-parts": [
+            [
+              2022,
+              1,
+              17
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 18,
+        "relation": {},
+        "authors": [
+          "Martin",
+          "Fitzmaurice"
+        ]
+      }
+    ],
+    "oa_query": "https://api.openalex.org/works/https://doi.org/10.1093/mnras/stac090",
+    "open_url": "https://arxiv.org/pdf/2112.00786",
+    "retracted": false,
+    "versions": [
+      "https://doi.org/10.1093/mnras/stac090",
+      "http://arxiv.org/abs/2112.00786"
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1093/mnras/stw890",
+    "time": "2026-12-27T11:52:52.445331+08:00",
+    "code": 200,
+    "hash": "3cc05ec42387120d95afdb80c92eca4f7d078311c5ca7fd2e4fb50bd417f9a35",
+    "hits": [
+      {
+        "title": [
+          "Disruption of planetary orbits through evection resonance with an external companion: circumbinary planets and multiplanet systems"
+        ],
+        "DOI": "10.1093/mnras/stw890",
+        "issued": {
+          "date-parts": [
+            [
+              2016,
+              4,
+              15
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 23,
+        "relation": {},
+        "authors": [
+          "Xu",
+          "Lai"
+        ]
+      }
+    ],
+    "oa_query": "https://api.openalex.org/works/https://doi.org/10.1093/mnras/stw890",
+    "open_url": "https://academic.oup.com/mnras/article-pdf/459/3/2925/8110170/stw890.pdf",
+    "retracted": false,
+    "versions": [
+      "https://doi.org/10.1093/mnras/stw890",
+      "http://arxiv.org/abs/1602.04751"
+    ]
+  }
+]

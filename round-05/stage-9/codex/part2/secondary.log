@@ -1,0 +1,37 @@
+ramp minus abrupt delays (yr, verify bounds)
+ start     n ramp abrupt  ramp_minus_abrupt     kind
+  1230 32000   Nr      N            728.352 observed
+  1230 64000   Nr      N            883.320 observed
+  1300 32000   Nr      N            201.459 observed
+  1300 64000   Nr      N            201.459 observed
+  1360 32000   Nr      N            -61.987 observed
+  1360 64000   Nr      N            -61.987 observed
+  1381 32000   Nr      N            650.868 observed
+  1381 64000   Nr      N            650.868 observed
+Check phase re-anchoring, all segment windings
+endpoints checked 11600 max rad 7.281826015129148e-13
+ start arm    hann     raw  triple velocity direction  large
+  1230   N earlier earlier earlier  earlier   earlier   True
+  1230  Nr   mixed   mixed   mixed    mixed     mixed  False
+  1230   S earlier earlier earlier  earlier   earlier   True
+  1300   N earlier earlier earlier  earlier   earlier  False
+  1300  Nr   later   later   later    later     later  False
+  1300   S earlier earlier earlier  earlier   earlier  False
+  1360   N   later   later   later    later     later   True
+  1360  Nr   later   later   later    later     later   True
+  1360   S earlier earlier earlier  earlier   earlier  False
+  1381   N   later   later   later    later     later  False
+  1381  Nr   later   later   later    later     later   True
+  1381   S earlier earlier earlier  earlier   earlier  False
+first loss by historical crossing
+arm            B   D  Dr    N   Nr    S    T   Tr
+start n                                          
+1230  32000   no  no  no  yes  yes  yes   no   no
+      64000   no  no  no  yes   no  yes   no   no
+1300  32000  yes  no  no  yes   no  yes  yes   no
+      64000  yes  no  no  yes   no  yes  yes   no
+1360  32000   no  no  no   no   no  yes  yes  yes
+      64000   no  no  no   no   no  yes  yes  yes
+1381  32000  yes  no  no   no   no  yes   no   no
+      64000  yes  no  no   no   no  yes   no   no
+offset extrema and gaps {'switch_dv': 0.0109627038736005, 'max_dv': 0.3828194041670621, 'emax': 0.4189670025768564}
