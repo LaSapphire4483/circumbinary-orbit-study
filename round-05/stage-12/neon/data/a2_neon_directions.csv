@@ -1,0 +1,7 @@
+left,right,T_left_96k,T_right_96k,delta_96k_segs,delta_96k_yr,T_left_128k,T_right_128k,delta_128k_segs,delta_128k_yr,robust_sign_neon,censored,codex_robust_sign,matches_codex_direction,is_primary_248yr_test,within_16_pm_1_H
+hminus,hcos,1390,1406,-16,-247.95,1390,1406,-16,-247.95,-1,0,-1,True,True,True
+hplus,hcos,1390,1406,-16,-247.95,1390,1406,-16,-247.95,-1,0,-1,True,True,True
+hplus,hminus,1390,1390,0,0.0,1390,1390,0,0.0,0,0,0,True,False,
+qminus,qcos,1380,1380,0,0.0,1380,1380,0,0.0,0,0,0,True,False,
+qplus,qcos,1383,1380,3,46.491,1383,1380,3,46.491,1,0,1,True,False,
+qplus,qminus,1383,1380,3,46.491,1383,1380,3,46.491,1,0,1,True,False,

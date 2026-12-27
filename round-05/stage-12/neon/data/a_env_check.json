@@ -1,0 +1,54 @@
+{
+  "gcc_version": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "compile_flags": [
+    "-O3",
+    "-march=native",
+    "-fno-math-errno",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-shared",
+    "-fPIC"
+  ],
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.10GHz",
+  "cpu_count": 4,
+  "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "float_format": "IEEE-754 binary64 (double), -ffp-contract=off",
+  "seg_dt_yr": 15.496846586151104,
+  "tau_ab_4b_cal_yr": -619971.4635835096,
+  "inputs_verified": [
+    {
+      "file": "inputs/p2_p09_L20_w11_1000_tol13.npz",
+      "expected": "75311a67a4bb86fdbf90b090f89cde55239a012d41c98a37f0d21b2c5e163e55",
+      "actual": "75311a67a4bb86fdbf90b090f89cde55239a012d41c98a37f0d21b2c5e163e55",
+      "ok": true
+    },
+    {
+      "file": "inputs/pre1230_own_p09.npz",
+      "expected": "5b56a0a4ad2d6424b62fbdc482698a770d4c1727b9ea6ac4191f55998fa8b1fd",
+      "actual": "5b56a0a4ad2d6424b62fbdc482698a770d4c1727b9ea6ac4191f55998fa8b1fd",
+      "ok": true
+    },
+    {
+      "file": "inputs/revision",
+      "expected": "4fa11731d65e173fc144917ef4c02b3fdf9ab483759e0933af1dbdaa306cf5d3",
+      "actual": "4fa11731d65e173fc144917ef4c02b3fdf9ab483759e0933af1dbdaa306cf5d3",
+      "ok": true
+    },
+    {
+      "file": "inputs/v1_calibration.json",
+      "expected": "632b291cf4c3fbfbf849702143e0b5c75b5f4308cfbbd2b212775caad4f39d5c",
+      "actual": "632b291cf4c3fbfbf849702143e0b5c75b5f4308cfbbd2b212775caad4f39d5c",
+      "ok": true
+    }
+  ],
+  "kahan_1seg_isolation": {
+    "ordinary_vs_planet_massive_bitwise_equal": true,
+    "mass_vs_both_massive_bitwise_equal": true,
+    "ordinary_vs_mass_max_massive_diff": 2.80509127037476e-09,
+    "ordinary_vs_planet_max_planet_diff": 7.548370817289651e-10
+  }
+}
