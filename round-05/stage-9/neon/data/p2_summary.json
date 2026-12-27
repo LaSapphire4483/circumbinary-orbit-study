@@ -1,0 +1,37 @@
+{
+  "n_total_runs": 64,
+  "sign_reversal_1230_vs_1381_abrupt": {
+    "tol12": {
+      "early": "-728.4",
+      "late": "+62.0",
+      "early_neg": true,
+      "late_pos": true,
+      "reversed": true
+    },
+    "tol13": {
+      "early": "-759.3",
+      "late": "+62.0",
+      "early_neg": true,
+      "late_pos": true,
+      "reversed": true
+    },
+    "both_tols_reversed": true
+  },
+  "sign_reversal_1230_vs_1381_ramp1": {
+    "tol12": {
+      "early": "-356.4",
+      "late": "+712.9",
+      "early_neg": true,
+      "late_pos": true,
+      "reversed": true
+    },
+    "tol13": {
+      "early": "-294.4",
+      "late": "+712.9",
+      "early_neg": true,
+      "late_pos": true,
+      "reversed": true
+    },
+    "both_tols_reversed": true
+  }
+}

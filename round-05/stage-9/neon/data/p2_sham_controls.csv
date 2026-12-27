@@ -1,0 +1,17 @@
+start_edge,arm,mode,rtag,crossed_1385,seg_unlock,dt_vs_base,delta_rtl,first_guard_seg,guard_reason
+1230,sham_amp10,abrupt,tol12,True,1345,-588.9,-588.8801702737401,1410,domain_exit_and_escape
+1230,sham_amp10,abrupt,tol13,True,1343,-650.9,-650.8675566183447,1451,domain_exit_and_escape
+1230,sham_amp10,ramp1,tol12,True,1315,-1053.8,-1053.7855678582746,-1,none
+1230,sham_amp10,ramp1,tol13,True,1314,-1100.3,-1100.2761076167299,-1,none
+1230,sham_amp11h,abrupt,tol12,True,1329,-836.8,-836.8297156521585,-1,none
+1230,sham_amp11h,abrupt,tol13,True,1330,-852.3,-852.3265622383115,1394,domain_exit_and_escape
+1230,sham_amp11h,ramp1,tol12,True,1312,-1100.3,-1100.2761076167262,-1,none
+1230,sham_amp11h,ramp1,tol13,True,1312,-1131.3,-1131.2698007890285,-1,none
+1381,sham_amp10,abrupt,tol12,True,1384,-15.5,-15.496846586149331,-1,none
+1381,sham_amp10,abrupt,tol13,True,1384,-15.5,-15.496846586149331,-1,none
+1381,sham_amp10,ramp1,tol12,True,1384,-15.5,-15.496846586149331,-1,none
+1381,sham_amp10,ramp1,tol13,True,1384,-15.5,-15.496846586149331,-1,none
+1381,sham_amp11h,abrupt,tol12,True,1385,+0.0,0.0,1455,domain_exit_e_ge_0p50
+1381,sham_amp11h,abrupt,tol13,True,1385,+0.0,0.0,-1,none
+1381,sham_amp11h,ramp1,tol12,True,1385,+0.0,0.0,1427,domain_exit_and_escape
+1381,sham_amp11h,ramp1,tol13,True,1385,+0.0,0.0,-1,none

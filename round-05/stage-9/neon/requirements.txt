@@ -1,0 +1,5 @@
+# Python 3.12.16 + gcc 13.3.0 (Ubuntu 24.04)
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
