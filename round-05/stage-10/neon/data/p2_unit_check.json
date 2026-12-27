@@ -1,0 +1,15 @@
+{
+  "seam_state_diff": 0.0,
+  "seam_time_diff": 0.0,
+  "t_1300": 20145.900561996434,
+  "s10_vs_s9_1300_abrupt_1seg_max_diff": 0.0,
+  "s10_vs_s9_1300_ramp1_1seg_max_diff": 0.0,
+  "d_bin_1300_AU": 0.0972228145374833,
+  "d_bin_1301_base_rk8_AU": 0.09722044478261119,
+  "max_dbin_1301_err_rk8_64k_AU": 5.342948306008566e-15,
+  "max_dbin_1301_err_tol13_AU": 6.564193633096238e-15,
+  "step_m100_vs_base_at_1301_diff": 0.0,
+  "step_m100_vs_start1301_20seg_diff": 0.0,
+  "pre_1299_to_1300_seam_diff_tol13": 0.0,
+  "pass": true
+}
