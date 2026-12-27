@@ -1,0 +1,7 @@
+left,right,robust_sign,censored
+hminus,hcos,-1,0
+hplus,hcos,-1,0
+hplus,hminus,0,0
+qminus,qcos,0,0
+qplus,qcos,1,0
+qplus,qminus,1,0

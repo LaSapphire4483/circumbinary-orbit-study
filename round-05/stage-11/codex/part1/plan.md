@@ -1,0 +1,7 @@
+# 第十一阶段第一部分 · Stage 11, part 1
+
+2026-12-27 AWST. Private Codex study. No Neon Stage 10 or 11 analysis seen. Own Stage 10 seal 8576cdc4dd5ecc800270c9bc8d3b2e23d24a587a. Only V1 phase 9. Keep U1–U3 closed. This is a known-target convergence test. It does not replace independent replication by a second investigator.
+
+以原始状态从 1300 自由推进到 1500。用未干预基线与中心时刻 1300.5 的四分之一段和半段半余弦渐退三组，在每段 48,000 和 96,000 步下复查上轮事后发现的符号反转。沿用上轮已封存的程序与输入。若四分之一段组未早于基线、半段组未晚于基线或两档方向不一致，则记录为未复现或未定。绝对段界是否一致另报。首判封存后再进行曲线形状试验。
+
+DOP853 at fixed step. Same AU, year, solar masses, canonical intervention on k=10 only, order 20, contraction and split timing as Stage 10. Preserve whole history, median reference over years 6000–12000, first absolute outer angle departure strictly beyond 180° after year 6000. Repeat with centered median, three consecutive crossings and physical velocity. The targets are 1380, 1384, 1406 in increasing order. Report any departure separately. A 26-segment separation is reproduced numerically if the first-crossing difference is within one segment in both settings. Require the direction to survive all four clocks for a robust claim. No inferred crossing times for censored observations. Use common last valid edges. Log status, returns, step increments, velocity and conservation. Exclude a first guarded segment and everything later. The original e ≤ 0.44, h ≤ 0.21, prograde and semimajor-axis limits apply. Cap four workers at 330 s and keep any partial results. First validate zero forcing, endpoints, midpoint and exposure, the history seam and archived reference event.

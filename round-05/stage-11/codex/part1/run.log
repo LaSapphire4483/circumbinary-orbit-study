@@ -1,0 +1,13 @@
+part1/base_96000.npz ok 1500 0 17.7 s
+part1/ramp50_48000.npz ok 1500 0 52.8 s
+part1/base_48000.npz ok 1500 0 8.1 s
+part1/quarter_48000.npz ok 1500 0 82.5 s
+part1/quarter_96000.npz ok 1500 0 83.4 s
+part1/ramp50_96000.npz ok 1500 0 102.0 s
+    arm     n  stop status  raw  persist  med  velocity  returns
+quarter 96000  1500     ok 1380     1380 1380      1380        0
+ ramp50 96000  1500     ok 1406     1406 1406      1406        0
+   base 96000  1500     ok 1384     1384 1384      1384        0
+quarter 48000  1500     ok 1380     1380 1380      1380        0
+ ramp50 48000  1500     ok 1406     1406 1406      1406        0
+   base 48000  1500     ok 1384     1384 1384      1384        0

@@ -1,0 +1,22 @@
+seal_final.txt 137 verified
+seal_p1_final.txt 62 verified
+seal_p1_prereg.txt 4 verified
+seal_p2_prereg.txt 8 verified
+MANIFEST.sha256 76 verified
+first.sha256 17 verified
+inputs.sha256 4 verified
+second.sha256 23 verified
+Original Codex ZIP, paths and comment verified
+All Neon files match pinned Git objects
+Stage 10 reference paths, task sheets and base ancestry verified
+e6308231883511c30101fac75796445f51f93677 2026-12-27T12:40:41Z
+8a58c549d936b44a99de7f20ef13033b0fc0fda1 2026-12-27T11:41:42Z
+79466aa254a34efd6eb7638d2fe6ba3af7c9fcc4 2026-12-27T11:34:22Z
+7e28ea02d23bdb6a150332f3c2a601de9da6bee2 2026-12-27T11:00:19Z
+
+Checks 2026-12-27T21:03:20.947756+08:00
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.14 14.2.0
+scipy 1.17.0
+numpy 2.3.5
+pandas 2.2.3
+matplotlib 3.10.8

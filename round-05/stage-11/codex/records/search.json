@@ -1,0 +1,511 @@
+[
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=planetary%20mean%20motion%20resonance%20capture%20migration%20rate%20history%20phase%20forcing%20review",
+    "time": "2026-12-27T13:34:29.986807+08:00",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=circumbinary%20evection%20orbital%20resonance%20variation%20migration%20time%20dependence",
+    "time": "2026-12-27T13:34:29.988036+08:00",
+    "code": 200,
+    "hash": "0b823fa84dfd5825d9f6a80275fd75a9939d1496bb20b8ed58d620a0178624f4",
+    "hits": [
+      {
+        "title": [
+          "Disruption of planetary orbits through evection resonance with an external companion: circumbinary planets and multiplanet systems"
+        ],
+        "DOI": "10.1093/mnras/stw890",
+        "issued": {
+          "date-parts": [
+            [
+              2016,
+              4,
+              15
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 23,
+        "relation": null,
+        "authors": [
+          "Xu",
+          "Lai"
+        ]
+      },
+      {
+        "title": [
+          "New criteria for evaluating the orbital stability of circumbinary planets"
+        ],
+        "DOI": "10.5194/epsc-dps2025-633",
+        "issued": {
+          "date-parts": [
+            [
+              2025,
+              7,
+              9
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 0,
+        "relation": null,
+        "authors": [
+          "Georgakarakos",
+          "Eggl",
+          "Ali-Dib",
+          "Dobbs-Dixon"
+        ]
+      },
+      {
+        "title": [
+          "Orbital alignment of circumbinary planets that form in misaligned circumbinary discs: the case of Kepler-413b"
+        ],
+        "DOI": "10.1093/mnras/sty780",
+        "issued": {
+          "date-parts": [
+            [
+              2018,
+              3,
+              26
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 18,
+        "relation": null,
+        "authors": [
+          "Pierens",
+          "Nelson"
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=%E8%A1%8C%E6%98%9F%20%E5%85%B1%E6%8C%AF%E4%BF%98%E8%8E%B7%20%E8%BF%81%E7%A7%BB%20%E5%8E%86%E5%8F%B2%20%E5%88%9D%E7%9B%B8%20%E5%8F%8C%E6%98%9F%20%E5%8A%A8%E5%8A%9B%E5%AD%A6",
+    "time": "2026-12-27T13:34:29.992158+08:00",
+    "code": 200,
+    "hash": "eb6258836aef553c184ce6b40056e1c20d21363df8faee1ddb3658d665902676",
+    "hits": [
+      {
+        "title": [
+          "行星运动对气候变迁的影响"
+        ],
+        "DOI": "10.1360/csb1980-25-11-501",
+        "issued": {
+          "date-parts": [
+            [
+              1980,
+              6,
+              1
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 0,
+        "relation": null,
+        "authors": [
+          "李",
+          "任"
+        ]
+      },
+      {
+        "title": [
+          "关于双星系的动力演化"
+        ],
+        "DOI": "10.1360/csb1984-29-24-1511",
+        "issued": {
+          "date-parts": [
+            [
+              1984,
+              12,
+              1
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 0,
+        "relation": null,
+        "authors": [
+          "郑"
+        ]
+      },
+      {
+        "title": [
+          "日冕物质抛射的行星际动力学过程研究"
+        ],
+        "DOI": "10.1360/zd-2013-43-6-934",
+        "issued": {
+          "date-parts": [
+            [
+              2013,
+              6,
+              1
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 2,
+        "relation": null,
+        "authors": [
+          "王",
+          "汪",
+          "周",
+          "申",
+          "刘"
+        ]
+      },
+      {
+        "title": [
+          "初中历史教学中历史解释能力的分层培养"
+        ],
+        "DOI": "10.69979/3029-2735.26.01.017",
+        "issued": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              25
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 0,
+        "relation": null,
+        "authors": []
+      }
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works?rows=4&query.bibliographic=planetary%20resonances%20nonadiabatic%20capture%20dependence%20phase%20rate%20of%20change",
+    "time": "2026-12-27T13:34:29.996031+08:00",
+    "code": 200,
+    "hash": "be54331f033b11119a62ca166d3c1a4fa17d47c41f8625696e29d16c26d2a423",
+    "hits": [
+      {
+        "title": [
+          "Reconfiguring Magnetic Infrared Resonances with the Plasmonic Phase-Change Material In3SbTe2"
+        ],
+        "DOI": "10.1021/acsphotonics.2c00432.s001",
+        "issued": {
+          "date-parts": [
+            [
+              null
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 0,
+        "relation": {
+          "is-part-of": [
+            {
+              "id-type": "doi",
+              "id": "https://doi.org/10.1021/acsphotonics.2c00432",
+              "asserted-by": "object"
+            }
+          ],
+          "is-component-of": [
+            {
+              "id-type": "doi",
+              "id": "10.1021/acsphotonics.2c00432",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "authors": []
+      },
+      {
+        "title": [
+          "Phase-Change Aminopyridines as Carbon Dioxide Capture Solvents"
+        ],
+        "DOI": "10.1021/acs.iecr.7b00874.s001",
+        "issued": {
+          "date-parts": [
+            [
+              null
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 0,
+        "relation": {
+          "is-part-of": [
+            {
+              "id-type": "doi",
+              "id": "https://doi.org/10.1021/acs.iecr.7b00874",
+              "asserted-by": "object"
+            }
+          ],
+          "is-component-of": [
+            {
+              "id-type": "doi",
+              "id": "10.1021/acs.iecr.7b00874",
+              "asserted-by": "object"
+            }
+          ]
+        },
+        "authors": []
+      },
+      {
+        "title": [
+          "Nonadiabatic Dynamics of Condensed Phase Rate Processes"
+        ],
+        "DOI": "10.1002/chin.200616276",
+        "issued": {
+          "date-parts": [
+            [
+              2006,
+              3,
+              28
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 0,
+        "relation": null,
+        "authors": [
+          "Hanna",
+          "Kapral"
+        ]
+      },
+      {
+        "title": [
+          "A general model of resonance capture in planetary systems: first- and second-order resonances"
+        ],
+        "DOI": "10.1111/j.1365-2966.2011.18201.x",
+        "issued": {
+          "date-parts": [
+            [
+              2011,
+              3,
+              7
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 69,
+        "relation": null,
+        "authors": [
+          "Mustill",
+          "Wyatt"
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=4&search=planetary%20mean%20motion%20resonance%20capture%20migration%20rate%20history%20phase%20forcing%20review",
+    "time": "2026-12-27T13:34:30.363297+08:00",
+    "code": 200,
+    "hash": "da6f5872e6297e834b27b87de5c63a16a8612adb084ef419c96fec84015f0ae4",
+    "hits": [
+      {
+        "title": "Dynamics of Convergent Migration and Mean Motion Resonances in Planetary Systems",
+        "doi": null,
+        "is_retracted": false
+      },
+      {
+        "title": "Multiple mean motion resonances in the HR 8799 planetary system",
+        "doi": "https://doi.org/10.1093/mnras/stu455",
+        "is_retracted": false
+      },
+      {
+        "title": "Analytical treatment of planetary resonances",
+        "doi": "https://doi.org/10.1051/0004-6361/201220907",
+        "is_retracted": false
+      },
+      {
+        "title": "Migration-Induced Architectures of Planetary Systems",
+        "doi": "https://doi.org/10.1007/s11084-012-9287-0",
+        "is_retracted": false
+      }
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=4&search=circumbinary%20evection%20orbital%20resonance%20variation%20migration%20time%20dependence",
+    "time": "2026-12-27T13:34:31.163189+08:00",
+    "code": 200,
+    "hash": "ee2ec1b925e9c8e7a57bd372293fa58da9ca2ac0b8daa91e6c0310580145e56a",
+    "hits": [
+      {
+        "title": "Disruption of planetary orbits through evection resonance with an external companion: circumbinary planets and multiplanet systems",
+        "doi": "https://doi.org/10.1093/mnras/stw890",
+        "is_retracted": false
+      },
+      {
+        "title": "The Way to Circumbinary Planets",
+        "doi": "https://doi.org/10.1007/978-3-319-30648-3_115-2",
+        "is_retracted": false
+      },
+      {
+        "title": "Circumbinary Accretion: From Binary Stars to Massive Binary Black Holes",
+        "doi": "https://doi.org/10.1146/annurev-astro-052622-022933",
+        "is_retracted": false
+      },
+      {
+        "title": "Secular dynamics of multiplanetary circumbinary systems: stationary solutions and binary-planet secular resonance",
+        "doi": "https://doi.org/10.1007/s10569-017-9809-1",
+        "is_retracted": false
+      }
+    ]
+  },
+  {
+    "url": "https://api.openalex.org/works?per_page=4&search=%E8%A1%8C%E6%98%9F%20%E5%85%B1%E6%8C%AF%E4%BF%98%E8%8E%B7%20%E8%BF%81%E7%A7%BB%20%E5%8E%86%E5%8F%B2%20%E5%88%9D%E7%9B%B8%20%E5%8F%8C%E6%98%9F%20%E5%8A%A8%E5%8A%9B%E5%AD%A6",
+    "time": "2026-12-27T13:34:31.608564+08:00",
+    "code": 200,
+    "hash": "cb4f0d216b67e93435f8ebea83005c0936449d37c665a481b643c11d8b0176c4",
+    "hits": [
+      {
+        "title": "空间力学:空子矩阵性质与动力学初探 Space Mechanics: A Preliminary Study on the Properties andDynamics of the Kongzi Matrix",
+        "doi": "https://doi.org/10.5281/zenodo.24547001",
+        "is_retracted": false
+      },
+      {
+        "title": "劳动即负熵:一部物理学重写的文明史",
+        "doi": "https://doi.org/10.5281/zenodo.22807595",
+        "is_retracted": false
+      },
+      {
+        "title": "天体呼吸运动的介质动力学机制及其对天体活动的调制效应 ——基于环境属性理论的系统阐释",
+        "doi": "https://doi.org/10.5281/zenodo.23791971",
+        "is_retracted": false
+      },
+      {
+        "title": "环境属性理论框架下光传播的介质动力学模型",
+        "doi": "https://doi.org/10.5281/zenodo.23314106",
+        "is_retracted": false
+      }
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/1308.0607",
+    "time": "2026-12-27T13:34:31.967258+08:00",
+    "code": 200,
+    "hash": "300beb1ef15a8bcb0ae2d09ee1c206bfa19cfc187cfe72b079d1ae5a5c711331",
+    "title": [
+      "[1308.0607] New developments for modern celestial mechanics. I. General coplanar three-body systems. Application to exoplanets"
+    ],
+    "doi": [
+      "10.1093/mnras/stt1438"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/1602.04751",
+    "time": "2026-12-27T13:34:32.158240+08:00",
+    "code": 200,
+    "hash": "3bfc7c0ade0d9a6317150e88e5faa4de1d4b68197a44784fc8dd70e8bc539944",
+    "title": [
+      "[1602.04751] Disruption of Planetary Orbits Through Evection Resonance with an External Companion: Circumbinary Planets and Multiplanet Systems"
+    ],
+    "doi": [
+      "10.1093/mnras/stw890"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/1012.3079",
+    "time": "2026-12-27T13:34:32.319534+08:00",
+    "code": 200,
+    "hash": "bc79651b80b52f3d97a6a1598085bbbc5ca9fee4126ddc6e01447738ccb1a0a1",
+    "title": [
+      "[1012.3079] A general model of resonance capture in planetary systems: First and second order resonances"
+    ],
+    "doi": [
+      "10.1111/j.1365-2966.2011.18201.x"
+    ]
+  },
+  {
+    "url": "https://ui.adsabs.harvard.edu/abs/2013MNRAS.435.2187M/abstract",
+    "time": "2026-12-27T13:34:32.527684+08:00",
+    "code": 200,
+    "hash": "34348d977c774df65c1eb6d08ea3fc6e991189546f5fb484425036991e3c32c0",
+    "title": [],
+    "doi": []
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1093/mnras/stt1438",
+    "time": "2026-12-27T13:34:33.038790+08:00",
+    "code": 200,
+    "hash": "6e0de32e0644625f52b8e4a485090117c8cc454d3f3abc55a183e40bb2e5c499",
+    "hits": [
+      {
+        "title": [
+          "New developments for modern celestial mechanics – I. General coplanar three-body systems. Application to exoplanets"
+        ],
+        "DOI": "10.1093/mnras/stt1438",
+        "issued": {
+          "date-parts": [
+            [
+              2013,
+              9,
+              4
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 47,
+        "relation": {},
+        "authors": [
+          "Mardling"
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1093/mnras/stw890",
+    "time": "2026-12-27T13:34:33.304599+08:00",
+    "code": 200,
+    "hash": "3cc05ec42387120d95afdb80c92eca4f7d078311c5ca7fd2e4fb50bd417f9a35",
+    "hits": [
+      {
+        "title": [
+          "Disruption of planetary orbits through evection resonance with an external companion: circumbinary planets and multiplanet systems"
+        ],
+        "DOI": "10.1093/mnras/stw890",
+        "issued": {
+          "date-parts": [
+            [
+              2016,
+              4,
+              15
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 23,
+        "relation": {},
+        "authors": [
+          "Xu",
+          "Lai"
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1111/j.1365-2966.2011.18201.x",
+    "time": "2026-12-27T13:34:33.348443+08:00",
+    "code": 200,
+    "hash": "a7b8d823dc5c0326ceb043ff810c4b6026b5de16343b09bee6cd6f5932529716",
+    "hits": [
+      {
+        "title": [
+          "A general model of resonance capture in planetary systems: first- and second-order resonances"
+        ],
+        "DOI": "10.1111/j.1365-2966.2011.18201.x",
+        "issued": {
+          "date-parts": [
+            [
+              2011,
+              3,
+              7
+            ]
+          ]
+        },
+        "update-to": null,
+        "is-referenced-by-count": 69,
+        "relation": {},
+        "authors": [
+          "Mustill",
+          "Wyatt"
+        ]
+      }
+    ]
+  }
+]

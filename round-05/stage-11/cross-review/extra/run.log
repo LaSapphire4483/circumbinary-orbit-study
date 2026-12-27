@@ -1,0 +1,37 @@
+96000 left (48246, 0)
+96000 right (48252, 0)
+128000 left (64328, 0)
+128000 right (64336, 0)
+96000 mass (43200, 9600)
+96000 tracer (43200, 9600)
+96000 both (43200, 9600)
+128000 mass (57600, 12800)
+128000 tracer (57600, 12800)
+128000 both (57600, 12800)
+128000 early (63616, 0)
+128000 early2 (63744, 0)
+extra/left_96000.npz ok 1500 0 144.4 s
+extra/right_96000.npz ok 1500 0 144.5 s
+extra/right_128000.npz ok 1500 0 224.3 s
+extra/left_128000.npz ok 1500 0 229.1 s
+extra/tracer_96000.npz ok 1500 0 153.9 s
+extra/mass_96000.npz ok 1500 0 168.5 s
+extra/both_96000.npz ok 1500 0 111.2 s
+extra/mass_128000.npz ok 1500 0 165.4 s
+extra/both_128000.npz ok 1500 0 130.3 s
+extra/tracer_128000.npz ok 1500 0 171.5 s
+extra/early_128000.npz ok 1500 0 157.7 s
+extra/early2_128000.npz ok 1500 0 123.2 s
+   arm      n  stop  raw  returns        final
+  left  96000  1500   -1        0    14.011616
+ right  96000  1500 1386        0 -2264.445971
+  left 128000  1500   -1        0    12.374225
+ right 128000  1500 1386        0 -2852.998687
+  mass  96000  1500   -1        0    25.560428
+tracer  96000  1500   -1        0    26.306522
+  both  96000  1500   -1        0    44.429640
+  mass 128000  1500 1477        0   556.091549
+tracer 128000  1500   -1        0    34.492199
+  both 128000  1500   -1        0     5.699667
+ early 128000  1500   -1        0    -0.066635
+early2 128000  1500 1419        0 -1151.245583
