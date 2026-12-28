@@ -1,0 +1,83 @@
+{
+  "sets": [
+    {
+      "set_name": "orig_6_K_to_K",
+      "n_paths": 6,
+      "members": [
+        "neon_96000_CK_K",
+        "neon_96000_NK_K",
+        "neon_128000_CK_K",
+        "neon_128000_NK_K",
+        "codex_96000_CK_K",
+        "codex_128000_CK_K"
+      ],
+      "all_T_1423_neg": true,
+      "min_theta1423_deg": -209.29871896820316,
+      "max_theta1423_deg": -209.16143141904323,
+      "spread_1423_deg": 0.1372875491599359,
+      "min_overshoot_past_neg180_deg": 29.161431419043225,
+      "min_overshoot_member": "neon_96000_CK_K"
+    },
+    {
+      "set_name": "all_8_K_to_K",
+      "n_paths": 8,
+      "members": [
+        "neon_96000_CK_K",
+        "neon_96000_NK_K",
+        "neon_128000_CK_K",
+        "neon_128000_NK_K",
+        "codex_96000_CK_K",
+        "codex_128000_CK_K",
+        "codex_96000_NK_K",
+        "codex_128000_NK_K"
+      ],
+      "all_T_1423_neg": true,
+      "min_theta1423_deg": -209.29871896820316,
+      "max_theta1423_deg": -208.89811324546125,
+      "spread_1423_deg": 0.40060572274191486,
+      "min_overshoot_past_neg180_deg": 28.898113245461246,
+      "min_overshoot_member": "codex_96000_NK_K"
+    },
+    {
+      "set_name": "all_16_ending_K",
+      "n_paths": 16,
+      "members": [
+        "codex_96000_CP_K",
+        "codex_96000_CK_K",
+        "codex_96000_NP_K",
+        "codex_96000_NK_K",
+        "codex_128000_CP_K",
+        "codex_128000_CK_K",
+        "codex_128000_NP_K",
+        "codex_128000_NK_K",
+        "neon_96000_CP_K",
+        "neon_96000_CK_K",
+        "neon_96000_NP_K",
+        "neon_96000_NK_K",
+        "neon_128000_CP_K",
+        "neon_128000_CK_K",
+        "neon_128000_NP_K",
+        "neon_128000_NK_K"
+      ],
+      "all_T_1423_neg": true,
+      "min_theta1423_deg": -209.29871896820316,
+      "max_theta1423_deg": -204.41551753819266,
+      "spread_1423_deg": 4.8832014300105016,
+      "min_overshoot_past_neg180_deg": 24.41551753819266,
+      "min_overshoot_member": "codex_128000_NP_K"
+    }
+  ],
+  "nk128_k_to_k_edge1500": {
+    "codex_NK_K_128k_theta1500_deg": -988.8189187859051,
+    "neon_NK_K_128k_theta1500_deg": -1817.3098660736027,
+    "unwrapped_abs_diff_1500_deg": 828.4909472876976,
+    "winding_cycles_diff": 2.301363742465827,
+    "circular_distance_mod360_deg": 108.49094728769762
+  },
+  "all_32_clocks_identical": true,
+  "all_32_zero_returns": true,
+  "all_32_zero_guards": true,
+  "all_32_zero_escapes": true,
+  "all_32_match_xrev_T_sign": true,
+  "max_abs_diff_vs_xrev_1423_deg": 0.0
+}

@@ -1,0 +1,9 @@
+evidence_tier,n_steps_seg,seed,cont_add,batch_wall_sec,total_parallel_wall_sec,stop_seg,timeout,total_steps,total_guards,same_edges_bitwise_vs_archive,same_dense_bitwise_vs_archive,same_records_bitwise_vs_archive,max_edge_diff,max_dense_diff,max_records_diff,first_edge_mismatch,first_dense_mismatch,raw,sign,med3,persist3,phys_raw,theta_1423_deg,theta_1500_deg
+codex_isolated_replay,96000,NP,P,260.43,352.62,1500,False,19104000,0,True,True,True,0.0,0.0,0.0,-1,none,1423,-1,1423,1423,1423,-205.68529829901118,-1247.845676258333
+codex_isolated_replay,96000,NP,K,260.43,352.62,1500,False,19104000,0,True,True,True,0.0,0.0,0.0,-1,none,1423,-1,1423,1423,1423,-208.47484965547784,-844.1841005293521
+codex_isolated_replay,96000,NK,P,260.43,352.62,1500,False,19104000,0,True,True,True,0.0,0.0,0.0,-1,none,1423,-1,1423,1423,1423,-202.54314562649753,-1175.0879419908122
+codex_isolated_replay,96000,NK,K,260.43,352.62,1500,False,19104000,0,True,True,True,0.0,0.0,0.0,-1,none,1423,-1,1423,1423,1423,-208.89811324546125,-1313.1263809105699
+codex_isolated_replay,128000,NP,P,352.59,352.62,1500,False,25472000,0,True,True,True,0.0,0.0,0.0,-1,none,1423,-1,1423,1423,1423,-208.75990800475768,-1111.8074850482462
+codex_isolated_replay,128000,NP,K,352.59,352.62,1500,False,25472000,0,True,True,True,0.0,0.0,0.0,-1,none,1423,-1,1423,1423,1423,-204.41551753819266,-1162.734483292345
+codex_isolated_replay,128000,NK,P,352.59,352.62,1500,False,25472000,0,True,True,True,0.0,0.0,0.0,-1,none,1423,-1,1423,1423,1423,-187.7867028290269,-535.404806001657
+codex_isolated_replay,128000,NK,K,352.59,352.62,1500,False,25472000,0,True,True,True,0.0,0.0,0.0,-1,none,1423,-1,1423,1423,1423,-209.0553941559583,-988.8189187859051

@@ -1,0 +1,26 @@
+=== preflight (4.28s) ===
+Linux-6.18.65-x86_64-with-glibc2.39 3.12.16 (main, Nov 17 2026, 23:02:19) [GCC 13.3.0] 1.18.1 2.5.5
+Tableau b898649bcaacc894bf78134c2043ac5beb5af9dd91eb46aeda839b28e418ba22
+336 sampler probes verified exactly
+96000 first segment: native edge, 64 interior samples and telemetry exact for P,K
+128000 first segment: native edge, 64 interior samples and telemetry exact for P,K
+
+=== job(96000, 1) (260.43s) ===
+N 96000 batch 1 segments 25 elapsed 33.1
+N 96000 batch 1 segments 50 elapsed 67.9
+N 96000 batch 1 segments 75 elapsed 101.4
+N 96000 batch 1 segments 100 elapsed 133.7
+N 96000 batch 1 segments 125 elapsed 164.6
+N 96000 batch 1 segments 150 elapsed 196.2
+N 96000 batch 1 segments 175 elapsed 227.4
+N 96000 batch 1 segments 199 elapsed 259.8
+
+=== job(128000, 1) (352.59s) ===
+N 128000 batch 1 segments 25 elapsed 44.4
+N 128000 batch 1 segments 50 elapsed 90.4
+N 128000 batch 1 segments 75 elapsed 133.8
+N 128000 batch 1 segments 100 elapsed 176.9
+N 128000 batch 1 segments 125 elapsed 220.7
+N 128000 batch 1 segments 150 elapsed 264.8
+N 128000 batch 1 segments 175 elapsed 310.0
+N 128000 batch 1 segments 199 elapsed 351.9

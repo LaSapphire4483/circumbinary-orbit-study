@@ -1,0 +1,20 @@
+{
+  "s13_codex_manifest_ok": true,
+  "s13_codex_manifest_sha256": "8b630b8124ac2cc13676e535d5d89b2ec8b2b4e25c29fc0ccd8e707adf4aa5eb",
+  "s13_xrev_manifest_ok": true,
+  "s13_xrev_manifest_sha256": "8ec05fe1d2eef7d1475dc97dda0e3a456230efd3d868b44b02d708412e45e930",
+  "s12_shared_manifest_ok": true,
+  "s12_shared_manifest_sha256": "acdc3c64ab5f4fd17a36334a28f9312a2b8b6ceed93c2f0f633d78c2b2a1dc9b",
+  "s13_shared_manifest_ok": true,
+  "s13_shared_manifest_sha256": "d73063330618be121e60e46845e98923a9d0ed893d549c2bad6b88af8fff4d30",
+  "s13_neon_seal_final_ok": true,
+  "s13_neon_seal_final_sha256": "d4c52c2f104033056139cd649ebe443f788d910e6f9ec2d0bb85542e874bdc4f",
+  "s12_200_cells_ok": true,
+  "gcc_version": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.10GHz",
+  "cpu_count": 4,
+  "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2"
+}
