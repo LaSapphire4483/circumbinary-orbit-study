@@ -329,28 +329,32 @@ def mode_check(cache_dir: Path) -> None:
     # 3. Compile restart_rk8_s13b.c fresh and verify all 336x12 probes.csv ep_double hex words bit-for-bit
     lib = ensure_lib(force_rebuild=True)
     nbytes = lib.get_cells_nbytes()
-    probes_df = pd.read_csv(S12_SHARED_DIR / "probes.csv")
     cell_cache: Dict[int, np.ndarray] = {}
     n_hex_ok = 0
     n_hex_total = 0
+    n_probes = 0
+    cols = [f"{k}{b}" for b in range(3) for k in ("x", "y", "vx", "vy")]
     out12 = (ctypes.c_double * 12)()
-    for _, row in probes_df.iterrows():
-        seg = int(row["segment"])
-        if seg not in cell_cache:
-            buf = np.fromfile(cache_dir / f"{seg}.cells", dtype=np.uint8)
-            assert buf.size == nbytes
-            cell_cache[seg] = buf
-        buf = cell_cache[seg]
-        c_val = float.fromhex(str(row["c"]))
-        lib.probe_ep_double(
-            buf.ctypes.data, int(row["step"]), c_val, int(row["steps"]), out12
-        )
-        for m in range(12):
-            exp_val = float.fromhex(str(row[f"d{m}"]))
-            got_val = float(out12[m])
-            n_hex_total += 1
-            assert got_val == exp_val, f"Probe mismatch seg={seg} step={row['step']} m={m}: {got_val.hex()} != {exp_val.hex()}"
-            n_hex_ok += 1
+    with open(S12_SHARED_DIR / "probes.csv", newline="") as fp:
+        for row in csv.DictReader(fp):
+            seg = int(row["segment"])
+            n_st = int(row["N"])
+            idx = int(row["i"])
+            c_val = float(row["c"])
+            if seg not in cell_cache:
+                buf = np.fromfile(cache_dir / f"{seg}.cells", dtype=np.uint8)
+                assert buf.size == nbytes
+                cell_cache[seg] = buf
+            buf = cell_cache[seg]
+            lib.probe_ep_double(buf.ctypes.data, idx, c_val, n_st, out12)
+            for m, col in enumerate(cols):
+                exp_hex = row[col]
+                got_hex = float(out12[m]).hex()
+                n_hex_total += 1
+                assert got_hex == exp_hex, f"Probe mismatch seg={seg} N={n_st} i={idx} {col}: {got_hex} != {exp_hex}"
+                n_hex_ok += 1
+            n_probes += 1
+    assert n_probes == 336 and n_hex_ok == 336 * 12
 
     gcc_ver = subprocess.run(["gcc", "--version"], capture_output=True, text=True, check=True).stdout.splitlines()[0]
     info = {
@@ -361,7 +365,7 @@ def mode_check(cache_dir: Path) -> None:
         "stage13_handoff_count": len(handoffs),
         "stage12_shared_manifest_ok": True,
         "stage12_200_cells_ok": True,
-        "probes_rows": len(probes_df),
+        "probes_rows": n_probes,
         "probes_ep_double_hex_exact": f"{n_hex_ok}/{n_hex_total}",
         "gcc_version": gcc_ver,
         "compile_flags": "-std=c11 -O3 -march=native -fno-math-errno -ffp-contract=off -fno-fast-math -Wall -Wextra -shared -fPIC -lm",
