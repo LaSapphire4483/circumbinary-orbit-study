@@ -1,0 +1,9 @@
+n,name,field,blocks,exact,first_different_index
+96000,drop10,state,201,True,-1
+96000,drop10,dense,200,True,-1
+96000,drop10,records,200,True,-1
+96000,drop10,back,200,True,-1
+128000,drop10,state,201,True,-1
+128000,drop10,dense,200,True,-1
+128000,drop10,records,200,True,-1
+128000,drop10,back,200,True,-1

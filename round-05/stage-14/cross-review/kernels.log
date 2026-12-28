@@ -1,0 +1,10 @@
+gcc (Debian 14.2.0-19) 14.2.0 initial state hash 89dbd90430cb2dff9e8ce83961c70348c4ed495eb77e1bf30b5984f0063207ab 006a71d0968ba79a1226b5fb4dabad2a361e4122646c4d622ba055d8256e730f
+N exact binary64 probes 4032
+C exact binary64 probes 4032
+C1 exact binary64 probes 4032
+sampled gradients {'field_relative_gap': 8.379386123968518e-15, 'H_absolute_gap': 1.8214596497756474e-17, 'best_fd': 6.794115203303849e-10}
+201 shared states × 4 common fields, max abs gap 3.410605131648481e-13
+two-leg post-seal replays       edges_exact  samples_exact  max_abs_gap
+team                                         
+C               8              8          0.0
+N               8              8          0.0

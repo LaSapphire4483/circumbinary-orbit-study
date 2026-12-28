@@ -1,0 +1,17 @@
+team,arm,n,edges_exact,samples_exact,first_different_sample,max_abs_gap
+C,full,96000,True,True,-1,0.0
+C,both,96000,True,True,-1,0.0
+C,drop10,96000,True,True,-1,0.0
+C,drop11,96000,True,True,-1,0.0
+C,full,128000,True,True,-1,0.0
+C,both,128000,True,True,-1,0.0
+C,drop10,128000,True,True,-1,0.0
+C,drop11,128000,True,True,-1,0.0
+N,full,96000,True,True,-1,0.0
+N,drop10,96000,True,True,-1,0.0
+N,drop11,96000,True,True,-1,0.0
+N,both,96000,True,True,-1,0.0
+N,full,128000,True,True,-1,0.0
+N,drop10,128000,True,True,-1,0.0
+N,drop11,128000,True,True,-1,0.0
+N,both,128000,True,True,-1,0.0

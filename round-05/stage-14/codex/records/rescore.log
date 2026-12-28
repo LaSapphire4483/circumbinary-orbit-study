@@ -1,0 +1,6 @@
+simple, interaction and censored contrasts passed
+strict comparisons, persistence, median and all returns passed
+audited 8 paths, 179200000 steps, 40 effects
+128 window diagnostics, 3184 segment diagnostics
+24 sampling records and 40 contrasts verified
+maximum alternate angular residual (deg) 2.0875177142443135e-09

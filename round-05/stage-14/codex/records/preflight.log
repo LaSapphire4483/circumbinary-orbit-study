@@ -1,0 +1,36 @@
+Linux-6.18.64-x86_64-with-glibc2.41 x86_64 3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ] 1.17.0 2.3.5
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+gcc (Debian 14.2.0-19) 14.2.0
+#!/bin/sh
+set -eu
+cc=${CC:-gcc}
+"$cc" -std=c11 -O3 -march=native -fno-math-errno -ffp-contract=off -fno-fast-math -Wall -Wextra "$@" -lm
+
+tableau b898649bcaacc894bf78134c2043ac5beb5af9dd91eb46aeda839b28e418ba22
+start -0x1.ae21595ab05c3p-2 -0x1.131487f5ee2fbp-3 0x1.a929fe66f1078p+1 -0x1.345e533a260f9p+3
+passed 336 background probes 0
+passed 336 background probes 1
+edge 1300 k 10 relative vector 2.7012142474571117e-10 scalar / peak 2.444169889878172e-15 amplitude 0.0020405005454354527
+edge 1300 k 11 relative vector 6.11164575406611e-10 scalar / peak 4.44131393374377e-14 amplitude 0.000668881776187828
+edge 1307 k 10 relative vector 3.73346014164734e-10 scalar / peak 4.951419996235171e-14 amplitude 0.0008846304252460749
+edge 1307 k 11 relative vector 4.318102659863344e-10 scalar / peak 3.1124554191598197e-13 amplitude 0.0002603864199769602
+edge 1342 k 10 relative vector 5.325622650958431e-10 scalar / peak 1.2610983565320363e-13 amplitude 0.0009693438605685408
+edge 1342 k 11 relative vector 4.2034093759289125e-10 scalar / peak 3.196460712693876e-13 amplitude 0.00029034521086462466
+edge 1380 k 10 relative vector 1.723024257196763e-10 scalar / peak 1.9470675431865073e-14 amplitude 0.00539019669162775
+edge 1380 k 11 relative vector 2.0492033621885675e-10 scalar / peak 4.6907143049642034e-14 amplitude 0.0020201458395142278
+edge 1411 k 10 relative vector 1.2877247761756264e-10 scalar / peak 9.389379722995819e-14 amplitude 0.001362559190571001
+edge 1411 k 11 relative vector 2.4729257688884514e-10 scalar / peak 1.8819144583227414e-13 amplitude 0.00042517405600222077
+edge 1422 k 10 relative vector 6.346234536341848e-10 scalar / peak 1.869291391521173e-14 amplitude 0.005359265077240682
+edge 1422 k 11 relative vector 3.230255306918778e-10 scalar / peak 3.8332498474985897e-14 amplitude 0.001985547395459993
+edge 1451 k 10 relative vector 7.332685225677458e-11 scalar / peak 1.1644281533276949e-13 amplitude 0.0016983312855860036
+edge 1451 k 11 relative vector 9.848660687514e-11 scalar / peak 2.2350243899985965e-13 amplitude 0.0005447632004150013
+edge 1499 k 10 relative vector 1.9316517849075216e-10 scalar / peak 4.808852122184362e-14 amplitude 0.00041174570712360575
+edge 1499 k 11 relative vector 2.819930477064168e-10 scalar / peak 2.1091713578159507e-13 amplitude 0.00011019770388275006
+worst field superposition residual 5.305478278927467e-14
+drop10 first segment 96000 bit equal True max abs 0.0
+drop10 first segment 96000 bit equal True max abs 0.0
+drop10 first segment 96000 bit equal True max abs 0.0
+drop10 first segment 128000 bit equal True max abs 0.0
+drop10 first segment 128000 bit equal True max abs 0.0
+drop10 first segment 128000 bit equal True max abs 0.0
+preflight done
