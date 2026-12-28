@@ -1,0 +1,5 @@
+run_id,n_steps_seg,addition,s12_reference_file,same_1301_bitwise,same_199_edges_bitwise,same_12736_dense_bitwise,max_edge_diff,max_dense_diff
+NP_96000_to_P,96000,P,round-05/stage-12/neon/data/b_states/b_w10_rk8_d_ord_epdbl_96000.npz,True,True,True,0.0,0.0
+NK_96000_to_K,96000,K,round-05/stage-12/neon/data/b_states/b_w10_rk8_d_kahan_epdbl_96000.npz,True,True,True,0.0,0.0
+NP_128000_to_P,128000,P,round-05/stage-12/neon/data/b_states/b_w10_rk8_d_ord_epdbl_128000.npz,True,True,True,0.0,0.0
+NK_128000_to_K,128000,K,round-05/stage-12/neon/data/b_states/b_w10_rk8_d_kahan_epdbl_128000.npz,True,True,True,0.0,0.0

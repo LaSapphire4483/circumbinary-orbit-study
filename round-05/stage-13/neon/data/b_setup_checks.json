@@ -1,0 +1,18 @@
+{
+  "stage13_shared_manifest_ok": true,
+  "stage13_states_bin_sha256": "c7e6d1e7c1a01802573f379ea021f3a8f12a2962e6d7e1df7d89a3f21d073399",
+  "stage13_states_csv_sha256": "cb6f7c3ed2646ef032d8b9118e3953aa1a9065e08321bdd6b33bc71ae21b6f2c",
+  "stage13_extract_stdout": [
+    "states.csv 2433 cb6f7c3ed2646ef032d8b9118e3953aa1a9065e08321bdd6b33bc71ae21b6f2c",
+    "states.bin 256 c7e6d1e7c1a01802573f379ea021f3a8f12a2962e6d7e1df7d89a3f21d073399"
+  ],
+  "stage13_handoff_count": 8,
+  "stage12_shared_manifest_ok": true,
+  "stage12_200_cells_ok": true,
+  "probes_rows": 336,
+  "probes_ep_double_hex_exact": "4032/4032",
+  "gcc_version": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "compile_flags": "-std=c11 -O3 -march=native -fno-math-errno -ffp-contract=off -fno-fast-math -Wall -Wextra -shared -fPIC -lm",
+  "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
+  "python": "3.12.16"
+}

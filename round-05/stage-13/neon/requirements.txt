@@ -1,0 +1,8 @@
+# Python & compiler environment for Round 05 Stage 13 (Neon Independent)
+# Python: 3.12.16
+# GCC: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+# C compile flags: -std=c11 -O3 -march=native -fno-math-errno -ffp-contract=off -fno-fast-math -Wall -Wextra -shared -fPIC -lm
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
