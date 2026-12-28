@@ -1,0 +1,23 @@
+{
+  "first_edge": 1500,
+  "last_edge": 1900,
+  "checks_between_kicks": 400,
+  "acceleration_checks": 44,
+  "checkpoints": 26001,
+  "max_position_component_au": 1.2198290073410132e-20,
+  "max_velocity_component_au_yr": 2.5779475640218783e-18,
+  "max_first_order_azimuth_rad": 2.5435362732986475e-19,
+  "max_abs_kick_component": 3.349997469173293e-31,
+  "max_rel_E_between_kicks": 1.002055434336844e-27,
+  "max_rel_L_between_kicks": 2.7843872994653347e-28,
+  "max_sampled_ODE_residual_au_yr2": 1.0014309652672541e-27,
+  "probe_count": 528,
+  "max_extended_grids_xy_v": [
+    2.168404344971009e-19,
+    3.469446951953614e-18
+  ],
+  "max_double_vs_extended_xy_v": [
+    4.3389770942869887e-16,
+    2.9498972708985605e-15
+  ]
+}
