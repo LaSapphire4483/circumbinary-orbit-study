@@ -1,0 +1,34 @@
+Inputs 4
+Raw records 10
+Shared input 15
+Final files 59
+All trajectory endpoints and raw step records verified
+{
+  "checkpoints": 13001,
+  "max_position_component_au": 1.2745566534027958e-21,
+  "max_velocity_component_au_yr": 2.6552619679820226e-19,
+  "max_first_order_azimuth_rad": 2.6287807897772098e-20,
+  "max_abs_kick_component": 3.950197721556135e-31,
+  "max_rel_E_between_kicks": 7.412877650848293e-28,
+  "max_rel_L_between_kicks": 2.03809226939429e-28,
+  "max_sampled_ODE_residual_au_yr2": 7.026861752574857e-28,
+  "probe_count": 336,
+  "max_extended_grids_xy_v": [
+    2.168404344971009e-19,
+    1.734723475976807e-18
+  ],
+  "max_double_vs_extended_xy_v": [
+    4.3216298595272207e-16,
+    2.662800535624399e-15
+  ]
+}
+seal_A_final.txt 46 verified
+seal_A_prereg.txt 4 verified
+seal_B_prereg.txt 6 verified
+seal_final.txt 101 verified
+MANIFEST.sha256 59 verified
+MANIFEST.sha256 15 verified
+cells.sha256 200 verified
+neon 336 x 12 bitwise exact first sample vs post-kick and pre-kick high words 8.881784197001252e-16 5.1974977642643694e-05
+codex 336 x 12 bitwise exact first sample vs post-kick and pre-kick high words 8.881784197001252e-16 5.1974977642643694e-05
+codexWide 336 x 12 bitwise exact first sample vs post-kick and pre-kick high words 8.881784197001252e-16 5.1974977642643694e-05

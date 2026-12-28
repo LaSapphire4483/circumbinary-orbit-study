@@ -1,0 +1,35 @@
+2026-12-28T20:30:22+08:00
+N 96000 batch 1 segments 25 elapsed 46.9
+N 96000 batch 0 segments 25 elapsed 51.9
+N 128000 batch 0 segments 25 elapsed 55.5
+N 128000 batch 1 segments 25 elapsed 64.8
+N 96000 batch 1 segments 50 elapsed 81.4
+N 128000 batch 0 segments 50 elapsed 101.4
+N 96000 batch 0 segments 50 elapsed 106.7
+N 96000 batch 1 segments 75 elapsed 116.7
+N 128000 batch 1 segments 50 elapsed 137.9
+N 128000 batch 0 segments 75 elapsed 147.0
+N 96000 batch 1 segments 100 elapsed 152.4
+N 96000 batch 0 segments 75 elapsed 160.8
+N 96000 batch 1 segments 125 elapsed 188.6
+N 128000 batch 0 segments 100 elapsed 192.8
+N 128000 batch 1 segments 75 elapsed 208.9
+N 96000 batch 0 segments 100 elapsed 214.3
+N 96000 batch 1 segments 150 elapsed 225.1
+N 128000 batch 0 segments 125 elapsed 238.8
+N 96000 batch 0 segments 125 elapsed 263.8
+N 96000 batch 1 segments 175 elapsed 268.5
+N 128000 batch 1 segments 100 elapsed 271.4
+N 128000 batch 0 segments 150 elapsed 284.8
+N 96000 batch 1 segments 199 elapsed 308.5
+N 96000 batch 0 segments 150 elapsed 319.8
+N 128000 batch 0 segments 175 elapsed 331.0
+N 128000 batch 1 segments 125 elapsed 336.3
+N 96000 batch 0 segments 175 elapsed 366.2
+N 128000 batch 0 segments 199 elapsed 375.1
+N 128000 batch 1 segments 150 elapsed 386.8
+N 96000 batch 0 segments 199 elapsed 400.3
+N 128000 batch 1 segments 175 elapsed 431.7
+N 128000 batch 1 segments 199 elapsed 475.0
+seconds 475.148193931
+2026-12-28T20:38:17+08:00

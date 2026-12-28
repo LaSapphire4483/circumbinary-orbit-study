@@ -1,0 +1,5 @@
+7f6c6b39ed593d0a5841104fe215d318c74a486f seal_A_prereg.txt 3 OK
+fe6f95a1efcda9d9f1192a892589a6369b66d276 seal_A_final.txt 16 OK
+b7dc7eac0d071d053c5b658e5fea88b2324ec35e seal_B_prereg.txt 4 OK
+9e51efea514bd2991bc8e175eb64b45c636ada85 seal_B_prereg.txt 4 OK
+01fc63e81f5717800fb680880b7d09f61c8091fb seal_final.txt 50 OK

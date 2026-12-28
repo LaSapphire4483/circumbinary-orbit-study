@@ -1,0 +1,5 @@
+id,stop,edge_count,dense_count,edge_bits,dense_bits,telemetry_bits,first_edge_index,first_dense_index,first_telemetry_index,max_edge_abs,max_dense_abs
+CP_P_96000,1500,200,12736,True,True,True,,,,0.0,0.0
+CK_K_96000,1500,200,12736,True,True,True,,,,0.0,0.0
+CP_P_128000,1500,200,12736,True,True,True,,,,0.0,0.0
+CK_K_128000,1500,200,12736,True,True,True,,,,0.0,0.0

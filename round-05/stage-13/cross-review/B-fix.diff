@@ -1,0 +1,50 @@
+diff --git a/round-05/stage-13/neon/src/run_s13_b.py b/round-05/stage-13/neon/src/run_s13_b.py
+index c1e916a..3e9dbd2 100644
+--- a/round-05/stage-13/neon/src/run_s13_b.py
++++ b/round-05/stage-13/neon/src/run_s13_b.py
+@@ -332 +331,0 @@ def mode_check(cache_dir: Path) -> None:
+-    probes_df = pd.read_csv(S12_SHARED_DIR / "probes.csv")
+@@ -335,0 +335,2 @@ def mode_check(cache_dir: Path) -> None:
++    n_probes = 0
++    cols = [f"{k}{b}" for b in range(3) for k in ("x", "y", "vx", "vy")]
+@@ -337,17 +338,20 @@ def mode_check(cache_dir: Path) -> None:
+-    for _, row in probes_df.iterrows():
+-        seg = int(row["segment"])
+-        if seg not in cell_cache:
+-            buf = np.fromfile(cache_dir / f"{seg}.cells", dtype=np.uint8)
+-            assert buf.size == nbytes
+-            cell_cache[seg] = buf
+-        buf = cell_cache[seg]
+-        c_val = float.fromhex(str(row["c"]))
+-        lib.probe_ep_double(
+-            buf.ctypes.data, int(row["step"]), c_val, int(row["steps"]), out12
+-        )
+-        for m in range(12):
+-            exp_val = float.fromhex(str(row[f"d{m}"]))
+-            got_val = float(out12[m])
+-            n_hex_total += 1
+-            assert got_val == exp_val, f"Probe mismatch seg={seg} step={row['step']} m={m}: {got_val.hex()} != {exp_val.hex()}"
+-            n_hex_ok += 1
++    with open(S12_SHARED_DIR / "probes.csv", newline="") as fp:
++        for row in csv.DictReader(fp):
++            seg = int(row["segment"])
++            n_st = int(row["N"])
++            idx = int(row["i"])
++            c_val = float(row["c"])
++            if seg not in cell_cache:
++                buf = np.fromfile(cache_dir / f"{seg}.cells", dtype=np.uint8)
++                assert buf.size == nbytes
++                cell_cache[seg] = buf
++            buf = cell_cache[seg]
++            lib.probe_ep_double(buf.ctypes.data, idx, c_val, n_st, out12)
++            for m, col in enumerate(cols):
++                exp_hex = row[col]
++                got_hex = float(out12[m]).hex()
++                n_hex_total += 1
++                assert got_hex == exp_hex, f"Probe mismatch seg={seg} N={n_st} i={idx} {col}: {got_hex} != {exp_hex}"
++                n_hex_ok += 1
++            n_probes += 1
++    assert n_probes == 336 and n_hex_ok == 336 * 12
+@@ -364 +368 @@ def mode_check(cache_dir: Path) -> None:
+-        "probes_rows": len(probes_df),
++        "probes_rows": n_probes,
