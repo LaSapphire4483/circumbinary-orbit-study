@@ -1,0 +1,5 @@
+# Sources and scope / 来源与适用范围
+
+- The public Stage 11 archive at 09e1ff402c60a6146a1937416e7273dc0b362c00 defines the former positive crossing and numerical splits. These earlier known targets use a different gravitational background. The Stage 12 shared manifest digest is acdc3c64ab5f4fd17a36334a28f9312a2b8b6ceed93c2f0f633d78c2b2a1dc9b.
+- Rein & Spiegel, IAS15, arXiv:1409.4779v2 (15 October 2014), https://arxiv.org/abs/1409.4779, PDF consulted 27 December 2026 AWST, sections 3.2–3.3 on summation, angle growth and bias. The PDF retrieved at https://arxiv.org/pdf/1409.4779 had SHA-256 e6015573dbee6f0a2bd1a4f668d9a82abd18dd40d6b9493f86126649650f8c27. The discussion motivates separating summation effects from method error. It offers no guarantee for this constant-step solver. IAS15 itself is not used.
+- SciPy integrate._ivp.dop853_coefficients supplies the 12-stage DOP853 tableau, matching the frozen solver. Code and diagnostics inherit the archived approximation to the k=10 Hamiltonian. No exhaustive priority or novelty search.

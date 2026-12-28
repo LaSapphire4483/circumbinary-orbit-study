@@ -1,0 +1,6 @@
+control 96000 64 exact samples
+P 96000 64 exact samples
+K 96000 64 exact samples
+control 128000 64 exact samples
+P 128000 64 exact samples
+K 128000 64 exact samples

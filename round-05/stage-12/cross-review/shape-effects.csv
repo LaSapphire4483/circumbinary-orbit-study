@@ -1,0 +1,7 @@
+left,right,codex48000,codex96000,neon96000,neon128000,years,robust_sign
+hminus,hcos,-16,-16,-16,-16,-247.94954537841767,-1
+hplus,hcos,-16,-16,-16,-16,-247.94954537841767,-1
+hplus,hminus,0,0,0,0,0.0,0
+qminus,qcos,0,0,0,0,0.0,0
+qplus,qcos,3,3,3,3,46.49053975845331,1
+qplus,qminus,3,3,3,3,46.49053975845331,1

@@ -1,0 +1,29 @@
+pair,shape,equal_bytes,max_abs
+archive mass vs both 96000 massive states,"(201, 3, 4)",True,0.0
+archive mass vs both 96000 massive dense,"(200, 64, 3, 4)",True,0.0
+archive mass vs both 96000 massive fine,"(3201, 3, 4)",True,0.0
+archive w10 vs tracer 96000 massive states,"(201, 3, 4)",True,0.0
+archive w10 vs tracer 96000 massive dense,"(200, 64, 3, 4)",True,0.0
+archive w10 vs tracer 96000 massive fine,"(3201, 3, 4)",True,0.0
+archive mass vs both 128000 massive states,"(201, 3, 4)",True,0.0
+archive mass vs both 128000 massive dense,"(200, 64, 3, 4)",True,0.0
+archive mass vs both 128000 massive fine,"(3201, 3, 4)",True,0.0
+archive w10 vs tracer 128000 massive states,"(201, 3, 4)",True,0.0
+archive w10 vs tracer 128000 massive dense,"(200, 64, 3, 4)",True,0.0
+archive w10 vs tracer 128000 massive fine,"(3201, 3, 4)",True,0.0
+replay_mass_96000 vs original states,"(201, 4, 4)",True,0.0
+replay_mass_96000 vs original clock,"(201,)",True,0.0
+replay_mass_96000 vs original stats,"(200, 9)",True,0.0
+replay_both_96000 vs original states,"(201, 4, 4)",True,0.0
+replay_both_96000 vs original clock,"(201,)",True,0.0
+replay_both_96000 vs original stats,"(200, 9)",True,0.0
+replay_mass_128000 vs original states,"(201, 4, 4)",True,0.0
+replay_mass_128000 vs original clock,"(201,)",True,0.0
+replay_mass_128000 vs original stats,"(200, 9)",True,0.0
+replay_both_128000 vs original states,"(201, 4, 4)",True,0.0
+replay_both_128000 vs original clock,"(201,)",True,0.0
+replay_both_128000 vs original stats,"(200, 9)",True,0.0
+Neon independent mass vs both 96000 massive edges,"(201, 3, 4)",True,0.0
+Neon independent ordinary vs planet 96000 massive edges,"(201, 3, 4)",True,0.0
+Neon independent mass vs both 128000 massive edges,"(201, 3, 4)",True,0.0
+Neon independent ordinary vs planet 128000 massive edges,"(201, 3, 4)",True,0.0

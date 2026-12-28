@@ -1,0 +1,6 @@
+round-05/stage-12/neon/seal_A_final.txt 46 06375c831c1fe168574e0c649514c6f8dd4a617239c10b7e9f69011456f86e21
+round-05/stage-12/neon/seal_A_prereg.txt 4 38ccbaaa5f2218aa3a79313772894e511590f9c54f4da3587091ed558abe6a02
+round-05/stage-12/neon/seal_B_prereg.txt 6 94fc405b8a66f284222730dec654100160b8c9acc18ebe559fe592f7ccf7f8ec
+round-05/stage-12/neon/seal_final.txt 101 786d8d93daa20db3ee4514e6e2418fed00b170853bef89e1d146816ed345801d
+round-05/stage-12/shared/MANIFEST.sha256 15 acdc3c64ab5f4fd17a36334a28f9312a2b8b6ceed93c2f0f633d78c2b2a1dc9b
+round-05/stage-12/codex/MANIFEST.sha256 59 074e2059f3e110ee93ab1764d2511072f5deb3175ed69f3ab2aae7c90f20f6d8

@@ -1,0 +1,7 @@
+2f19c2d8ea17cbe41d459769864eadf03a955877 seal_A_prereg.txt OK
+203f32a71ed6c59b6d950d22fc7138d782fe5f85 seal_A_final.txt OK
+518f443220be1908f54e3705134eccbfe441c807 seal_B_prereg.txt OK
+b1738cfc4ef7c58190e7e8f494212447a1e23867 seal_final.txt OK
+959cb3a4fc7beab0c5a6fc7f447c27319b17c304 plan.md OK
+6070095d02d56805d8f481dee87cc5630a810f1b raw.sha256 OK
+f2658bf0c0fae11ea9cb7e6ab82bb643d2e08b24 MANIFEST.sha256 OK

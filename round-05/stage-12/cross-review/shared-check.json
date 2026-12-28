@@ -1,0 +1,19 @@
+{
+  "checkpoints": 13001,
+  "max_position_component_au": 1.2745566534027958e-21,
+  "max_velocity_component_au_yr": 2.6552619679820226e-19,
+  "max_first_order_azimuth_rad": 2.6287807897772098e-20,
+  "max_abs_kick_component": 3.950197721556135e-31,
+  "max_rel_E_between_kicks": 7.412877650848293e-28,
+  "max_rel_L_between_kicks": 2.03809226939429e-28,
+  "max_sampled_ODE_residual_au_yr2": 7.026861752574857e-28,
+  "probe_count": 336,
+  "max_extended_grids_xy_v": [
+    2.168404344971009e-19,
+    1.734723475976807e-18
+  ],
+  "max_double_vs_extended_xy_v": [
+    4.3216298595272207e-16,
+    2.662800535624399e-15
+  ]
+}

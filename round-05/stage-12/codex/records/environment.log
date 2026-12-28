@@ -1,0 +1,12 @@
+2026-12-27T21:22:24+08:00
+Python 3.12.14
+gcc (Debian 14.2.0-19) 14.2.0
+Linux x86_64
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+scipy 1.17.0
+numpy 2.3.5
+pandas 2.2.3
+matplotlib 3.10.8
+<class 'numpy.float64'> 53
+<class 'numpy.longdouble'> 64
+DOP853 arrays (A,B,C) little-endian SHA256 b898649bcaacc894bf78134c2043ac5beb5af9dd91eb46aeda839b28e418ba22
