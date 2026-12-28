@@ -1,0 +1,17 @@
+{
+  "sampling_csv_matches": "64/64",
+  "sampling_csv_max_peak_diff_deg": 7.026983439573087e-10,
+  "cadence_offset_csv_matches": "48/48",
+  "all_16_edge_returns_zero": true,
+  "max_winding_diff_64_vs_1_deg": 1.318767317570746e-11,
+  "max_winding_diff_32e_vs_1_deg": 7.275957614183426e-12,
+  "drop10_cross_grid_at_1423_deg": 0.03104366923901125,
+  "drop10_cross_grid_max_through_1423_deg": 0.1283234456272382,
+  "drop10_cross_grid_max_through_1423_edge": 1409,
+  "drop11_96k_boundary_peak_deg": 77.00053204124661,
+  "drop11_128k_boundary_peak_deg": 77.0005320420359,
+  "drop11_boundary_margin_to_180_deg": 102.9994679579641,
+  "errata_max_diff_vs_xrev_raw_deg": 2.5579538487363607e-13,
+  "errata_all_edges_match_xrev": true,
+  "n_numeric_errata_confirmed": 6
+}

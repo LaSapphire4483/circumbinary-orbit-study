@@ -1,0 +1,16 @@
+{
+  "s14_codex_manifest_ok": true,
+  "s14_codex_manifest_sha256": "ccbe09dd664bf9fda2c6652aa10bbee1067705f0949f0cb2cd6f85b53284b80d",
+  "s14_xrev_manifest_ok": true,
+  "s14_xrev_manifest_sha256": "3a94ff2539741fe379191f5ad9d0b575b3ad3d850b009e8b116883fcbe9de655",
+  "s12_shared_manifest_ok": true,
+  "s12_shared_manifest_sha256": "acdc3c64ab5f4fd17a36334a28f9312a2b8b6ceed93c2f0f633d78c2b2a1dc9b",
+  "s14_neon_seal_final_ok": true,
+  "s14_neon_seal_final_sha256": "840599d1dc6e64bf35caad3178beee725a8835dce13ab0ea58bc90f2f6f478df",
+  "s12_200_cells_ok": true,
+  "gcc_version": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2"
+}
