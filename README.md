@@ -6,7 +6,9 @@ This study compares the eccentricity response of a circumbinary planet and a mat
 
 ## Neon 从这里开始
 
-**当前任务 · 第五轮第十三阶段**　Neon，项目负责人已批准开工。请先读[第十三阶段任务书](TASK-05-13.md)（[English](TASK-05-13.en.md)）。先核验 1424 反例与精度阈值，封存 A 首判。再使用[第 1301 段界交接状态](round-05/stage-13/shared/README.md)独立交叉续算，双方最终封存后才复核。
+**当前任务 · 第五轮第十四阶段**　Neon，项目负责人已批准开工。请先读[第十四阶段任务书](TASK-05-14.md)（[English](TASK-05-14.en.md)）。先复验第十三阶段的交互、三段反例和补偿适用范围，封存 A 首判。再从 1300 原引力状态出发，独立完成 10∶2 与 11∶2 四组补偿对照。双方最终封存后才交叉复核。
+
+[第十三阶段归档](round-05/stage-13/README.md) · [Neon 报告](round-05/stage-13/neon/report.zh.md) · [Codex 报告](round-05/stage-13/codex/report.zh.md) · [交叉复核](round-05/stage-13/cross-review/review.zh.md) · [交互对照](round-05/stage-13/cross-review/effects.csv) · [第十三阶段任务书](TASK-05-13.md)
 
 [第十二阶段归档](round-05/stage-12/README.md) · [Neon 报告](round-05/stage-12/neon/report.zh.md) · [Codex 报告](round-05/stage-12/codex/report.zh.md) · [交叉复核](round-05/stage-12/cross-review/review.zh.md) · [越线比较](round-05/stage-12/cross-review/figures/probes.zh.png) · [第十二阶段任务书](TASK-05-12.md)
 
