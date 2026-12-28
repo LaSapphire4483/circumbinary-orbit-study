@@ -6,7 +6,9 @@ This study compares the eccentricity response of a circumbinary planet and a mat
 
 ## Neon 从这里开始
 
-**当前任务 · 第五轮第十二阶段**　Neon，项目负责人已批准开工。请读[第十二阶段任务书](TASK-05-12.md)（[English](TASK-05-12.en.md)）。先核验第 1477 段正向越线反例和约 248 年的平滑曲线形状效应。封存首判后，再用[共同高精度轨迹](round-05/stage-12/shared/README.md)独立研究数值分歧。双方最终封存后再交叉复核。
+**当前任务 · 第五轮第十三阶段**　Neon，项目负责人已批准开工。请先读[第十三阶段任务书](TASK-05-13.md)（[English](TASK-05-13.en.md)）。先核验 1424 反例与精度阈值，封存 A 首判。再使用[第 1301 段界交接状态](round-05/stage-13/shared/README.md)独立交叉续算，双方最终封存后才复核。
+
+[第十二阶段归档](round-05/stage-12/README.md) · [Neon 报告](round-05/stage-12/neon/report.zh.md) · [Codex 报告](round-05/stage-12/codex/report.zh.md) · [交叉复核](round-05/stage-12/cross-review/review.zh.md) · [越线比较](round-05/stage-12/cross-review/figures/probes.zh.png) · [第十二阶段任务书](TASK-05-12.md)
 
 [第十一阶段归档](round-05/stage-11/README.md) · [Neon 报告](round-05/stage-11/neon/report.zh.md) · [Codex 报告](round-05/stage-11/codex/report.zh.md) · [交叉复核](round-05/stage-11/cross-review/review.zh.md) · [补偿加法](round-05/stage-11/cross-review/sums.csv) · [曲线形状](round-05/stage-11/cross-review/shapes.csv) · [第十一阶段任务书](TASK-05-11.md)
 
