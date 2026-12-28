@@ -1,0 +1,9 @@
+n_steps_seg,clock,four_way_common_cutoff,F_full,X_drop10,Y_drop11,D_both,sign_F,sign_X,sign_Y,sign_D,any_censored,all_same_direction,X_minus_F_segs,X_minus_F_yr,D_minus_Y_segs,D_minus_Y_yr,Y_minus_F_segs,Y_minus_F_yr,D_minus_X_segs,D_minus_X_yr,I_segs,I_yr,opposite_single_effects,conditional_sign_reversal_10,conditional_sign_reversal_11,nonadditivity_only,res_check_abs_XF_gt_1,res_check_abs_DY_gt_1,res_check_abs_YF_gt_1,res_check_abs_DX_gt_1,res_check_abs_I_gt_2
+96000,raw,1500,1384,1423,-1,-1,-1,-1,0,0,True,False,39.0,604.377016859893,,,,,,,,,False,False,False,False,True,False,False,False,False
+96000,med3,1499,1384,1423,-1,-1,-1,-1,0,0,True,False,39.0,604.377016859893,,,,,,,,,False,False,False,False,True,False,False,False,False
+96000,persist3,1498,1384,1423,-1,-1,-1,-1,0,0,True,False,39.0,604.377016859893,,,,,,,,,False,False,False,False,True,False,False,False,False
+96000,phys_raw,1500,1384,1423,-1,-1,-1,-1,0,0,True,False,39.0,604.377016859893,,,,,,,,,False,False,False,False,True,False,False,False,False
+128000,raw,1500,1384,1423,-1,-1,-1,-1,0,0,True,False,39.0,604.377016859893,,,,,,,,,False,False,False,False,True,False,False,False,False
+128000,med3,1499,1384,1423,-1,-1,-1,-1,0,0,True,False,39.0,604.377016859893,,,,,,,,,False,False,False,False,True,False,False,False,False
+128000,persist3,1498,1384,1423,-1,-1,-1,-1,0,0,True,False,39.0,604.377016859893,,,,,,,,,False,False,False,False,True,False,False,False,False
+128000,phys_raw,1500,1384,1423,-1,-1,-1,-1,0,0,True,False,39.0,604.377016859893,,,,,,,,,False,False,False,False,True,False,False,False,False

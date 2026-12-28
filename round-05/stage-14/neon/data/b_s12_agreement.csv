@@ -1,0 +1,5 @@
+arm,n_steps_seg,s12_reference,same_shape,same_201_edges_bitwise,same_12800_dense_bitwise,max_edge_diff,max_dense_diff
+drop10,96000,b_w10_rk8_d_kahan_epdbl_96000.npz,True,True,True,0.0,0.0
+full,96000,b_base_rk8_d_kahan_epdbl_96000.npz,True,True,True,0.0,0.0
+drop10,128000,b_w10_rk8_d_kahan_epdbl_128000.npz,True,True,True,0.0,0.0
+full,128000,b_base_rk8_d_kahan_epdbl_128000.npz,True,True,True,0.0,0.0
