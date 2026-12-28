@@ -1,0 +1,16 @@
+{
+  "stage12_codex_manifest_ok": true,
+  "stage12_codex_manifest_sha256": "074e2059f3e110ee93ab1764d2511072f5deb3175ed69f3ab2aae7c90f20f6d8",
+  "stage12_neon_seal_final_ok": true,
+  "stage12_neon_seal_final_sha256": "786d8d93daa20db3ee4514e6e2418fed00b170853bef89e1d146816ed345801d",
+  "stage12_shared_manifest_ok": true,
+  "stage12_shared_anchors_sha256": "93cb90f83ad87dcb386016f766df70b208c6ca5754fffc52ea50197de9b9bdf9",
+  "stage12_cached_200_cells_ok": true,
+  "gcc_version": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.10GHz",
+  "cpu_count": 4,
+  "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2"
+}

@@ -1,0 +1,4 @@
+evidence_layer,arm,n_steps_seg,wall_batch_sec,end_seg,timeout,same_edges_bitwise_vs_archive,same_dense_bitwise_vs_archive,same_records_bitwise_vs_archive,max_edge_diff_vs_archive,max_dense_diff_vs_archive,first_edge_mismatch,first_dense_mismatch,raw,sign,med3,persist3,phys_raw,n_returns,theta_1422_deg,theta_1423_deg,theta_1424_deg,theta_1425_deg,theta_end_deg
+codex_isolated_replay,control,128000,199.44,1500,False,True,True,True,0.0,0.0,-1,none,1384,-1,1384,1384,1384,0,-1038.5674978091326,-1037.695269831595,-1042.409824614533,-1073.4531257410526,-2936.1017337972726
+codex_isolated_replay,P,128000,199.44,1500,False,True,True,True,0.0,0.0,-1,none,1424,-1,1424,1424,1424,0,-74.98242140047977,-122.31285291620885,-182.97319590723913,-249.58644258770974,-537.692189868829
+codex_isolated_replay,K,128000,199.44,1500,False,True,True,True,0.0,0.0,-1,none,1423,-1,1423,1423,1423,0,-139.63856712819938,-209.25982208474184,-267.8016066287092,-296.8138044384952,-529.4033747762791
