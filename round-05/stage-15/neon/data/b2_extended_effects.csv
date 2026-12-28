@@ -1,0 +1,9 @@
+n_steps_seg,clock,yd_common_native_stop,yd_common_valid_cutoff,F_hist,X_hist,Y,D,X_minus_F,Y_minus_F,D_minus_X,D_minus_Y,I_D_minus_Y_minus_XF,Y_vs_D_ordering
+96000,raw,1900,1900,1384,1423,>1900,>1900,39,>516,>477,unknown_both_censored,unknown_both_censored,unordered_both_censored
+96000,med3,1900,1899,1384,1423,>1899,>1899,39,>515,>476,unknown_both_censored,unknown_both_censored,unordered_both_censored
+96000,persist3,1900,1898,1384,1423,>1898,>1898,39,>514,>475,unknown_both_censored,unknown_both_censored,unordered_both_censored
+96000,phys_raw,1900,1900,1384,1423,>1900,>1900,39,>516,>477,unknown_both_censored,unknown_both_censored,unordered_both_censored
+128000,raw,1900,1900,1384,1423,>1900,>1900,39,>516,>477,unknown_both_censored,unknown_both_censored,unordered_both_censored
+128000,med3,1900,1899,1384,1423,>1899,>1899,39,>515,>476,unknown_both_censored,unknown_both_censored,unordered_both_censored
+128000,persist3,1900,1898,1384,1423,>1898,>1898,39,>514,>475,unknown_both_censored,unknown_both_censored,unordered_both_censored
+128000,phys_raw,1900,1900,1384,1423,>1900,>1900,39,>516,>477,unknown_both_censored,unknown_both_censored,unordered_both_censored

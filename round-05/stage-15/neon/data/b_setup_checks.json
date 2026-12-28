@@ -1,0 +1,15 @@
+{
+  "stage12_shared_manifest_ok": true,
+  "stage15_shared_manifest_ok": true,
+  "stage15_anchors_sha256": "fcd0cd5182566084d15da07eaa90128731224aa57517a0fa87ff37bdd6dc39b0",
+  "seam_1500_main_both_words_exact": true,
+  "seam_1500_finer_both_words_exact": true,
+  "stage15_400_cells_ok": true,
+  "stage15_probes_rows": 528,
+  "stage15_probes_ep_double_hex_exact": "6336/6336",
+  "native_1499_1500_all_bitwise": true,
+  "gcc_version": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "compile_flags": "-std=c11 -O3 -march=native -fno-math-errno -ffp-contract=off -fno-fast-math -Wall -Wextra -shared -fPIC -lm",
+  "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
+  "python": "3.12.16"
+}

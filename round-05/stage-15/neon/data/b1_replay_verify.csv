@@ -1,0 +1,5 @@
+arm,n_steps_seg,start_seg,end_seg,wall_sec,total_steps,total_guards,same_edges_bitwise,same_dense64_bitwise,max_edge_diff,max_dense64_diff
+full,96000,1382,1386,0.91,384000,0,True,True,0.0,0.0
+full,128000,1382,1386,1.22,512000,0,True,True,0.0,0.0
+drop10,96000,1421,1425,2.83,384000,0,True,True,0.0,0.0
+drop10,128000,1421,1425,3.71,512000,0,True,True,0.0,0.0

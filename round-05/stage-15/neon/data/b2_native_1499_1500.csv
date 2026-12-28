@@ -1,0 +1,5 @@
+arm,n_steps_seg,same_edge1500_bitwise,same_64dense_bitwise,max_edge1500_diff,max_64dense_diff
+drop11,96000,True,True,0.0,0.0
+both,96000,True,True,0.0,0.0
+drop11,128000,True,True,0.0,0.0
+both,128000,True,True,0.0,0.0

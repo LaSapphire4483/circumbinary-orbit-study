@@ -1,0 +1,24 @@
+# Round 05 Stage 15 — Neon Independent Archive
+
+- **Final Independent Reports**: [中文最终报告](report.zh.md) · [English Final Report](report.en.md)
+- **Part A Independent Verification & Errata (Locally Sealed at `7088d5e`)**:
+  - [A 预登记](preregistration_A.zh.md) · [Part A Preregistration](preregistration_A.en.md)
+  - [A 独立首判](verdict_A.zh.md) · [Part A Verdict](verdict_A.en.md)
+  - **Revised Stage 14 Reports (preserving read-only Stage 14 archive)**:
+    - [第十四阶段 Neon 报告修订稿（中文）](corrections/stage14.report.zh.md)
+    - [Revised Stage 14 Neon Report (English)](corrections/stage14.report.en.md)
+    - [Errata Table (MD)](corrections/errata_table.md) · [Errata Table (CSV)](corrections/errata_table.csv) · [ZH Diff](corrections/stage14.report.zh.diff) · [EN Diff](corrections/stage14.report.en.diff)
+- **Part B High-Cadence Short Replays (B1) & Extended Y/D Continuations (B2)**:
+  - [B 预登记](preregistration_B.zh.md) · [Part B Preregistration](preregistration_B.en.md)
+  - Source code: [`src/run_s15_a.py`](src/run_s15_a.py), [`src/plot_s15_a.py`](src/plot_s15_a.py), [`src/extended_rk8_s15b.c`](src/extended_rk8_s15b.c), [`src/run_s15_b.py`](src/run_s15_b.py), [`src/plot_s15_b.py`](src/plot_s15_b.py)
+  - Figures:
+    - [`figures/fig1_s15_partA_returns_errata.png`](figures/fig1_s15_partA_returns_errata.png)
+    - [`figures/fig2_s15_partB1_returns.png`](figures/fig2_s15_partB1_returns.png)
+    - [`figures/fig3_s15_partB2_extended.png`](figures/fig3_s15_partB2_extended.png)
+  - Data & Compressed State Archives: [`data/`](data/) (`b1_states/` 32,000/seg replays; `b2_states/` 400-segment 256/seg continuations; Part A & Part B CSV/JSON tables)
+- **Integrity Manifests (verified from repository root via `sha256sum -c`)**:
+  - [`seal_A_prereg.txt`](seal_A_prereg.txt) (`162e4e9`, AWST `2026-12-28T23:06:37+08:00`)
+  - [`seal_A_final.txt`](seal_A_final.txt) (`7088d5e`, AWST `2026-12-28T23:13:15+08:00`)
+  - [`seal_B_prereg.txt`](seal_B_prereg.txt) (`f10b4c0`, AWST `2026-12-28T23:26:11+08:00`)
+  - [`seal_final.txt`](seal_final.txt) (covers every file under `round-05/stage-15/neon/` except itself)
+- **Environment**: [`requirements.txt`](requirements.txt)
