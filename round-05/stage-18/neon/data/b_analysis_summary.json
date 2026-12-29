@@ -1,0 +1,31 @@
+{
+  "timestamp_perth": "2026-12-30T00:45:32+08:00",
+  "total_paths_analyzed": 264,
+  "reused_phase_A_paths": 40,
+  "new_phase_B_paths": 224,
+  "total_guards": 0,
+  "total_common_violations": 0,
+  "n_center_dir_gates_passed_of_32": 32,
+  "q1_linear_accepted_of_80": 80,
+  "q1_max_rel_vec_residual": 0.0063354601069260455,
+  "q2_swap_c128_over_n96_range": [
+    0.24976430897097188,
+    0.24977400423276247
+  ],
+  "q2_direct_c128_over_n96_range": [
+    20.69057237643412,
+    25.52659414613437
+  ],
+  "q2_flat_c128_over_n96_range": [
+    20.27725934689032,
+    20.281823476313456
+  ],
+  "q3_turn_over_direct_range": [
+    52.31506513165791,
+    64.84415532026553
+  ],
+  "q3_turn0_over_flat_range": [
+    0.16548703600280684,
+    0.27345281216486417
+  ]
+}
