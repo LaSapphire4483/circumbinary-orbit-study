@@ -1,0 +1,9 @@
+job_id,seed,source,n,edges_21_bitwise_ok,dense_5120_bitwise_ok,guards_equal,total_guards
+C128_C_base_0_0_96000,C128,C,96000,True,True,True,0
+C128_C_base_0_0_128000,C128,C,128000,True,True,True,0
+C128_N_base_0_0_96000,C128,N,96000,True,True,True,0
+C128_N_base_0_0_128000,C128,N,128000,True,True,True,0
+N96_C_base_0_0_96000,N96,C,96000,True,True,True,0
+N96_C_base_0_0_128000,N96,C,128000,True,True,True,0
+N96_N_base_0_0_96000,N96,N,96000,True,True,True,0
+N96_N_base_0_0_128000,N96,N,128000,True,True,True,0

@@ -1,0 +1,6 @@
+test_case,n_points,passed,crossed,first_cross_seg,direction,first_cross_signs,n_returns,n_reexits,return_stream_segs,return_raw_segs,reexit_stream_segs,peak_abs_deg,peak_seg,final_deg,valid_last_seg
+pos_cross_return_reexit,11,True,True,101.0,+180,+++,2,1,103;107,105;109,106,200.0,104.0,192.0,108.0
+neg_cross_return_reexit,10,True,True,201.0,-180,---,2,1,202;207,204;209,205,195.0,207.0,-195.0,207.0
+mixed_sign_triplet,6,True,True,301.0,+180,+-+,1,0,302,304,,195.0,303.0,195.0,303.0
+tail_fewer_than_3_points_uncrossed,5,True,False,-1.0,none,,0,0,,,,30.0,402.0,30.0,402.0
+too_short_series_len2,2,True,False,-1.0,none,,0,0,,,,,,,
