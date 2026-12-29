@@ -1,0 +1,4 @@
+12c9e2073bb3c01b88bbff2001f2d0a4a677319d448481010408dfaa4728b68b  round-05/stage-18/neon/preregistration_B.en.md
+b455732f7fb981b2beb4f9ceb212b3f233350f74a1f19588427800196a4aa258  round-05/stage-18/neon/preregistration_B.zh.md
+c638a817b2f8fee5b3ef310f1c19e552a09646c52deac233031a5013f1ef8031  round-05/stage-18/neon/src/rk8_s18.c
+8d7a64961b18045793ca7dca42e00b30c70cfb8741b33a6e5b7baaa0789bf943  round-05/stage-18/neon/src/run_s18_b.py
