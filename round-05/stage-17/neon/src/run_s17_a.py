@@ -469,7 +469,7 @@ def run_a3(q12: np.ndarray) -> Dict:
     """A3: Layer 1 (Codex archived P5 rescoring) + Layer 3 (Independent Neon RK8 rerun)."""
     # Verify Codex pairs.sha256
     supp_dir = S16_CODEX / "supplement"
-    subprocess.run(["sha256sum", "-c", "--quiet", "pairs.sha256"], cwd=supp_dir, check=True)
+    subprocess.run(["sha256sum", "-c", "--quiet", "supplement/pairs.sha256"], cwd=S16_CODEX, check=True)
     bc1500 = 0.5 * (q12[-1, 0, :] + q12[-1, 1, :])
 
     all_rows = []
