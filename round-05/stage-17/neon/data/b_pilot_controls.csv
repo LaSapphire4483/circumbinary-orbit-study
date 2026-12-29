@@ -1,0 +1,5 @@
+job_id,seed,start_seg,pilot_stop_seg,edge_bitwise_match,dense256_bitwise_match,guards,wall_sec
+C128_1720_N_base_128000,C128,1720,1721,True,True,0,0.823061807997874
+N96_1720_N_base_128000,N96,1720,1721,True,True,0,0.826056857011281
+C128_1800_N_base_128000,C128,1800,1801,True,True,0,0.7150493090011878
+N96_1800_N_base_128000,N96,1800,1801,True,True,0,0.6485478230024455

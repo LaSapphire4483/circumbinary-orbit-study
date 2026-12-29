@@ -1,0 +1,19 @@
+{
+  "timestamp_perth": "2026-12-29T22:19:04+08:00",
+  "python": "3.12.16 (main, Nov 17 2026, 23:02:19) [GCC 13.3.0]",
+  "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
+  "starts_bin_sha256": "0b4330f7bea34c0e89a89b08434b6c833c9c6ed7b8f2f6932105b3649d93b2bc",
+  "perturbed_bin_sha256": "bbd4628673933bd7fc1ea8dac50f6415a14c1a44febaaa19a0ce8916fecad715",
+  "plan_csv_sha256": "f54066757b98b96bf27c064a6f840b3c6471b260ec820fdd43fc642cff515c88",
+  "design_temp_reconstruct_cmp_ok": true,
+  "s15_anchors_bin_sha256": "fcd0cd5182566084d15da07eaa90128731224aa57517a0fa87ff37bdd6dc39b0",
+  "seam_1500_main_hi_lo_ok": true,
+  "seam_1500_finer_hi_lo_ok": true,
+  "probes_s12_count": 336,
+  "probes_s12_max_err": 0.0,
+  "probes_s15_count": 528,
+  "probes_s15_max_err": 0.0,
+  "cells400_meta_sha256": "baabc520ec72c9924e273cacd79e547e57d94bd5e306916528fe6f8351fc28a0",
+  "v_scale_2pi_over_sqrt03": 11.471474419090953,
+  "pilot_4_native_controls_all_bitwise_ok": true
+}

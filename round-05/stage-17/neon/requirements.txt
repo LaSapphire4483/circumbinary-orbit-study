@@ -1,0 +1,5 @@
+numpy==2.5.5
+pandas==3.1.2
+matplotlib==3.11.2
+# C compiler: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+# Python: 3.12.16

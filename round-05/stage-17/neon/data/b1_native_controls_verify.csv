@@ -1,0 +1,5 @@
+job_id,seed,start_seg,steps_per_seg,n_edges_checked,n_dense_checked,edges_bitwise_equal,dense256_bitwise_equal,guards_equal,total_guards
+C128_1720_N_base_128000,C128,1720,128000,181,46080,True,True,True,0
+N96_1720_N_base_128000,N96,1720,128000,181,46080,True,True,True,0
+C128_1800_N_base_128000,C128,1800,128000,101,25600,True,True,True,0
+N96_1800_N_base_128000,N96,1800,128000,101,25600,True,True,True,0
