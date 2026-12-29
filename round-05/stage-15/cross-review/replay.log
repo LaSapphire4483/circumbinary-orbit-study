@@ -1,0 +1,6 @@
+gradient maxima {'Hdiff': 1.3322676295501878e-15, 'rel': 7.328406622550579e-14, 'C_FD': 4.069910080540862e-11, 'N_FD': 3.2765856041567357e-11}
+     edge_bits      sample_bits max_edge max_dense
+           sum size         sum      max       max
+team                                              
+C           24   24          24      0.0       0.0
+N           24   24          24      0.0       0.0

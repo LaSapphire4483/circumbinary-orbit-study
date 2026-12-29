@@ -1,0 +1,36 @@
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ] 2.3.5 1.17.0
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+gcc (Debian 14.2.0-19) 14.2.0
+#!/bin/sh
+set -eu
+cc=${CC:-gcc}
+"$cc" -std=c11 -O3 -march=native -fno-math-errno -ffp-contract=off -fno-fast-math -Wall -Wextra "$@" -lm
+
+tableau b898649bcaacc894bf78134c2043ac5beb5af9dd91eb46aeda839b28e418ba22
+probes 336 exact 4032
+probes 528 exact 6336
+96000 full 1382 edge True max 0.0
+96000 full 1382 samples True max 0.0
+96000 full 1382 stats True max 0.0
+96000 drop10 1421 edge True max 0.0
+96000 drop10 1421 samples True max 0.0
+96000 drop10 1421 stats True max 0.0
+96000 drop11 1499 edge True max 0.0
+96000 drop11 1499 samples True max 0.0
+96000 drop11 1499 stats True max 0.0
+96000 both 1499 edge True max 0.0
+96000 both 1499 samples True max 0.0
+96000 both 1499 stats True max 0.0
+128000 full 1382 edge True max 0.0
+128000 full 1382 samples True max 0.0
+128000 full 1382 stats True max 0.0
+128000 drop10 1421 edge True max 0.0
+128000 drop10 1421 samples True max 0.0
+128000 drop10 1421 stats True max 0.0
+128000 drop11 1499 edge True max 0.0
+128000 drop11 1499 samples True max 0.0
+128000 drop11 1499 stats True max 0.0
+128000 both 1499 edge True max 0.0
+128000 both 1499 samples True max 0.0
+128000 both 1499 stats True max 0.0
+passed

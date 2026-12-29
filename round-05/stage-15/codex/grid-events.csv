@@ -1,0 +1,17 @@
+arm,method,cut,T96,T128,sign96,sign128,relation,difference128_96,returns96,returns128
+full,raw,1500,1384,1384,-1,-1,=,0.0,0,0
+drop10,raw,1500,1423,1423,-1,-1,=,0.0,0,0
+drop11,raw,1900,-1,-1,0,0,?,,0,0
+both,raw,1900,-1,-1,0,0,?,,0,0
+full,velocity,1500,1384,1384,-1,-1,=,0.0,0,0
+drop10,velocity,1500,1423,1423,-1,-1,=,0.0,0,0
+drop11,velocity,1900,-1,-1,0,0,?,,0,0
+both,velocity,1900,-1,-1,0,0,?,,0,0
+full,median,1499,1384,1384,-1,-1,=,0.0,0,0
+drop10,median,1499,1423,1423,-1,-1,=,0.0,0,0
+drop11,median,1899,-1,-1,0,0,?,,0,0
+both,median,1899,-1,-1,0,0,?,,0,0
+full,persistent,1498,1384,1384,-1,-1,=,0.0,0,0
+drop10,persistent,1498,1423,1423,-1,-1,=,0.0,0,0
+drop11,persistent,1898,-1,-1,0,0,?,,0,0
+both,persistent,1898,-1,-1,0,0,?,,0,0

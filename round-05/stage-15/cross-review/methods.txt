@@ -1,0 +1,38 @@
+第五轮第十五阶段  /  Round 5 Stage 15
+珀斯 2026-12-29  /  Perth 2026-12-29
+
+任务书 / Task       1b39e68e17eb425d3192651a5996d4b54da85c52
+旧档 / Prior        f3e5d251cedc7440e646f3bd9bd6ea2f3d45e299
+旧星历 / Old grid   000178551c697b1a21dbeb848aca9b652df75955
+延长 / Extension    a35549379032b595c63001aee2b26def98cdc4ad
+Neon A 登记         162e4e9aaa7f73ce29a33558c77ab2ac884ca58a
+Neon A 首判         7088d5e0e4143583f7676c152a87ffe89bd38973
+Neon B 登记         f10b4c092bdb6e7b5ee7105ab2eeede6c0fcf442
+Neon final          4e5ed08a15e244f899d3ddb36bd0a149cb24d8d5
+Codex final         d2da1f6a7a11defd57928033a41cde0e173b9c4f
+Codex ZIP SHA-256   35c2cf694f82753134686fe4487ee15d00eadd6b078eada764c6ab6510543256
+
+封存边界 / Scope
+先确认最终标记，固定版本，再解包。Neon 最终清单覆盖其余 54 个文件，Codex 清单覆盖其余 74 个。另核对 A 登记、A 首判、B 登记、旧档和星历清单。Git 记录确认发布次序，不能单靠摘要证明主观盲态。只恢复本任务和必要输入。
+Final markers preceded extraction. The Neon and Codex manifests cover the other 54 and 74 files respectively. A registration, A verdict, B registration, archive and ephemeris digests pass. Git establishes the recorded sequence. Digests alone cannot establish blinding. Only the task and its required inputs were restored.
+
+动力学与星历 / Dynamics and ephemerides
+两表主档和加密档在 1500 全部 12 个高低字对逐位相同。200+400 个块全部核对摘要。两套核的 336+528 组星历探针各 12 分量逐位通过。重跑延长段 validate.py 的 JSON 与公开版本逐字节一致。每个内部时刻用 ep_double，在右端改读下一正式段界。行星每组各档分别取原生状态，旧渐退仅在 1300.45–1300.55。续算不重复施加收缩或渐退。
+All twelve high/low pairs join bitwise at 1500 in the main and refined tables. All 200+400 coefficient digests match. Both kernels pass all 12 components at each of 336+528 probes. The extension validation JSON reproduces byte for byte. Interior times use ep_double and right ends the next official boundary. Native states are retained separately for each grid. The original taper spans 1300.45–1300.55 only. No contraction or taper is applied a second time.
+
+Neon 的 13 级显式 RK8 和 Codex 的固定步长 DOP853 均为 binary64，关掉快速数学和隐式乘加融合。两者每步仅末次四分量更新做 Kahan，段首清补偿，两个 L20 梯度均在相同级状态计算。240 组两项梯度检查的最大场相对差 7.33×10⁻¹⁴。用三档间距的五点差分对照哈密顿量，逐样本取最小相对偏差，两方最大值均小于 4.1×10⁻¹¹。该值不是积分误差上界。
+Neon uses 13-stage explicit RK8 and Codex fixed-step DOP853, both in binary64 without fast math or implicit FMA contraction. Kahan applies only at the final four-component update, resetting each segment. Both L20 gradients use the same stage state. Across 240 harmonic checks the maximum relative field difference is 7.33×10⁻¹⁴. The largest per-case best relative five-point Hamiltonian difference over three spacings is below 4.1×10⁻¹¹ for each code. This does not bound integration error.
+
+Neon 内部级保护检查有限、a 的倒数 >0.2、e<0.5。Codex 级内另要求顺行、e≤0.44、双星间距/(2a)≤0.21。逐条检查每个共同保存点有限、顺行、0<a<5 AU、e≤0.44 和间距比。16 条新轨迹每方 180,992,000 步、921,600 个右端样本。全量重新判读，未重跑所有 400 段。每方 24 组原程序抽查均逐位匹配，含全部 F、X 短窗，Y、D 的 1499→1500 和 1500、1699、1700、1899 四个整段。该抽查不能排除未重放段的程序差错。
+Neon internally checks finite values, inverse a >0.2 and e<0.5. Codex additionally uses prograde, e≤0.44 and separation/(2a)≤0.21 at stages. All saved points passed the shared finite, prograde, 0<a<5 AU, e≤0.44 and separation-ratio rules. The 16 new paths comprise 180,992,000 steps and 921,600 right samples per team. All were rescored. Each team had 24 bitwise replay checks including every F and X window, Y and D from 1499 to 1500, and individual segments 1500, 1699, 1700 and 1899. The remaining long segments were not reintegrated. Spot checks cannot rule out errors elsewhere.
+
+判读 / Scoring
+用复偏心率向量和偏近点角重建角度，零时刻近圆外伴取几何经度，采用共同的正则场重建速度，逐采样率独立展开。主判、速度、中值和连续三次首点各自留出 0、0、1、2 个边界。检查 128 条原 A 口径，并额外检查 32 条含终点的偶数网格。B 时刻复核容限 10⁻¹⁰ 段或精确，角度容限 10⁻⁶ 度，仅用于检查文件与判读，不能替代物理误差。所有 68 类表格核对通过，详见 residuals.csv。两方不同轨迹间保留全部差异。短窗以共同界内点相交配对，部分事件可分裂或合并。判读不在样本间插值。
+Complex eccentricity vectors and eccentric anomalies reconstruct angles. Use geometric longitude for the nearly circular companion at epoch zero, a common Hamiltonian field for velocity and independent unwrapping at each rate. Primary, velocity, median and persistence clocks reserve 0, 0, 1 and 2 endpoints. The 128 A definitions were checked plus 32 endpoint-inclusive even grids. B timings use exact agreement or 10⁻¹⁰ segment tolerance. Angle checks use 10⁻⁶ degree tolerance. These are consistency tolerances only. All 68 table checks passed. Cross-trajectory gaps are retained. Matching requires a common inside sample. Splits and merges are possible. No interpolation was used.
+
+封存后 / Post-seal
+补充逐步重放只增输出密度。post-* 文件单列，未替代 32k 判读。共同频谱、配对、跨程序角差与双方统一标准也是复核阶段派生量。两个程序共用背景及模型，不能把二者相符解读成两个独立天体样本。
+The post-* files change output rate alone. They supplement the 32k record. Common spectra, overlaps, cross-code gaps and aligned comparisons are review products. The programs share the background and physical model. They do not represent independent astronomical systems.
+
+首次运行缺历史标定依赖，按原提交补齐任务所需的两个输入。初版角度检查对零时刻外伴偏心率作了不必要的非零限制，改为圆轨道处理后重新核验。字体缓存提示未影响字节核验。未改动原封存。
+The first validation attempt lacked two historical calibration inputs, restored at the pinned version. The initial observer test assumed nonzero companion eccentricity at epoch zero. It was corrected for circular motion before scoring. Font cache warnings did not affect byte verification. Sealed sources were unchanged.

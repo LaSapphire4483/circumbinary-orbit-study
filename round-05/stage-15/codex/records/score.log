@@ -1,0 +1,8 @@
+background full 128001
+background drop10 128001
+background drop11 102401
+background both 102401
+8 paths 32 clocks 120 cadence and smoothing checks
+Threshold, brackets, support and filtering checks passed
+alternate angular observer, maximum deg 2.076376404147595e-09
+complete events, passage brackets and cutoffs verified

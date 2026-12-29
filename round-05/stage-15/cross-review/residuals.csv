@@ -1,0 +1,69 @@
+check,items,tolerance,max_residual,exceedances
+C cadence first,120,1e-10,0.0,0
+C cadence last_exit,120,1e-10,0.0,0
+C cadence returns,120,0.0,0.0,0
+C cadence entries,120,0.0,0.0,0
+C cadence end_deg,120,1e-06,4.430944500199985e-10,0
+C cadence peak_deg,120,1e-06,1.355488166154828e-09,0
+"C longest upper, days",120,1e-06,0.0,0
+"C longest lower, days",120,1e-06,0.0,0
+C all passages left,6544,1e-10,0.0,0
+C all passages before,6544,1e-06,2.1060202470835065e-09,0
+C all passages after,6544,1e-06,2.1055939214420505e-09,0
+N cadence first_prev_pos,40,1e-10,0.0,0
+N cadence first_pos,40,1e-10,0.0,0
+N cadence last_exit_pos,40,1e-10,0.0,0
+N cadence n_returns,40,0.0,0.0,0
+N cadence longest_inside_days,40,1e-05,0.0,0
+N cadence sign,40,0.0,0.0,0
+N cadence max_margin_inside_deg,40,1e-06,5.873062036698684e-10,0
+N cadence end_deg,40,1e-06,4.5719161789747886e-10,0
+N smoothing first_prev_pos,24,1e-10,0.0,0
+N smoothing first_pos,24,1e-10,0.0,0
+N smoothing last_exit_pos,24,1e-10,0.0,0
+N smoothing n_returns,24,0.0,0.0,0
+N smoothing longest_inside_days,24,1e-05,0.0,0
+N smoothing window_samples,24,0.0,0.0,0
+N smoothing max_margin_inside_deg,24,1e-06,4.319815616327105e-10,0
+N smoothing mean_dtheta_dt_deg_per_yr,24,1e-06,8.57802717746381e-12,0
+N all dense returns return_pos,795,1e-10,0.0,0
+N all dense returns reexit_pos,795,1e-10,0.0,0
+N all dense returns duration_days,795,1e-06,0.0,0
+N return_prev_pos,795,1e-10,0.0,0
+N reexit_prev_pos,795,1e-10,0.0,0
+N FFT freq_cyc_per_yr,24,1e-08,0.0,0
+N FFT hann_amp_deg,24,1e-06,1.70219394135529e-12,0
+N FFT residual_rms_deg,24,1e-06,5.648814749292796e-13,0
+N long dense n_returns,16,0.0,0.0,0
+N long dense first_pos,16,0.0,0.0,0
+N long dense sign,16,0.0,0.0,0
+N long dense peak_abs_deg,16,1e-06,7.057110451569315e-10,0
+N long dense peak_pos,16,0.0,0.0,0
+N long dense end_deg,16,1e-06,7.778666599733697e-11,0
+C clocks cut,32,0.0,0.0,0
+C clocks T,32,0.0,0.0,0
+C clocks sign,32,0.0,0.0,0
+C clocks count,32,0.0,0.0,0
+N clock raw raw,4,0.0,0.0,0
+N clock raw cutoff_raw,4,0.0,0.0,0
+N long raw n_returns,4,0.0,0.0,0
+N long raw peak_abs_deg,4,1e-06,1.1682033118631807e-10,0
+N long raw peak_edge,4,0.0,0.0,0
+N long raw theta_end_deg,4,1e-06,8.08455524747842e-11,0
+N clock phys_raw phys_raw,4,0.0,0.0,0
+N clock phys_raw cutoff_raw,4,0.0,0.0,0
+N long phys_raw phys_n_returns,4,0.0,0.0,0
+N long phys_raw phys_peak_abs_deg,4,1e-06,8.381562111026142e-11,0
+N long phys_raw phys_peak_edge,4,0.0,0.0,0
+N long phys_raw phys_theta_end_deg,4,1e-06,7.982592364896846e-11,0
+N clock med3 med3,4,0.0,0.0,0
+N clock med3 cutoff_med3,4,0.0,0.0,0
+N clock persist3 persist3,4,0.0,0.0,0
+N clock persist3 cutoff_persist3,4,0.0,0.0,0
+N history Y96000,601,1e-06,1.6410837133662426e-09,0
+N history Y128000,601,1e-06,1.6406005443059257e-09,0
+N grid Y,601,1e-08,0.0,0
+N history D96000,601,1e-06,1.6409806846695574e-09,0
+N history D128000,601,1e-06,1.6407817327035445e-09,0
+N grid D,601,1e-08,0.0,0
+post native dense vs all-step counts,16,0.0,0.0,0

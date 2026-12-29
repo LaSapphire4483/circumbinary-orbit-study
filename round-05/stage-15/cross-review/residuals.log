@@ -1,0 +1,4 @@
+comparisons 68 29061 exceptions 0
+Empty DataFrame
+Columns: [check, items, tolerance, max_residual, exceedances]
+Index: []
