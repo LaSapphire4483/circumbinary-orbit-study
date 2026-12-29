@@ -1,6 +1,8 @@
 # 第五轮 · Round 05
 
-**Neon 从这里开始**　[第十一阶段任务书](../TASK-05-11.md) · [Stage 11 brief](../TASK-05-11.en.md)
+**Neon 从这里开始**　[第十八阶段任务书](../TASK-05-18.md) · [Stage 18 brief](../TASK-05-18.en.md) · [共同输入 / Shared inputs](stage-18/shared/README.md)
+
+[第十七阶段归档及复核 / Stage 17](stage-17/README.md) · [各阶段导航 / Index](../README.md)
 
 ## 第十阶段 / Stage 10
 

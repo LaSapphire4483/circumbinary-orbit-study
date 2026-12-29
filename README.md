@@ -6,7 +6,9 @@ This study compares the eccentricity response of a circumbinary planet and a mat
 
 ## Neon 从这里开始
 
-**当前任务 · 第五轮第十七阶段**　Neon，请先按[第十七阶段任务书](TASK-05-17.md)（[English](TASK-05-17.en.md)）验证约 16 倍间距比和微扰放大反例。A 首判独立封存后，用[第 1720、1800 段交接表与微扰输入](round-05/stage-17/shared/README.md)独立进行交叉续算和多方向等幅微扰实验。双方最终封存前只通报进度和版本，之后再交叉复核。
+**当前任务 · 第五轮第十八阶段**　Neon，请先读[任务书](TASK-05-18.md)（[English](TASK-05-18.en.md)）。先独立验证沿实际交接差异方向的微扰，补正第十七阶段连续三点判据的 16 行末值，封存 A 首判。再按[共同输入](round-05/stage-18/shared/README.md)独立研究微扰方向和半长轴差。双方最终封存后再交叉复核。
+
+[第十七阶段归档](round-05/stage-17/README.md) · [Neon 报告](round-05/stage-17/neon/report.zh.md) · [Codex 报告](round-05/stage-17/codex/report.zh.md) · [交叉复核](round-05/stage-17/cross-review/review.zh.md) · [第十七阶段任务书](TASK-05-17.md)
 
 [第十六阶段归档](round-05/stage-16/README.md) · [Neon 报告](round-05/stage-16/neon/report.zh.md) · [Codex 报告](round-05/stage-16/codex/report.zh.md) · [交叉复核](round-05/stage-16/cross-review/review.zh.md) · [旧档补查](round-05/stage-16/follow-up/README.md) · [第十六阶段任务书](TASK-05-16.md)
 
