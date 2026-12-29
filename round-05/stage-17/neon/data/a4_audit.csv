@@ -1,0 +1,4 @@
+item,source_file,value_lo,value_hi,reference_val,straddles_reference,margin_below_ref_minutes,note
+A4_1_return_60d_coarse_32k,round-05/stage-16/neon/data/a1_all_transitions_32k.csv,59.7861077152844,60.13987166504396,60.01669923862857,True,-177.36829403816728,32k coarse bracket straddles P0 = 60.016699 d (visit_idx=1)
+A4_1_return_60d_everystep_128k,round-05/stage-16/neon/data/a3_everystep_x_summary.csv,59.91876919676598,60.00721018356238,60.01669923862857,False,13.664239295313791,Every-step bracket lies strictly below P0 by 13.664 min; Stage 16 verdict_A.zh.md L46 wording needs tightening
+A4_2_v_scale_formula_vs_prose,round-05/stage-16/neon/src/run_s16_b.py & data/b_setup_checks.json,11.471474419090953,11.471474419090953,11.471589,False,0.0,"Exact 2*pi/sqrt(0.3)=11.471474419091, runtime sqrt(G_ASTRO/0.3)=11.471474419091 (diff=0.000e+00); prose/comment typo was 11.471589/11.4716 (diff=1.145809e-04, zero effect on Stage 16 computations)"

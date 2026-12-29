@@ -1,0 +1,11 @@
+solver,evaluation_type,seed,Y_peak_gap_deg,Y_first_gt_10deg_edge,D_peak_gap_deg,D_first_gt_10deg_edge,Y_earlier_than_D_gt_10deg
+C,codex_preregistered,C96,31.854160299395808,1846,8.585460293719649e-05,-1,True
+C,codex_preregistered,C128,27.59423480000249,1846,9.2212913003209e-06,-1,True
+C,codex_preregistered,N96,0.05116428823587782,-1,1.61527639974679e-06,-1,False
+C,codex_preregistered,N128,27.87748526082238,1871,2.2239333929974237e-07,-1,True
+C,codex_preregistered_summary,TOTAL_PASS_OF_4,,3,,4,True
+N,retrospective_application,C96,26.23637003593838,1864,3.5784975409569597e-06,-1,True
+N,retrospective_application,C128,2.4599375343271603,-1,7.95380898921394e-08,-1,False
+N,retrospective_application,N96,0.004095997970054555,-1,9.277571422217079e-08,-1,False
+N,retrospective_application,N128,31.51812411363128,1866,2.813381172472873e-08,-1,True
+N,retrospective_summary,TOTAL_PASS_OF_4,,2,,4,False
