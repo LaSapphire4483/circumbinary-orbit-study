@@ -1,0 +1,17 @@
+{
+  "a1_bitwise_all_pass": true,
+  "a2_pb1b_counts_match": "16/16",
+  "a2_pb1b_flags_match": "16/16",
+  "a2_pb1b_max_gap_diff_deg": 8.58335624798201e-12,
+  "a3_everystep_replays_bitwise": "12/12",
+  "a3_post_late_max_theta_diff_deg": 9.081020380108384e-10,
+  "a4_separation_rows_checked": 48,
+  "a4_separation_max_peak_diff_deg": 1.2107648217352107e-11,
+  "a4_y96_1899_51953125_codex_deg": -53.36069158062338,
+  "a4_y96_1899_51953125_neon_deg": 38.50244809246778,
+  "a4_y96_1899_51953125_abs_diff_deg": 91.86313967309115,
+  "a4_y_max_velocity_peak_deg": 61.33417203962296,
+  "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
+  "python": "3.12.16",
+  "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+}

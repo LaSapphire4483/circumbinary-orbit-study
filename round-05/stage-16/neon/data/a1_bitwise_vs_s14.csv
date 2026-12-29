@@ -1,0 +1,9 @@
+team,arm,n_steps_seg,edges_bitwise_vs_s14,dense64_bitwise_vs_s14,max_edge_diff,max_dense64_diff
+C,F,96000,True,True,0.0,0.0
+C,F,128000,True,True,0.0,0.0
+C,X,96000,True,True,0.0,0.0
+C,X,128000,True,True,0.0,0.0
+N,F,96000,True,True,0.0,0.0
+N,F,128000,True,True,0.0,0.0
+N,X,96000,True,True,0.0,0.0
+N,X,128000,True,True,0.0,0.0

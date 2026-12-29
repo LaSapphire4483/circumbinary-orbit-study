@@ -1,0 +1,13 @@
+evidence_layer,team,arm,seg,n_steps_seg,wall_sec,bitwise_all_32k_pts,bitwise_end_edge,max_32k_state_diff
+neon_rk8_original_replay,N,F,1383,96000,0.215,True,True,0.0
+neon_rk8_original_replay,N,F,1383,128000,0.275,True,True,0.0
+neon_rk8_original_replay,N,X,1422,96000,0.661,True,True,0.0
+neon_rk8_original_replay,N,X,1423,96000,0.634,True,True,0.0
+neon_rk8_original_replay,N,X,1422,128000,0.875,True,True,0.0
+neon_rk8_original_replay,N,X,1423,128000,0.858,True,True,0.0
+codex_sealed_stage15_replay,C,F,1383,96000,0.218,True,True,0.0
+codex_sealed_stage15_replay,C,F,1383,128000,0.247,True,True,0.0
+codex_sealed_stage15_replay,C,X,1422,96000,0.557,True,True,0.0
+codex_sealed_stage15_replay,C,X,1423,96000,0.456,True,True,0.0
+codex_sealed_stage15_replay,C,X,1422,128000,0.6,True,True,0.0
+codex_sealed_stage15_replay,C,X,1423,128000,0.595,True,True,0.0
