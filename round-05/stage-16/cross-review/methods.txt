@@ -1,0 +1,29 @@
+第五轮第十六阶段 · 私下复核 / Round 5 Stage 16 · Private joint review
+2026-12-29, Perth, Australia (UTC+8)
+Task                ccce8ca87a81edeeb81a44cced9f714cdd3eb660
+Stage 15 archive    111a2c243dca266a6d5522a8553fbe8ad7b1594b
+Edge 1500 handoff   337ed28d67defa6916af228b1fb5c2c0f7af81ff
+Early ephemeris     000178551c697b1a21dbeb848aca9b652df75955
+Extended ephemeris  a35549379032b595c63001aee2b26def98cdc4ad
+Neon A registration 7064b83c2af8e28ea2089e67def27fb3a0704301
+Neon A seal         f4d791ac7f378d1c49223ce1dbda6fd90ef4c335
+Neon B registration c2f1413e7a23d871c590720d668b017ae497b7ba
+Neon final          a92831e681a2f7d93694b58c54fab37e6c364f30
+Codex final         0f44da8f7eff33beaa0211d6682cd51139d742e8
+Codex ZIP SHA-256   9ab0009f9eacd9b2eedd56b26e290e95e8c40c34697791de54e3f8928e31af9e
+states.bin SHA-256  ac14051cbe3fda276e565ea73d90d8c40ac5aee27b6c01542023f6784c3e3324
+
+仅限 V1 p09。双方最终清单分别覆盖 66 和 96 份文件，不含清单本身。固定版本快照与本地 ZIP 隔离还原。所有比较基于双方存档数组。第十五阶段公共判读脚本按固定版本在临时副本运行。抽查重放只验证指定段，不声称第三次完整长积分或第三种积分器。
+V1 p09 only. Both terminal manifests cover 66 and 96 files excluding themselves. Restore fixed snapshots and the local ZIP in isolation. Compare the archived arrays. Rerun the previous common observer on scratch copies. Spot replays test selected segments. They do not constitute a third full integration or a third solver.
+
+A — 8 份 F/X 原档重判，原步长逐步重放 12 个短段，核对原 32k 全部共同点。复查 1582 条 32k 返回记录、16 行预登记对照、200 个局部步末、92 个起始偏移和 48 行旧 Y/D 分离对照。A-residuals.csv 按字段给出差异，计时用段、天或小时，角度用度。两个 243 天读数分别对应三档极差和首尾两档。标准对齐时，8k 漏检而 16k、32k 各检出一点。
+A — Rescore 8 short archives, replay 12 short legs at every integration step and match all 32k common points. Compare 1582 visits, 16 benchmark rows, 200 local endpoints, 92 offsets and 48 old Y/D separation records. A-residuals.csv records discrepancies by field in native units. The two 243-day readings refer to the three-rate span and the endpoint change. At zero offset, 8k misses the visit and 16k and 32k each see one inside point.
+
+B — 两套表 1500 处各 192 字节高低字接缝、200+400 个块和 336+528 组探针均验证。8 行 x,y,px,py 与两阶段原件逐位一致。两程序逐级使用相同背景和 L20 完整正则导数，保留固定移除比例，末次更新用 Kahan，段首清补偿。384 次状态与谐波组合的导数检验见 gradients.csv。内级保护不同，Neon 的 e² 上限为 0.25，Codex 为 e ≤ 0.44 并校验间距与转向。共同保存点另查有限、顺行、0 < a < 5 AU、e ≤ 0.44、双星间距/(2a) ≤ 0.21。两程序的全部 8 条原生对照与旧档的 401 段界、400 × 256 个右端点、步数及保护逐位一致，未标记为复用。独立抽检重放共 104 段，包括 8 个 1499 原生段及每条 1500、1699、1899 段。Codex 抽检用原标量程序，Neon 用封存的第十六阶段 RK8。
+B — Both 192-byte seams, 200+400 blocks, 336+528 probes and all eight four-word starts checked. The shared stage background, full canonical L20 gradients, fixed removals and final-update Kahan with per-segment reset are retained. See gradients.csv for 384 state/harmonic tests. Internal guards differ. Neon stops at e² ≥ 0.25, Codex applies e ≤ 0.44 with separation and prograde checks. Independently test common saved points for finite prograde motion, 0 < a < 5 AU, e ≤ 0.44 and binary separation/(2a) ≤ 0.21. Each of eight native controls matches the old 401 edges, 400 × 256 right samples, steps and guards bitwise. Both teams report full replay. The 104 rechecked legs comprise eight native 1499 legs and 1500, 1699 and 1899 for all paths. Use Codex scalar and archived Neon Stage 16 RK8.
+
+共同判读保留来源历史。所有输出量以同窗逐点比较，取峰前不合并不同分辨率，不对已展开的角差重新取模。程序间有符号差取 Neon 减 Codex。位置和动量归一化尺度 0.3 AU 与 2π/√0.3 = 11.4714744 AU/yr。Neon 登记中的十进制近似 11.471589 应按公式读取，实际代码及结果表使用正确尺度。分百段窗共享端点。时间列 −1 表示未观察到越线或未严格超阈。非加性交互逐点计算，未以峰值相减替代。P4 移用于 Neon 是事后对照。P5 和事后开普勒参照只属于 Codex，单方脚本在副本复算。两方均未加入本次复核后的新实验。
+Keep each seed history. Compare on shared time support before taking extrema. Do not wrap differences of the unwrapped clocks. Signed program gap is Neon minus Codex. Normalize state differences by 0.3 AU and 2π/√0.3 = 11.4714744 AU/yr. Neon's registration gives a rough decimal of 11.471589. The actual code and output use the correct formula. Adjacent hundred-leg windows share an endpoint. −1 denotes no observed event or no strict exceedance. Compute interaction pointwise. P4 on Neon is retrospective. P5 and the additional Kepler reference are Codex-only, rescored in scratch. No subsequent-stage experiment enters this review.
+
+数值复核中，用 10⁻⁷ 原单位筛查表中重算差异，属于事后核验标准。布尔量、事件次数、原始数组及清单另行精确比对。该检查不约束两条不同轨迹的真实距离，也不证明哪套程序更准确。
+Use 10⁻⁷ in the fields' own units as a post-seal audit threshold for recomputed summaries, with separate exact checks on flags, counts, native state arrays and manifests. This threshold neither constrains inter-trajectory separation nor ranks accuracy.

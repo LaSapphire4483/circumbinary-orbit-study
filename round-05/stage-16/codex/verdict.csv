@@ -1,0 +1,11 @@
+prediction,condition,status,native_replay
+P1,"16 paths, 4 clocks",pass,True
+P3,D_C96_96000 vs D_C96_128000,pass,True
+P3,D_C128_96000 vs D_C128_128000,pass,True
+P2,D_C96_96000 vs D_C128_96000,pass,True
+P2,D_C96_128000 vs D_C128_128000,pass,True
+P3,D_N96_96000 vs D_N96_128000,pass,True
+P3,D_N128_96000 vs D_N128_128000,pass,True
+P2,D_N96_96000 vs D_N128_96000,pass,True
+P2,D_N96_128000 vs D_N128_128000,pass,True
+P4,"3 earlier, 0 unresolved",pass,True

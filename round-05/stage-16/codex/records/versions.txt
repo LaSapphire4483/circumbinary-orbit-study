@@ -1,0 +1,18 @@
+Perth (UTC+8) 2026-12-29
+Stage 12 common ephemeris  000178551c697b1a21dbeb848aca9b652df75955
+Stage 14 archive           f3e5d251cedc7440e646f3bd9bd6ea2f3d45e299
+Stage 15 background        a35549379032b595c63001aee2b26def98cdc4ad
+Stage 15 Codex             d2da1f6a7a11defd57928033a41cde0e173b9c4f
+Stage 15 Neon              4e5ed08a15e244f899d3ddb36bd0a149cb24d8d5
+Stage 15 joint archive     111a2c243dca266a6d5522a8553fbe8ad7b1594b
+Stage 16 exchange          337ed28d67defa6916af228b1fb5c2c0f7af81ff
+Stage 16 task              ccce8ca87a81edeeb81a44cced9f714cdd3eb660
+Stage 16 registration      71c6e94e6b22fbc4e3557e677911aa2e8b0b6416
+Production code            22c44381ed9f9ad9c822efcfc113ac83025badb5
+Perturbation registration  b0309359d9c689597144a9ab180483b7db1eb6ba
+Perturbation code          61162149911a691000d5f308af3d1751c9dd9857
+Handoff input and sources  inputs.sha256
+Stage 15 offset inputs     records/review.sha256
+Perturbation raw arrays    54878be41cc0da170d939dd5d4361112cc728837
+Main raw arrays            006a20ffc6e5531db80fce7010d2cf455fadb326
+Score before Kepler check  aa8dcfd926ac34b2b5f04e3ab79cbdecad4569fa

@@ -1,0 +1,16 @@
+terms 408
+windows 2784
+programs 144
+origins 144
+paths 384
+signed 6416
+traces 6416
+solver_grid_interaction 48
+rate                    1_edge  256_dense   64_dense
+arm obs                                             
+D   canonical         0.000232   0.000259   0.000234
+    norm_state_dist   0.000007   0.000008   0.000007
+    velocity          0.000207   0.000244   0.000244
+Y   canonical        36.686485  45.164007  41.157216
+    norm_state_dist   2.912464   2.929032   2.929001
+    velocity         35.793915  47.022889  42.093476

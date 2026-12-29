@@ -1,0 +1,24 @@
+                    pairs       abs_max  bad
+table                                       
+C.clock               320  6.371970e-11    0
+C.edges             12832  1.283333e-09    0
+C.samples             384  1.137259e-09    0
+C.terms               288  3.055334e-13    0
+C.windows            3200  4.121148e-13    0
+N.canonical            64  1.003897e-09    0
+N.clock.median         16  0.000000e+00    0
+N.clock.persistent     16  0.000000e+00    0
+N.clock.raw            16  0.000000e+00    0
+N.clock.velocity       16  0.000000e+00    0
+N.edges              6416  1.279925e-09    0
+N.guards              128  5.551115e-16    0
+N.samples             384  1.128257e-09    0
+N.source.angles       416  2.178169e-11    0
+N.source.state        128  4.440892e-16    0
+N.terms.angles       1248  1.567457e-11    0
+N.terms.state         320  8.881784e-16    0
+N.velocity             64  9.944401e-10    0
+N.windows.angles     4992  1.567457e-11    0
+Empty DataFrame
+Columns: [table, field, pairs, abs_max, bad]
+Index: []

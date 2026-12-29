@@ -1,0 +1,8 @@
+L20 384 {'H': 1.8735013540549517e-16, 'relative': 2.1553193787952857e-14, 'Cfd': 4.3692624523224103e-11, 'Nfd': 2.9677910802911557e-11}
+       edge_bits            sample_bits       ... edge_diff      sample_diff          
+             sum size   max         sum size  ...      size  max         sum size  max
+solver                                        ...                                     
+C             52   52  True          52   52  ...        52  0.0         0.0   52  0.0
+N             52   52  True          52   52  ...        52  0.0         0.0   52  0.0
+
+[2 rows x 12 columns]

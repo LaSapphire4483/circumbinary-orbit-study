@@ -1,0 +1,7 @@
+第五轮第十六阶段 / Stage 16
+主矩阵和配对微扰在各自预算内一次完成。没有恢复断点。原始记录、表格和后附开普勒算例分别提交。
+Primary and paired runs finished inside their budgets without a checkpoint restart. Raw records, scores and the subsequent Kepler illustration have separate commits.
+只用旧档缩短样本构造过一次合成删失测试，未纳入研究表。首次离线排版沿用旧版两图检查，遇到本版三图时中止，已更正并核验三个嵌入图像的内容。没有改动任何轨迹。
+An artificial early-stop fixture using truncated legacy records was excluded from the research tables. Initial offline rendering stopped at a two-image assertion from the older template. The new three-image check verifies actual embedded bytes. No trajectories were changed.
+未读取对方第十六阶段研究。额外开普勒算例仅供解释，不计入预登记。所有绝对量和排序仅指所给窗口及采样。
+No Stage 16 counterpart research was accessed. The Kepler illustration followed the registered analyses. All absolute values and orderings are conditional on the stated windows and sampling.

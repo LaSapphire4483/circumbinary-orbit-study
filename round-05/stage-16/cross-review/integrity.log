@@ -1,0 +1,20 @@
+round-05/stage-16/codex/MANIFEST.sha256 96 96 aa8484d7da512fe86cad1b891a2e2bec11e4027418de4d12a7e21ce2f3c77eda
+round-05/stage-16/shared/MANIFEST.sha256 4 4 346a3fc05c555999efb7174cf3de0df38a140b47fd47fe63b9bcf6354386e2a7
+round-05/stage-15/codex/MANIFEST.sha256 74 74 3f19b1c139ae28099a85bdc8e22855612ad3f16fd4960ac99dab1a899763d50e
+round-05/stage-15/cross-review/MANIFEST.sha256 66 66 991100ae129d24fe293a99e7c2052ba419e55da52521a5f940e4a02d8708c572
+round-05/stage-14/codex/MANIFEST.sha256 68 68 ccbe09dd664bf9fda2c6652aa10bbee1067705f0949f0cb2cd6f85b53284b80d
+round-05/stage-15/shared/MANIFEST.sha256 8 8 416a6270591e29310e57b3dbffb1355d04207af43738b5056f81c2b085a58f79
+round-05/stage-12/shared/MANIFEST.sha256 15 15 acdc3c64ab5f4fd17a36334a28f9312a2b8b6ceed93c2f0f633d78c2b2a1dc9b
+fixed seal_A_final.txt f4d791ac7f378d1c49223ce1dbda6fd90ef4c335
+round-05/stage-16/neon/seal_A_final.txt 26 66 5a2b9e0007cad9c222acd584b074d54f5589cfddf005545060938dab635a469a
+fixed seal_A_prereg.txt 7064b83c2af8e28ea2089e67def27fb3a0704301
+round-05/stage-16/neon/seal_A_prereg.txt 4 66 023e234eb8d758327f90849c1ac0672222d04aaa1b4266fa3b1f04427b3f50b2
+fixed seal_B_prereg.txt c2f1413e7a23d871c590720d668b017ae497b7ba
+round-05/stage-16/neon/seal_B_prereg.txt 4 66 457ad490f34015d68a73515ff683382c84b1319f1be186aa5c02c69aa6ea18a3
+fixed seal_final.txt a92831e681a2f7d93694b58c54fab37e6c364f30
+round-05/stage-16/neon/seal_final.txt 66 66 8b9820c7e6949a9d71d6e96953ef96a10959ec6226e2f82ddf4d9bb1479f226f
+pinned unchanged round-05/stage-16/shared
+pinned unchanged round-05/stage-15
+pinned unchanged TASK-05-16.md
+pinned unchanged round-05/stage-12/shared
+input digests passed

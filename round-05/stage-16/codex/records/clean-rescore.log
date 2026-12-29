@@ -1,0 +1,27 @@
+336 probes exact 4032
+528 probes exact 6336
+historical values checked 9616 max residual deg 1.6526655599591322e-09
+historical series 80 offset variants 29288 events in archived local X windows 1
+runs 16 completed steps 716800000 max winding residual 2.1387336346379016e-12 all transitions 0
+native controls 4 exact fields [4, 4, 4]
+pair windows 320 pointwise interaction checks 3208
+all native controls exact True
+paired batches 8 rows 336 matched times 42
+dE         5.654846e-19
+dh         5.067355e-19
+reverse    1.985702e-14
+dtype: float64
+arm direction  power         gain  midpoint
+  Y  position      7 74226.675331  0.002756
+  Y  momentum      7 13066.368411  0.000485
+  Y  position      8 74226.820419  0.000276
+  Y  momentum      8 13066.369401  0.000049
+  D  position      7 59186.340718  0.002156
+  D  momentum      7  5928.951524  0.000216
+  D  position      8 59186.437303  0.000216
+  D  momentum      8  5928.951883  0.000022
+Boundary, sample, event, common-support, factorial and raw-state checks passed
+zh 17 table lines 15 linked supplements 3 embedded images
+en 17 table lines 15 linked supplements 3 embedded images
+Bilingual table digits and numerical claims verified.
+Rescoring and table digest checks passed.

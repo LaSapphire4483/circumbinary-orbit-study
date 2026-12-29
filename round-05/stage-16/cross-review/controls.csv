@@ -1,0 +1,9 @@
+solver,arm,seed,n,edges,samples,guards,delta
+C,Y,C96,96000,True,True,True,0.0
+C,Y,C128,128000,True,True,True,0.0
+C,D,C96,96000,True,True,True,0.0
+C,D,C128,128000,True,True,True,0.0
+N,Y,N96,96000,True,True,True,0.0
+N,Y,N128,128000,True,True,True,0.0
+N,D,N96,96000,True,True,True,0.0
+N,D,N128,128000,True,True,True,0.0

@@ -1,0 +1,10 @@
+Raw arrays and scalar sources verified
+2026-12-29T11:15:55+08:00
+runs 16 completed steps 716800000 max winding residual 2.1387336346379016e-12 all transitions 0
+native controls 4 exact fields [4, 4, 4]
+pair windows 320 pointwise interaction checks 3208
+all native controls exact True
+paired batches 8 rows 336 matched times 42
+Boundary, sample, event, common-support, factorial and raw-state checks passed
+scalar spot checks 32 exact 32
+2026-12-29T11:16:30+08:00

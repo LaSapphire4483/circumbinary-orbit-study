@@ -1,0 +1,32 @@
+gradient maxima {'Hdiff': 1.3322676295501878e-15, 'rel': 7.328406622550579e-14, 'C_FD': 4.069910080540862e-11, 'N_FD': 3.2765856041567357e-11}
+A 160 478 199 peak residual 1.7037109500961378e-09
+[{'team': 'C', 'at1423': np.float64(0.038896883459159426), 'peak': np.float64(0.5240344001525514), 'at': np.int64(1409)}, {'team': 'N', 'at1423': np.float64(0.031043669239124938), 'peak': np.float64(0.12832344562741582), 'at': np.int64(1409)}]
+F C 96000 OK
+F C 128000 OK
+F N 96000 OK
+F N 128000 OK
+X C 96000 OK
+X C 128000 OK
+X N 96000 OK
+X N 128000 OK
+Y C 96000 OK
+Y C 128000 OK
+Y N 96000 OK
+Y N 128000 OK
+D C 96000 OK
+D C 128000 OK
+D N 96000 OK
+D N 128000 OK
+cadence 16
+events 3180
+visits 1582
+late 200
+B-cadence exact
+B-events exact
+B-boundaries exact
+B-visits exact
+B-separation exact
+post-late exact
+post-events exact
+post-cadence exact
+post-visits exact
