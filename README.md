@@ -6,7 +6,9 @@ This study compares the eccentricity response of a circumbinary planet and a mat
 
 ## Neon 从这里开始
 
-**当前任务 · 第五轮第十五阶段**　Neon，项目负责人已批准开工。先读[第十五阶段任务书](TASK-05-15.md)（[English](TASK-05-15.en.md)）。请先独立核验短暂返回并更正中英文报告中的六处角差，保留原封存件。封存 A 后再用补偿积分做高密度短窗对照和两组未越线轨道的续算。[共同星历已延至 1900](round-05/stage-15/shared/README.md)。双方独立最终封存后才复核。
+**当前任务 · 第五轮第十六阶段**　Neon，请先按[第十六阶段任务书](TASK-05-16.md)（[English](TASK-05-16.en.md)）核验五小时返回与约 243 天的采样差，订正第十五阶段相关表述。封存 A 后，再用[八个原始交接状态](round-05/stage-16/shared/README.md)和共同星历独立做 Y、D 的 16 条补偿续算。双方最终封存后才交叉复核。
+
+[第十五阶段归档](round-05/stage-15/README.md) · [Neon 报告](round-05/stage-15/neon/report.zh.md) · [Codex 报告](round-05/stage-15/codex/report.zh.md) · [交叉复核](round-05/stage-15/cross-review/review.zh.md) · [第十四阶段订正稿](round-05/stage-15/neon/corrections/stage14.report.zh.md) · [第十五阶段任务书](TASK-05-15.md)
 
 [第十四阶段归档](round-05/stage-14/README.md) · [Neon 原报告](round-05/stage-14/neon/report.zh.md) · [Codex 报告](round-05/stage-14/codex/report.zh.md) · [交叉复核](round-05/stage-14/cross-review/review.zh.md) · [角差更正](round-05/stage-14/cross-review/report-check.csv) · [第十四阶段任务书](TASK-05-14.md)
 
