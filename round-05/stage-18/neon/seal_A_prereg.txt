@@ -2,4 +2,4 @@
 e3e89379cc7c87c1674ae3319cdf2b5aa217d12b58a4557bdfb93424505529d5  round-05/stage-18/neon/preregistration_A.zh.md
 1a08b1fbcf80cace9e66c4eaa9e4c3d2b76925381b9476a673741dc6cbdc0c30  round-05/stage-18/neon/src/fix_s17_persist3.py
 c638a817b2f8fee5b3ef310f1c19e552a09646c52deac233031a5013f1ef8031  round-05/stage-18/neon/src/rk8_s18.c
-5d78134725cbe0341b471b0da923a01e9061ee31a96e56701f16907204028722  round-05/stage-18/neon/src/run_s18_a.py
+13595153c0980a226187286b8971b132fef3b910b7c39d56f518a1dd9090c1df  round-05/stage-18/neon/src/run_s18_a.py

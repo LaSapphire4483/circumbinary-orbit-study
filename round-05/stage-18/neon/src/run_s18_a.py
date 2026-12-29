@@ -246,8 +246,8 @@ def run_preflight_checks(lib: ctypes.CDLL) -> Dict:
 
 def run_a1_codex_rescore() -> Dict:
     """A1: Verify Codex diag hashes (L2) and rescore all 8 raw base{j}_{n}.npz against end.csv (L1)."""
-    subprocess.run(["sha256sum", "--quiet", "-c", "raw.sha256"], cwd=S17_CODEX_DIAG, check=True)
-    subprocess.run(["sha256sum", "--quiet", "-c", "derived.sha256"], cwd=S17_CODEX_DIAG, check=True)
+    subprocess.run(["sha256sum", "--quiet", "-c", "diag/raw.sha256"], cwd=S17_CODEX_DIAG.parent, check=True)
+    subprocess.run(["sha256sum", "--quiet", "-c", "diag/derived.sha256"], cwd=S17_CODEX_DIAG.parent, check=True)
 
     df_end = pd.read_csv(S17_CODEX_DIAG / "end.csv")
     starts17 = np.frombuffer((S17_SHARED / "starts.bin").read_bytes(), dtype="<f8").reshape(8, 4)[:4]
