@@ -1,0 +1,5 @@
+arm,seed,fut_steps,edges_401_bitwise_exact,dense_400x256_bitwise_exact,guards_exact,max_edge_diff,max_dense_diff
+Y,N96,96000,True,True,True,0.0,0.0
+Y,N128,128000,True,True,True,0.0,0.0
+D,N96,96000,True,True,True,0.0,0.0
+D,N128,128000,True,True,True,0.0,0.0

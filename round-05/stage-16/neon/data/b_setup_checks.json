@@ -1,0 +1,20 @@
+{
+  "stage16_shared_manifest_ok": true,
+  "stage16_states_bin_sha256": "ac14051cbe3fda276e565ea73d90d8c40ac5aee27b6c01542023f6784c3e3324",
+  "stage16_8rows_bitwise_vs_s14_and_s15": true,
+  "stage12_15_manifests_ok": true,
+  "stage15_anchors_sha256": "fcd0cd5182566084d15da07eaa90128731224aa57517a0fa87ff37bdd6dc39b0",
+  "seam_1500_main_and_finer_both_words_exact": true,
+  "stage15_400_cells_ok": true,
+  "probes_exact": {
+    "s12_orig": "4032/4032",
+    "s15_ext": "6336/6336"
+  },
+  "pilot_1499_1500_and_1500_1501_all_bitwise": true,
+  "norm_r_scale_au": 0.3,
+  "norm_v_scale_au_per_yr": 11.471474419090953,
+  "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "compile_flags": "-std=c11 -O3 -march=native -fno-math-errno -ffp-contract=off -fno-fast-math -Wall -Wextra -Werror -shared -fPIC -lm",
+  "platform": "Linux-6.18.65-x86_64-with-glibc2.39",
+  "python": "3.12.16"
+}

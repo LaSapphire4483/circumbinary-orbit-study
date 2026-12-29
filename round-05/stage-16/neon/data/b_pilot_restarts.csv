@@ -1,0 +1,9 @@
+arm,n_steps_seg,leg,dense_rate,edge_bitwise_exact,dense_bitwise_exact,max_edge_diff,max_dense_diff
+Y,96000,1499_to_1500,64,True,True,0.0,0.0
+Y,96000,1500_to_1501,256,True,True,0.0,0.0
+Y,128000,1499_to_1500,64,True,True,0.0,0.0
+Y,128000,1500_to_1501,256,True,True,0.0,0.0
+D,96000,1499_to_1500,64,True,True,0.0,0.0
+D,96000,1500_to_1501,256,True,True,0.0,0.0
+D,128000,1499_to_1500,64,True,True,0.0,0.0
+D,128000,1500_to_1501,256,True,True,0.0,0.0

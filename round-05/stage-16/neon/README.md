@@ -1,0 +1,22 @@
+# Round 05 Stage 16 — Neon Independent Archive
+
+- **Final Independent Reports**: [中文最终报告](report.zh.md) · [English Final Report](report.en.md)
+- **Part A Independent Verification & Stage 15 Corrections (Sealed at `f4d791a`)**:
+  - [A 预登记](preregistration_A.zh.md) · [Part A Preregistration](preregistration_A.en.md)
+  - [A 独立首判](verdict_A.zh.md) · [Part A Verdict](verdict_A.en.md)
+  - **Stage 15 Statement Corrections (Stage 15 archive preserved read-only)**:
+    - [第十五阶段表述勘误（中文）](corrections/stage15_corrections.zh.md) · [Stage 15 Corrections (English)](corrections/stage15_corrections.en.md) · [CSV Table](corrections/stage15_corrections.csv)
+- **Part B 16-Path Controlled Crossed Continuations & 2×2 Attribution**:
+  - [B 预登记](preregistration_B.zh.md) · [Part B Preregistration](preregistration_B.en.md)
+  - Source code: [`src/rk8_s16a.c`](src/rk8_s16a.c), [`src/run_s16_a.py`](src/run_s16_a.py), [`src/plot_s16_a.py`](src/plot_s16_a.py), [`src/rk8_s16b.c`](src/rk8_s16b.c), [`src/run_s16_b.py`](src/run_s16_b.py), [`src/plot_s16_b.py`](src/plot_s16_b.py)
+  - Figures:
+    - [`figures/fig1_s16_partA_fivehour_audit.png`](figures/fig1_s16_partA_fivehour_audit.png)
+    - [`figures/fig2_s16_partB_attribution.png`](figures/fig2_s16_partB_attribution.png)
+    - [`figures/fig3_s16_partB_swaps_windows.png`](figures/fig3_s16_partB_swaps_windows.png)
+  - Data & Compressed State Archives: [`data/`](data/) (`b_states/` 16 full 400-segment 256/seg archives including 4 bitwise-verified native control replays; Part A & Part B CSV/JSON tables)
+- **Local Integrity Manifests (verified from repository root via `sha256sum -c`)**:
+  - [`seal_A_prereg.txt`](seal_A_prereg.txt) (`7064b83`, AWST `2026-12-29T20:15:35+08:00`)
+  - [`seal_A_final.txt`](seal_A_final.txt) (`f4d791a`, AWST `2026-12-29T20:21:20+08:00`)
+  - [`seal_B_prereg.txt`](seal_B_prereg.txt) (`c2f1413`, AWST `2026-12-29T20:26:04+08:00`)
+  - [`seal_final.txt`](seal_final.txt) (covers every file under `round-05/stage-16/neon/` except itself)
+- **Environment**: [`requirements.txt`](requirements.txt)
