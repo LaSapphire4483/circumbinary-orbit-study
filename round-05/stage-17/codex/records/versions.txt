@@ -1,0 +1,10 @@
+cdaba9f78509d572d0a2bee2a03b94e9356692bb 2026-12-29T21:38:00+08:00 Register five falsifiable tests and freeze fixed sources and all proposed inputs
+0772ecca1625e76912e5aa80e80c90590d726882 2026-12-29T21:38:51+08:00 Validate archived restart, probes and all blocks before running the registered schedule
+48892c92db69c0a9bf6448f3d1dfe61f8d6df921 2026-12-29T21:39:12+08:00 Finish hash pass before scheduling the first batch
+17f913f7fd2cf3952f8e08bdf97b49551d7a31e4 2026-12-29T21:41:43+08:00 Namespace planned metadata separately from NPZ file handle and actual stop, preserve failed write record
+87bc74e5e2ec4b6ff150b7d378d9ddefff869074 2026-12-29T21:44:14+08:00 Specify pointwise contrasts and finite-direction readout under the registered rules
+ee1a63706c2f206e60adfedd30a668bfc7771902 2026-12-29T21:46:09+08:00 Add independent endpoint reconstruction and reproducibility checks
+76c1e073504961dda841b76c6647839ec5d1a9f9 2026-12-29T21:47:07+08:00 Freeze complete Stage 17 raw states and production log before final scoring
+6bb0ba584ab1dc31778ff27b5297eafe22b02fb1 2026-12-29T21:48:24+08:00 Freeze all primary scores including unresolved tests before the directional diagnostic
+d632b252260468a3e02a008f0219797059d58055 2026-12-29T21:48:24+08:00 Register separate post hoc direct-direction test after locking the main scores
+8e224c234feb5cb0752ae827f05398f0736eb1dc 2026-12-29T21:49:21+08:00 Keep new directional control outside the primary experiment

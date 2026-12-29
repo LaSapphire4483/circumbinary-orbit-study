@@ -1,0 +1,7 @@
+test,registered,status,eligible,total,agree,fail,unresolved
+P1,True,supported,128,128,128,0,0
+P2,True,supported,4,4,4,0,0
+P3,True,supported,2,2,2,0,0
+P4,True,unresolved,0,8,0,0,8
+P5,True,unresolved,8,16,8,0,8
+direction,False,unresolved,0,8,0,0,8

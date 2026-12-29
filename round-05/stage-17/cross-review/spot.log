@@ -1,0 +1,6 @@
+Gradient max {'H': 5.746271514173174e-17, 'relative': 1.3939394287811367e-14, 'Cfd': 3.9173856835159424e-11, 'Nfd': 3.4415787613914626e-11}
+     edge            dense            max_abs          
+      sum   max size   sum   max size     sum  max size
+team                                                   
+C      40  True   40    40  True   40     0.0  0.0   40
+N      40  True   40    40  True   40     0.0  0.0   40

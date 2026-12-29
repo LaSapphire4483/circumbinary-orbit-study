@@ -1,0 +1,27 @@
+Round 05 Stage 17 — Private review after final seals
+LaSapphire4483/circumbinary-orbit-study
+2026-12-29T23:33:08+08:00
+Task c5fe463f91e6d0a31a907a1cdf138bf061328b73
+Shared fc843c5cd0cf3b10f101196a91744f1b008fcec2
+Stage 16 6823085bdf3bfd39706551ad0fc30fde175c77d6
+Neon df00b5f33558abde17ced0066f5f742801c16350
+Codex e41cb9a89a201821675970f3e52e1052709a15ec
+Original ephemeris 000178551c697b1a21dbeb848aca9b652df75955
+Extension a35549379032b595c63001aee2b26def98cdc4ad
+07b269a5a04bb5fbc7731acf0f20c66e1ae60ca5d405437b89d061db2536fe67  /workspace/Codex-R05-Stage17-sealed.zip
+TZ=Australia/Perth OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+gcc (Debian 14.2.0-19) 14.2.0
+git version 2.56.1
+pandoc 3.1.11.1
+3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]
+numpy 2.3.5
+pandas 2.2.3
+scipy 1.17.0
+matplotlib 3.10.8
+mpmath 1.3.0
+#!/bin/sh
+set -eu
+cc=${CC:-gcc}
+"$cc" -std=c11 -O3 -march=native -fno-math-errno -ffp-contract=off -fno-fast-math -Wall -Wextra "$@" -lm
+The review reuses stage-15/cross-review/base.py and replay.py in a private working directory.
+Local commands are collected in reproduce.sh. No remote fetch or push in this script.

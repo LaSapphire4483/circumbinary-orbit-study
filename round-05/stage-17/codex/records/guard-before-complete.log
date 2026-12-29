@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/stage17-codex/round-05/stage-17/codex/integrate.py", line 57, in <module>
+    assert s.count('scalar validation passed')==2 and 'Checked 200 original + 400 extension blocks' in s and digest(Path('src/lanes.so').read_bytes()) in s
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

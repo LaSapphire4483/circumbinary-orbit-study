@@ -1,0 +1,7 @@
+numpy.savez() got multiple values for keyword argument 'stop'
+savez() got multiple values for argument 'file'
+data/C128_1720_C_y_1e-08_m_128000.part 0 bytes
+data/C128_1720_C_base_96000.part 0 bytes
+data/C128_1720_C_x_1e-08_m_128000.part 0 bytes
+data/C128_1800_C_base_128000.part 0 bytes
+data/C128_1800_C_base_96000.part 0 bytes

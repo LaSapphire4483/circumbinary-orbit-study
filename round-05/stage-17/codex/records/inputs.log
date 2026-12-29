@@ -1,0 +1,5 @@
+Verified 8 unique indexed rows from binary and hex with 8 edge/dense matches in the original arrays.
+Axes, signed directions and sizes: 64 unique inputs, sha256 bbd4628673933bd7fc1ea8dac50f6415a14c1a44febaaa19a0ce8916fecad715
+B1 16 paths per team, 250880000 steps
+B2 128 paths per team, 286720000 steps
+Total per team: 537600000 steps. No integrations.

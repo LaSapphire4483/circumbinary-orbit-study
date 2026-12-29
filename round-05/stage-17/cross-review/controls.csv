@@ -1,0 +1,9 @@
+team,id,boundaries,samples,edge_bits,sample_bits,guard_bits
+C,C128_1720_C_base_128000,181,46080,True,True,True
+C,N96_1720_C_base_128000,181,46080,True,True,True
+C,C128_1800_C_base_128000,101,25600,True,True,True
+C,N96_1800_C_base_128000,101,25600,True,True,True
+N,C128_1720_N_base_128000,181,46080,True,True,True
+N,N96_1720_N_base_128000,181,46080,True,True,True
+N,C128_1800_N_base_128000,101,25600,True,True,True
+N,N96_1800_N_base_128000,101,25600,True,True,True

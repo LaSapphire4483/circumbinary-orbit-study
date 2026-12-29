@@ -1,0 +1,32 @@
+round-05/stage-17/shared/MANIFEST.sha256 8 2e1bf6e3491a2596db8bba0f67f9e621b4181b25a46089159cf79d9eba126e4a
+round-05/stage-17/codex/MANIFEST.sha256 241 ee1b9fd81daf54e742443a293731b01e5cdda401ff784df38c30ac821707b42d
+round-05/stage-16/codex/MANIFEST.sha256 96 aa8484d7da512fe86cad1b891a2e2bec11e4027418de4d12a7e21ce2f3c77eda
+round-05/stage-16/follow-up/MANIFEST.sha256 9 ea768e9cd4d523048615d4e62326bd7bad12bdf31962af0fbb19390d6f82a948
+round-05/stage-16/cross-review/MANIFEST.sha256 65 145d84b59c673061df608f140278fd00c459659b374b8e0c0619f45f90dca34a
+round-05/stage-16/shared/MANIFEST.sha256 4 346a3fc05c555999efb7174cf3de0df38a140b47fd47fe63b9bcf6354386e2a7
+round-05/stage-12/shared/MANIFEST.sha256 15 acdc3c64ab5f4fd17a36334a28f9312a2b8b6ceed93c2f0f633d78c2b2a1dc9b
+round-05/stage-15/shared/MANIFEST.sha256 8 416a6270591e29310e57b3dbffb1355d04207af43738b5056f81c2b085a58f79
+frozen 7c702044f8aef09185bc552ece7eb366b5c20881
+declared runner revision round-05/stage-17/neon/src/run_s17_a.py 1b92b73de7f6e5c1654e46c7879c012102835d66d086dcbafdff6aaac00ce015 54ae0f6992421b50df649525591117ec5e940d21f4be12c47c34f9fef56ed492
+round-05/stage-17/neon/seal_A_prereg.txt 4 a6cc49414e22baee8deb7a027b22d90a46a04ac292f66f0de14d30be6cbe3629
+frozen a858e13aeff33a7f8885b0165a5601fc7ff87c9c
+round-05/stage-17/neon/seal_A_final.txt 29 6a11e15c92dd7bba557d49815e2e8fe66129769dfa31e5c3ff3aea06a6ccf565
+frozen faba947536a8633f634e5d427618046362cfad15
+round-05/stage-17/neon/seal_B_prereg.txt 4 7ea9d07b4e7f6b9df5de2de1d7ad8b9b649fc525f1a94d51ec90f7c92d17bad5
+frozen df00b5f33558abde17ced0066f5f742801c16350
+round-05/stage-17/neon/seal_final.txt 212 167f3d82e81b3d68343acb72a4d0257eafc77cef17124322e69f90fe5af43950
+fixed 6823085bdf3bfd39706551ad0fc30fde175c77d6 round-05/stage-16/codex
+fixed 6823085bdf3bfd39706551ad0fc30fde175c77d6 round-05/stage-16/cross-review
+fixed c5fe463f91e6d0a31a907a1cdf138bf061328b73 round-05/stage-16
+fixed c5fe463f91e6d0a31a907a1cdf138bf061328b73 TASK-05-17.md
+fixed c5fe463f91e6d0a31a907a1cdf138bf061328b73 TASK-05-17.en.md
+fixed fc843c5cd0cf3b10f101196a91744f1b008fcec2 round-05/stage-17/shared
+fixed 000178551c697b1a21dbeb848aca9b652df75955 round-05/stage-12/shared
+fixed a35549379032b595c63001aee2b26def98cdc4ad round-05/stage-15/shared
+            size        sum
+team group                 
+C    B1       16  250880000
+     B2      128  286720000
+N    B1       16  250880000
+     B2      128  286720000
+verified 8 originals and 64 signed starts, 8 native controls

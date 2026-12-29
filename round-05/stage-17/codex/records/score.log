@@ -1,0 +1,14 @@
+Controls, total, completed steps 4 144 537600000
+Timeouts / guards / events 0 0 0 winding 2.1387336346379016e-12
+Canonical bounds {'stage_peak_e': 0.36960244650111296, 'e_max': 0.36854372745702896, 'a_max': 0.33875226180469986, 'ratio_max': 0.16266678597715775} min a 0.2955046741451137 min h 3.293339889486967
+Directional audit completed 504 edges, 2016 axial observations
+Native records and clocks checked 564 boundaries
+     test  registered     status  eligible  total  agree  fail  unresolved
+       P1        True  supported       128    128    128     0           0
+       P2        True  supported         4      4      4     0           0
+       P3        True  supported         2      2      2     0           0
+       P4        True unresolved         0      8      0     0           8
+       P5        True unresolved         8     16      8     0           8
+direction       False unresolved         0      8      0     0           8
+Scalar checks 16 1.942446203884174e-12
+All dense records checked against edges

@@ -1,0 +1,16 @@
+              n       max_abs
+table                        
+B1/C        128  5.575984e-10
+B1/N        128  5.478894e+01
+B2/C        336  2.910383e-11
+B2/N        336  2.910383e-11
+M/C         336  0.000000e+00
+SVD/N        16  6.440404e-12
+dense/C   81936  2.804583e-09
+pairs/C      48  2.163603e-12
+pairs/N      40  4.235035e-02
+window/N     16  3.637979e-12
+  table   field   n   max_abs                             at       here   archive
+   B1/N     end 128 54.788938 N96_1800_N_base_96000,persist3 -24.795305 29.993633
+pairs/N can_rms  40  0.042350        C128,1800,source96,full   8.491194  8.533545
+pairs/N   d_rms  40  0.002510        C128,1800,source96,full   0.503299  0.505809

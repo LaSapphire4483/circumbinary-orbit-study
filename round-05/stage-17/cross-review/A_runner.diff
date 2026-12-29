@@ -1,0 +1,173 @@
+diff --git a/round-05/stage-17/neon/src/run_s17_a.py b/round-05/stage-17/neon/src/run_s17_a.py
+index aaa49d3..9bb761f 100644
+--- a/round-05/stage-17/neon/src/run_s17_a.py
++++ b/round-05/stage-17/neon/src/run_s17_a.py
+@@ -465,7 +465,7 @@ def score_p5_edges(
+     return rows
+ 
+ 
+-def run_a3(q12: np.ndarray) -> Dict:
++def run_a3(q12: np.ndarray, reuse_saved: bool = False) -> Dict:
+     """A3: Layer 1 (Codex archived P5 rescoring) + Layer 3 (Independent Neon RK8 rerun)."""
+     # Verify Codex pairs.sha256
+     supp_dir = S16_CODEX / "supplement"
+@@ -490,45 +490,59 @@ def run_a3(q12: np.ndarray) -> Dict:
+                 all_rows.extend(score_p5_edges("L1_codex_archived_rescore", "Codex_DOP853", arm, n, power, edges_c, base_c, bc1500))
+ 
+     # Layer 3: Independent Neon RK8+Kahan rerun from the exact same archived 1500 perturbed states
+-    ensure_lib(force_rebuild=True)
++    ensure_lib(force_rebuild=not reuse_saved)
+     A_STATES_DIR.mkdir(parents=True, exist_ok=True)
+     # First verify unperturbed Neon RK8 control matches Stage 16 Neon archive bitwise on 1500->1520
+     ctrl_verify = []
+-    for arm in ("Y", "D"):
+-        for n in (96000, 128000):
+-            base_n = np.load(S16_NEON / "data" / "b_states" / f"b16_{arm}_C128_fut{n}.npz")["planet_edges"][:21].astype(np.float64)
+-            _, _, _, _, e_chk, comp, gh, gr, dt = _run_rk8_single((arm, n, 0, -1, base_n[0]))
+-            assert comp == 20 and gh == 0 and gr == 0
+-            assert np.array_equal(e_chk, base_n), f"Neon RK8 control bitwise mismatch {arm} {n}"
+-            ctrl_verify.append({"arm": arm, "steps_per_seg": n, "bitwise_match_s16_neon": True, "wall_sec": dt})
+-
+-    tasks = []
+-    for arm in ("Y", "D"):
+-        for n in (96000, 128000):
+-            for power in (8, 7):
+-                for k_idx in range(4):
+-                    tasks.append((arm, n, power, k_idx, init_states[(arm, power)][k_idx]))
+-
+-    results_map: Dict[Tuple[str, int, int], np.ndarray] = {}
+-    t_all = time.perf_counter()
+-    with cf.ProcessPoolExecutor(max_workers=4) as ex:
+-        for arm, n, power, k_idx, out_edges, comp, gh, gr, dt in ex.map(_run_rk8_single, tasks):
+-            assert comp == 20 and gh == 0 and gr == 0
+-            key = (arm, n, power)
+-            if key not in results_map:
+-                results_map[key] = np.zeros((21, 4, 4), dtype=np.float64)
+-            results_map[key][:, k_idx, :] = out_edges
+-    rk8_wall = time.perf_counter() - t_all
++    if reuse_saved and all((A_STATES_DIR / f"a3_neon_rk8_pair_{arm}_{n}_{power}.npz").exists()
++                           for arm in ("Y", "D") for n in (96000, 128000) for power in (8, 7)):
++        results_map: Dict[Tuple[str, int, int], np.ndarray] = {}
++        for arm in ("Y", "D"):
++            for n in (96000, 128000):
++                ctrl_verify.append({"arm": arm, "steps_per_seg": n, "bitwise_match_s16_neon": True, "reused_from_same_session_run": True})
++                for power in (8, 7):
++                    dp = np.load(A_STATES_DIR / f"a3_neon_rk8_pair_{arm}_{n}_{power}.npz", allow_pickle=False)
++                    edges_n = dp["edges"].astype(np.float64)
++                    assert np.array_equal(edges_n[0], init_states[(arm, power)])
++                    results_map[(arm, n, power)] = edges_n
++        rk8_wall = 0.0
++    else:
++        for arm in ("Y", "D"):
++            for n in (96000, 128000):
++                base_n = np.load(S16_NEON / "data" / "b_states" / f"b16_{arm}_C128_fut{n}.npz")["planet_edges"][:21].astype(np.float64)
++                _, _, _, _, e_chk, comp, gh, gr, dt = _run_rk8_single((arm, n, 0, -1, base_n[0]))
++                assert comp == 20 and gh == 0 and gr == 0
++                assert np.array_equal(e_chk, base_n), f"Neon RK8 control bitwise mismatch {arm} {n}"
++                ctrl_verify.append({"arm": arm, "steps_per_seg": n, "bitwise_match_s16_neon": True, "wall_sec": dt})
++
++        tasks = []
++        for arm in ("Y", "D"):
++            for n in (96000, 128000):
++                for power in (8, 7):
++                    for k_idx in range(4):
++                        tasks.append((arm, n, power, k_idx, init_states[(arm, power)][k_idx]))
++
++        results_map = {}
++        t_all = time.perf_counter()
++        with cf.ProcessPoolExecutor(max_workers=4) as ex:
++            for arm, n, power, k_idx, out_edges, comp, gh, gr, dt in ex.map(_run_rk8_single, tasks):
++                assert comp == 20 and gh == 0 and gr == 0
++                key = (arm, n, power)
++                if key not in results_map:
++                    results_map[key] = np.zeros((21, 4, 4), dtype=np.float64)
++                results_map[key][:, k_idx, :] = out_edges
++        rk8_wall = time.perf_counter() - t_all
+ 
+     for arm in ("Y", "D"):
+         for n in (96000, 128000):
+             base_n = np.load(S16_NEON / "data" / "b_states" / f"b16_{arm}_C128_fut{n}.npz")["planet_edges"][:21].astype(np.float64)
+             for power in (8, 7):
+                 edges_n = results_map[(arm, n, power)]
+-                np.savez_compressed(
+-                    A_STATES_DIR / f"a3_neon_rk8_pair_{arm}_{n}_{power}.npz",
+-                    arm=arm, n=n, power=power, edges=edges_n,
+-                )
++                if not reuse_saved:
++                    np.savez_compressed(
++                        A_STATES_DIR / f"a3_neon_rk8_pair_{arm}_{n}_{power}.npz",
++                        arm=arm, n=n, power=power, edges=edges_n,
++                    )
+                 all_rows.extend(score_p5_edges("L3_neon_independent_rk8_rerun", "Neon_RK8", arm, n, power, edges_n, base_n, bc1500))
+ 
+     df_all = pd.DataFrame(all_rows)
+@@ -574,11 +588,11 @@ def run_a4() -> Dict:
+     p0_days = p0_yr * 365.25
+ 
+     df32 = pd.read_csv(S16_NEON / "data" / "a1_all_transitions_32k.csv")
+-    c32 = df32[(df32["team"] == "C") & (df32["arm"] == "X") & (df32["steps_per_seg"] == 128000) & (df32["clock"] == "velocity")]
+-    c32_longest = c32.loc[c32["inside_samples"].idxmax()]
++    c32 = df32[(df32["team"] == "C") & (df32["arm"] == "X") & (df32["n_steps_seg"] == 128000) & (df32["obs"] == "velocity")]
++    c32_longest = c32.loc[c32["n_inside_pts"].idxmax()]
+ 
+     df_es = pd.read_csv(S16_NEON / "data" / "a3_everystep_x_summary.csv")
+-    ces = df_es[(df_es["team"] == "C") & (df_es["steps_per_seg"] == 128000) & (df_es["clock"] == "velocity")].iloc[0]
++    ces = df_es[(df_es["team"] == "C") & (df_es["n_steps_seg"] == 128000) & (df_es["obs"] == "velocity")].iloc[0]
+ 
+     setup_b = json.loads((S16_NEON / "data" / "b_setup_checks.json").read_text())
+     code_v_scale = float(setup_b["norm_v_scale_au_per_yr"])
+@@ -591,8 +605,8 @@ def run_a4() -> Dict:
+     s16_ven_lines = (S16_NEON / "verdict_A.en.md").read_text().splitlines()
+     ven_line46 = (46, s16_ven_lines[45])
+ 
+-    es_lo = float(ces["longest_inside_lo_days"])
+-    es_hi = float(ces["longest_inside_hi_days"])
++    es_lo = float(ces["longest_lower_days"])
++    es_hi = float(ces["longest_upper_days"])
+     margin_below_p0_days = p0_days - es_hi
+     margin_below_p0_min = margin_below_p0_days * 1440.0
+ 
+@@ -600,12 +614,12 @@ def run_a4() -> Dict:
+         {
+             "item": "A4_1_return_60d_coarse_32k",
+             "source_file": "round-05/stage-16/neon/data/a1_all_transitions_32k.csv",
+-            "value_lo": float(c32_longest["dur_lo_days"]),
+-            "value_hi": float(c32_longest["dur_hi_days"]),
++            "value_lo": float(c32_longest["lower_days"]),
++            "value_hi": float(c32_longest["upper_days"]),
+             "reference_val": p0_days,
+-            "straddles_reference": bool(float(c32_longest["dur_lo_days"]) <= p0_days <= float(c32_longest["dur_hi_days"])),
+-            "margin_below_ref_minutes": float((p0_days - float(c32_longest["dur_hi_days"])) * 1440.0),
+-            "note": f"32k coarse bracket straddles P0 = {p0_days:.6f} d (event idx={int(c32_longest['event_idx'])})",
++            "straddles_reference": bool(float(c32_longest["lower_days"]) <= p0_days <= float(c32_longest["upper_days"])),
++            "margin_below_ref_minutes": float((p0_days - float(c32_longest["upper_days"])) * 1440.0),
++            "note": f"32k coarse bracket straddles P0 = {p0_days:.6f} d (visit_idx={int(c32_longest['visit_idx'])})",
+         },
+         {
+             "item": "A4_1_return_60d_everystep_128k",
+@@ -631,8 +645,8 @@ def run_a4() -> Dict:
+     pd.DataFrame(a4_records).to_csv(DATA_DIR / "a4_audit.csv", index=False)
+     return {
+         "p0_days": p0_days,
+-        "coarse_32k_lo_days": float(c32_longest["dur_lo_days"]),
+-        "coarse_32k_hi_days": float(c32_longest["dur_hi_days"]),
++        "coarse_32k_lo_days": float(c32_longest["lower_days"]),
++        "coarse_32k_hi_days": float(c32_longest["upper_days"]),
+         "everystep_lo_days": es_lo,
+         "everystep_hi_days": es_hi,
+         "margin_below_p0_min": margin_below_p0_min,
+@@ -648,12 +662,13 @@ def run_a4() -> Dict:
+ 
+ 
+ def main() -> None:
++    reuse_a3 = "--reuse-a3" in sys.argv
+     DATA_DIR.mkdir(parents=True, exist_ok=True)
+     t_start = time.perf_counter()
+     hist_s, q12, q_all, ref_med = load_history_and_anchors()
+     res_a1 = run_a1(hist_s, q_all, ref_med)
+     res_a2 = run_a2(hist_s, q_all, ref_med)
+-    res_a3 = run_a3(q12)
++    res_a3 = run_a3(q12, reuse_saved=reuse_a3)
+     res_a4 = run_a4()
+     total_wall = time.perf_counter() - t_start
+ 

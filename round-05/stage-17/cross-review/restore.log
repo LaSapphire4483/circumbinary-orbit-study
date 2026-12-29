@@ -1,0 +1,27 @@
+c5fe463f91e6d0a31a907a1cdf138bf061328b73 TASK-05-17.md
+c5fe463f91e6d0a31a907a1cdf138bf061328b73 TASK-05-17.en.md
+fc843c5cd0cf3b10f101196a91744f1b008fcec2 round-05/stage-17/shared
+df00b5f33558abde17ced0066f5f742801c16350 round-05/stage-17/neon
+c5fe463f91e6d0a31a907a1cdf138bf061328b73 round-05/stage-16
+6823085bdf3bfd39706551ad0fc30fde175c77d6 round-05/stage-14
+6823085bdf3bfd39706551ad0fc30fde175c77d6 round-05/stage-15
+6823085bdf3bfd39706551ad0fc30fde175c77d6 round-05/stage-12/shared
+Codex e41cb9a89a201821675970f3e52e1052709a15ec
+241 MANIFEST.sha256
+8 MANIFEST.sha256
+96 MANIFEST.sha256
+65 MANIFEST.sha256
+9 MANIFEST.sha256
+4 MANIFEST.sha256
+15 MANIFEST.sha256
+8 MANIFEST.sha256
+68 MANIFEST.sha256
+74 MANIFEST.sha256
+registration.sha256 13
+raw.sha256 144
+scored.sha256 19
+diag/raw.sha256 8
+diag/derived.sha256 4
+Both reports checked
+File coverage 241
+Verified 8 unique indexed rows from binary and hex with 8 edge/dense matches in the original arrays.

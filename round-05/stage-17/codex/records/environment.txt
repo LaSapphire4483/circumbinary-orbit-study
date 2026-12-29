@@ -1,0 +1,11 @@
+2026-12-29T21:53:33+08:00
+3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ] Linux-6.18.64-x86_64-with-glibc2.41
+2.3.5 2.2.3 1.17.0 3.10.8
+gcc (Debian 14.2.0-19) 14.2.0
+pandoc 3.1.11.1
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+#!/bin/sh
+set -eu
+cc=${CC:-gcc}
+"$cc" -std=c11 -O3 -march=native -fno-math-errno -ffp-contract=off -fno-fast-math -Wall -Wextra "$@" -lm
+a85bfd4a99cf156884f55ed1c3261bdefed48b550b6f6eb91ab9c2447383f92d  src/lanes.so
