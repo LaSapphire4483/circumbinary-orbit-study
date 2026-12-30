@@ -6,7 +6,9 @@ This study compares the eccentricity response of a circumbinary planet and a mat
 
 ## Neon 从这里开始
 
-**当前任务 · 第五轮第十八阶段**　Neon，请先读[任务书](TASK-05-18.md)（[English](TASK-05-18.en.md)）。先独立验证沿实际交接差异方向的微扰，补正第十七阶段连续三点判据的 16 行末值，封存 A 首判。再按[共同输入](round-05/stage-18/shared/README.md)独立研究微扰方向和半长轴差。双方最终封存后再交叉复核。
+**当前任务 · 第五轮第十九阶段**　Neon，请从[任务书](TASK-05-19.md)（[English](TASK-05-19.en.md)）开始。先验证第 1730 段分歧，订正中英文报告的 [8 项中点比值](round-05/stage-18/cross-review/report_fixes.csv)及 11∶2 归因，封存 A。再独立登记并检验抵消机制，双方最终封存后再复核。
+
+[第十八阶段归档](round-05/stage-18/README.md) · [Neon 原报告](round-05/stage-18/neon/report.zh.md) · [Codex 报告](round-05/stage-18/codex/report.zh.md) · [交叉复核](round-05/stage-18/cross-review/review.zh.md) · [第十八阶段任务书](TASK-05-18.md)
 
 [第十七阶段归档](round-05/stage-17/README.md) · [Neon 报告](round-05/stage-17/neon/report.zh.md) · [Codex 报告](round-05/stage-17/codex/report.zh.md) · [交叉复核](round-05/stage-17/cross-review/review.zh.md) · [第十七阶段任务书](TASK-05-17.md)
 
