@@ -380,7 +380,7 @@ def mode_preflight(lib: ctypes.CDLL) -> None:
         y_rk = np.zeros((21, 4), dtype=np.float64)
         M_rk = np.zeros((21, 16), dtype=np.float64)
         rc = lib.run_kepler_var_rk8_s19(
-            q0.ctypes.data_as(p64), sc_c.ctypes.data_as(p64), 20, 4096,
+            q0.ctypes.data_as(p64), sc_c.ctypes.data_as(p64), 20, 96000,
             y_rk.ctypes.data_as(p64), M_rk.ctypes.data_as(p64),
         )
         assert rc == 0
