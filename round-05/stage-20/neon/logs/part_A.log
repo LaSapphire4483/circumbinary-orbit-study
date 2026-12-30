@@ -1,0 +1,38 @@
+[Stage 20 Part A] Started at 2026-12-30T20:50:34+08:00
+/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-20/neon/src/run_s20_a.py:80: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  centers_df = pd.read_csv(S18_SH / "centers.csv", float_precision="round_trip")
+/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-20/neon/src/run_s20_a.py:81: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pairs_df = pd.read_csv(S18_SH / "pairs.csv", float_precision="round_trip")
+/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-20/neon/src/run_s20_a.py:230: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  b_dips = pd.read_csv(S19_CR / "B_dips.csv", float_precision="round_trip")
+/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-20/neon/src/run_s20_a.py:231: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  posthoc = pd.read_csv(S19_CR / "posthoc_minima.csv", float_precision="round_trip")
+[A1a+A2] Done: B_dips mismatches=0, max G diff=0.000e+00; posthoc mismatches=0, max G diff=0.000e+00
+[A1b] Native replay: 4/4 bitwise exact (wall 69.349 s)
+/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-20/neon/src/run_s20_a.py:614: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  a_tel_cr = pd.read_csv(S19_CR / "A_telemetry.csv", float_precision="round_trip")
+/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-20/neon/src/run_s20_a.py:746: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  gd_cr = pd.read_csv(S19_CR / "gain_definition.csv", float_precision="round_trip")
+/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-20/neon/src/run_s20_a.py:747: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s19_paired = pd.read_csv(S19_NEON / "data" / "b3_y_vs_y10_paired.csv", float_precision="round_trip")
+[A3] Telemetry 20/20 fixed; 1740 FD max pct Neon N96 128k=0.1017%, Neon N96 both=0.2745%, Codex N96 both=3.8601%; truncated_events verified=8/8
+/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-20/neon/src/run_s20_a.py:1139: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  kep_cr = pd.read_csv(S19_CR / "kepler_check.csv", float_precision="round_trip")
+[A4] RK8 tableau: 200/200 order 1..8 exact, order 9 failed=286; preflight orig failures=8
+[Stage 20 Part A] All audits complete in 73.587 s
+Traceback (most recent call last):
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-20/neon/src/fix_s18_s19_reports.py", line 451, in <module>
+    main()
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-20/neon/src/fix_s18_s19_reports.py", line 444, in main
+    d19 = generate_stage19_corrections()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-20/neon/src/fix_s18_s19_reports.py", line 370, in generate_stage19_corrections
+    zh_step1, zh_diffs = apply_line_replacements(zh_src, zh_edits, "zh", "stage19.report.zh.md")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-20/neon/src/fix_s18_s19_reports.py", line 48, in apply_line_replacements
+    assert old_sub in before, f"{doc_name} L{line_no}: expected substring not found:\n  SUB: {old_sub}\n  LINE: {before}"
+           ^^^^^^^^^^^^^^^^^
+AssertionError: stage19.report.zh.md L38: expected substring not found:
+  SUB: - **前置验证**（[data/b_preflight_checks.json](data/b_preflight_checks.json)）：`200+400` 块星历接缝差 `0.0`，`336+528` 探针最大差 `0.0`；`Dual4` 正向 AD 雅可比对照 4 阶中心差分最大相对差为 `2.32e-12`（`h=1e-4`）、`1.29e-11`（`1e-5`）、`1.08e-10`（`1e-6`）、`1.27e-9`（`1e-7`），局部辛性 `8.22e-17`；纯开普勒 RK8 变分核 20 段对照解析复步 STM `max_y = 3.18e-10`、`max_M_rel = 2.00e-9`；4 中心首段先导与第十八阶段基轨逐比特一致。
+  LINE: - **前置验证**（[data/b_preflight_checks.json](data/b_preflight_checks.json)）：`200+400` 块星历接缝差 `0.0`，`336+528` 探针最大差 `0.0`；`Dual4` 正向 AD 雅可比对照 4 阶中心差分最大相对差为 `2.32e-12`（`h=1e-4`）、`1.29e-11`（`1e-5`）、`1.08e-10`（`1e-6`）、`1.27e-9`（`1e-7`），局部哈密顿辛性 `8.22e-17`；纯开普勒 RK8 变分核 20 段对照解析复步 STM `max_y = 3.18e-10`、`max_M_rel = 2.00e-9`；4 中心首段先导与第十八阶段基轨逐比特一致。
+[A4 Corrections] Stage 18 edits=6, Stage 19 edits=25, relative links verified=140 (broken=0)

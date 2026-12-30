@@ -1,0 +1,13 @@
+evidence_layer,check_name,measured_value,original_d7375ac_rule,amended_ff429d5_limit,original_verdict,amended_verdict
+archived_rescore,jac_cd4_h1e-4,2.320752316994704e-12,not_in_d7375ac_added_e56d65b,1e-11,N/A_not_in_orig,PASS
+archived_rescore,jac_cd4_h1e-5,1.2943147813952266e-11,< 1e-10 (d7375ac),1e-10,PASS,PASS
+archived_rescore,jac_cd4_h1e-6,1.0774771248809449e-10,< 1e-10 (d7375ac),1e-09,FAIL,PASS
+archived_rescore,jac_cd4_h1e-7,1.269661539896247e-09,< 1e-10 (d7375ac),1e-08,FAIL,PASS
+archived_rescore,jac_local_symp,8.215698127738048e-17,< 1e-13 (d7375ac),1e-13,PASS,PASS
+archived_rescore,kepler_20seg_4096_y,0.009735490571117122,< 1e-11 at n=4096 (d7375ac),,FAIL,REPLACED_BY_96K
+archived_rescore,kepler_20seg_4096_M,0.007287016446811309,< 1e-11 at n=4096 (d7375ac),,FAIL,REPLACED_BY_96K
+archived_rescore,kepler_20seg_96k_y,3.17808763999933e-10,< 1e-11 (d7375ac),1e-09,FAIL,PASS
+archived_rescore,kepler_20seg_96k_M,2.0018807401007065e-09,< 1e-11 (d7375ac),1e-08,FAIL,PASS
+archived_rescore,pilot_1seg_bits,0.0,== 0 (d7375ac),0.0,PASS,PASS
+archived_rescore,pilot_1seg_symp,4.666766351405099e-09,< 1e-11 (d7375ac),1e-07,FAIL,PASS
+archived_rescore,pilot_1seg_col_rel,2.695067243708134e-10,< 1e-12 (d7375ac),1e-08,FAIL,PASS

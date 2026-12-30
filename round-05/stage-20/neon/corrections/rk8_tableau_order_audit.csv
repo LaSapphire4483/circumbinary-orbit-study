@@ -1,0 +1,10 @@
+evidence_layer,order,n_trees,n_satisfied_exact,n_failed,max_abs_residual,all_satisfied
+archived_rescore,1,1,1,0,0.0,True
+archived_rescore,2,1,1,0,0.0,True
+archived_rescore,3,2,2,0,0.0,True
+archived_rescore,4,4,4,0,0.0,True
+archived_rescore,5,9,9,0,0.0,True
+archived_rescore,6,20,20,0,0.0,True
+archived_rescore,7,48,48,0,0.0,True
+archived_rescore,8,115,115,0,0.0,True
+archived_rescore,9,286,0,286,2.5720164609053497e-05,False

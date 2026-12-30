@@ -1,0 +1,17 @@
+evidence_layer,run_name,steps,s19_stage_checks,s19_sample_checks,extra_stage_guards_all5,state_changed,max_abs_diff,s20_remediation
+archived_rescore,Y_C128_C_128000,2560000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Y_C128_C_96000,1920000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Y_C128_N_128000,2560000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Y_C128_N_96000,1920000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Y_N96_C_128000,2560000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Y_N96_C_96000,1920000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Y_N96_N_128000,2560000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Y_N96_N_96000,1920000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Yminus10_C128_C_128000,2560000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Yminus10_C128_C_96000,1920000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Yminus10_C128_N_128000,2560000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Yminus10_C128_N_96000,1920000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Yminus10_N96_C_128000,2560000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Yminus10_N96_C_96000,1920000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Yminus10_N96_N_128000,2560000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage
+archived_rescore,Yminus10_N96_N_96000,1920000,finite;inv_a>0.2(a<5AU);u<S8_U_MAX,finite;h>0;0<a<5AU;e<=0.44;r_bin/(2a)<=0.21,0,0,0.0,enforce_all_5_guards_at_every_RK_stage

@@ -1,0 +1,56 @@
+{
+  "timestamp_perth": "2026-12-30T20:50:34+08:00",
+  "wall_sec_total": 73.587,
+  "a1a_a2_rescore": {
+    "max_bdips_G_diff": 0.0,
+    "bdips_t_mismatches": 0,
+    "max_posthoc_G_diff": 0.0,
+    "posthoc_mismatches": 0,
+    "provider_gap_segs": 0.7165625000000091,
+    "provider_gap_years": 11.104459131889042,
+    "provider_gap_days": 4055.9036979224725,
+    "n_local_min_rows": 5320,
+    "n_bracket_rows": 32
+  },
+  "a1b_native_replay": {
+    "n_replayed": 4,
+    "n_bitwise_exact": 4,
+    "max_total_diff_bits": 0,
+    "wall_sec": 69.349
+  },
+  "a3_audits": {
+    "telemetry_rows_fixed": 20,
+    "telemetry_all_match_cr": true,
+    "fd_1740_rows": 32,
+    "neon_n96_128k_max_scalar_pct": 0.10165874380435116,
+    "neon_n96_128k_max_vec_pct": 0.10165876730529252,
+    "neon_n96_both_max_scalar_pct": 0.27453621836535047,
+    "neon_n96_both_max_vec_pct": 0.27453623726524845,
+    "codex_n96_both_max_scalar_pct": 3.8600961507702736,
+    "codex_n96_both_max_vec_pct": 3.8600967478996586,
+    "ratio_max_diff_D_vs_AB_1740": 1.8277203526650965e-05,
+    "ratio_max_diff_vs_cr": 0.0,
+    "truncated_events_verified": 8,
+    "total_episodes_restored": 466
+  },
+  "a4_tableau_guards_preflight": {
+    "tableau_1_8_passed": 200,
+    "tableau_1_8_total": 200,
+    "tableau_order9_failed": 286,
+    "extra_guard_total_hits": 0,
+    "preflight_versions": 7,
+    "preflight_orig_failures": 8,
+    "preflight_amended_passes": 10,
+    "max_by_h": {
+      "1e-07": 1.269661539896247e-09,
+      "1e-06": 1.0774771248809449e-10,
+      "1e-05": 1.2943147813952266e-11,
+      "0.0001": 2.320752316994704e-12
+    },
+    "kep_4096_M": 0.007287016446811309,
+    "kep_96k_y": 3.17808763999933e-10,
+    "kep_96k_M": 2.0018807401007065e-09,
+    "pilot_symp1": 4.666766351405099e-09,
+    "pilot_col1": 2.695067243708134e-10
+  }
+}

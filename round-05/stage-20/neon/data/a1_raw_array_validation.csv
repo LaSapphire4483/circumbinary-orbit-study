@@ -1,0 +1,9 @@
+evidence_layer,team,center,seed,source,n,file,init_y_bits,init_M_err,init_D_err,nest_diff_6400_vs_256
+archived_rescore,C,2,N96,C,96000,round-05/stage-19/codex/raw/Y_2_96000.npz,0,0.0,2.7755575615628914e-17,0.0
+archived_rescore,C,2,N96,C,128000,round-05/stage-19/codex/raw/Y_2_128000.npz,0,0.0,2.7755575615628914e-17,0.0
+archived_rescore,C,3,N96,N,96000,round-05/stage-19/codex/raw/Y_3_96000.npz,0,0.0,2.7755575615628914e-17,0.0
+archived_rescore,C,3,N96,N,128000,round-05/stage-19/codex/raw/Y_3_128000.npz,0,0.0,2.7755575615628914e-17,0.0
+archived_rescore,N,2,N96,C,96000,round-05/stage-19/neon/data/states/Y_N96_C_96000.npz,0,0.0,0.0,0.0
+archived_rescore,N,2,N96,C,128000,round-05/stage-19/neon/data/states/Y_N96_C_128000.npz,0,0.0,0.0,0.0
+archived_rescore,N,3,N96,N,96000,round-05/stage-19/neon/data/states/Y_N96_N_96000.npz,0,0.0,0.0,0.0
+archived_rescore,N,3,N96,N,128000,round-05/stage-19/neon/data/states/Y_N96_N_128000.npz,0,0.0,0.0,0.0

@@ -1,0 +1,5 @@
+evidence_layer,job_id,center,seed,source,n,completed_segs,total_steps,total_guards,guard_reason,total_diff_bits,max_abs_diff,bitwise_exact,wall_sec,y_edges_diff_bits,M_edges_diff_bits,xi_edges_diff_bits,y_dense_diff_bits,M_dense_diff_bits,xi_dense_diff_bits,y_fine_diff_bits,M_fine_diff_bits,xi_fine_diff_bits
+native_replay,Y_N96_C_96000,2,N96,C,96000,20,1920000,0,0,0,0.0,True,50.881,0,0,0,0,0,0,0,0,0
+native_replay,Y_N96_C_128000,2,N96,C,128000,20,2560000,0,0,0,0.0,True,68.706,0,0,0,0,0,0,0,0,0
+native_replay,Y_N96_N_96000,3,N96,N,96000,20,1920000,0,0,0,0.0,True,49.445,0,0,0,0,0,0,0,0,0
+native_replay,Y_N96_N_128000,3,N96,N,128000,20,2560000,0,0,0,0.0,True,67.193,0,0,0,0,0,0,0,0,0
