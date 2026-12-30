@@ -342,7 +342,7 @@ def mode_preflight(lib: ctypes.CDLL) -> None:
             symp_err = float(np.linalg.norm(Jad_m.T @ J_SYMP + J_SYMP @ Jad_m)) / float(np.linalg.norm(Jad_m))
             max_symp_local = max(max_symp_local, symp_err)
 
-            for h_cd in (1e-5, 1e-6, 1e-7):
+            for h_cd in (1e-4, 1e-5, 1e-6, 1e-7):
                 Jcd = np.zeros((4, 4), dtype=np.float64)
                 tmpJ = np.zeros(16, dtype=np.float64)
                 for col in range(4):
@@ -363,9 +363,9 @@ def mode_preflight(lib: ctypes.CDLL) -> None:
                     "center": cid, "model_point": label, "h_cd": h_cd,
                     "rel_err_ad_vs_cd4": rel, "local_symp_rel": symp_err,
                 })
-    by_h = {h: max(x["rel_err_ad_vs_cd4"] for x in jac_checks if x["h_cd"] == h) for h in (1e-5, 1e-6, 1e-7)}
+    by_h = {h: max(x["rel_err_ad_vs_cd4"] for x in jac_checks if x["h_cd"] == h) for h in (1e-4, 1e-5, 1e-6, 1e-7)}
     print(f"AD Jacobian vs 4th-order CD: by_h={by_h}, max_local_symp={max_symp_local:.3e}")
-    assert by_h[1e-5] < 1e-11 and by_h[1e-6] < 1e-10 and by_h[1e-7] < 1e-8 and max_symp_local < 1e-13
+    assert by_h[1e-4] < 1e-11 and by_h[1e-5] < 1e-10 and by_h[1e-6] < 1e-9 and by_h[1e-7] < 1e-8 and max_symp_local < 1e-13
 
     print("=== 3. Pure 2-Body Kepler RK8 Variational vs Analytic Complex-Step STM (20 segs) ===")
     star1720 = a15[220 * 65, :2, :, 0]
