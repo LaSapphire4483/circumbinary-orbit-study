@@ -1,0 +1,22 @@
+{
+  "timestamp_perth": "2026-12-30T23:43:26+08:00",
+  "total_runs_analyzed": 136,
+  "completed_runs": 134,
+  "guard_stopped_runs": 2,
+  "guard_stopped_list": [
+    "j1_w-_96000_r00 (seg 1726, ecc>0.44)",
+    "j1_w-_128000_r00 (seg 1727, ecc>0.44)"
+  ],
+  "reused_s20_runs": 20,
+  "fresh_s21_runs": 116,
+  "all_completed_qualified_common": false,
+  "max_col_rel_completed": 4.104365456755422e-05,
+  "max_grid_D_rel_completed": 1849966848.6377695,
+  "max_rho2_id_err_primary": 6.661338147750939e-16,
+  "max_rho2_id_err_ctrl": 4.440892098500626e-16,
+  "max_symp_1740_completed": 2.124424258862058e+84,
+  "max_mandatory_replay_abs_dq": 7.973284976703354e-09,
+  "max_first10_rel_xi": 6.92891928970294e-11,
+  "max_Cq_identity_err": 1.6826817716975029e-15,
+  "max_Cln_identity_err": 1.27675647831893e-15
+}

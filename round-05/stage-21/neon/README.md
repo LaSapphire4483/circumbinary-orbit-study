@@ -1,0 +1,10 @@
+# Round 05 Stage 21 (Neon Independent Archive)
+
+- **Chinese Final Report**: [report.zh.md](report.zh.md)
+- **English Final Report**: [report.en.md](report.en.md)
+- **Part A Verdicts & Stage 20 Corrections**: [verdict_A.zh.md](verdict_A.zh.md) | [verdict_A.en.md](verdict_A.en.md) | [corrections/](corrections/)
+- **Preregistrations**: [preregistration_A.zh.md](preregistration_A.zh.md) | [preregistration_A.en.md](preregistration_A.en.md) | [preregistration_B.zh.md](preregistration_B.zh.md) | [preregistration_B.en.md](preregistration_B.en.md)
+- **Seals**: [seal_A_prereg.txt](seal_A_prereg.txt) (`0d8dc70`) → [seal_A_final.txt](seal_A_final.txt) (`2228b43`) → [seal_B_prereg.txt](seal_B_prereg.txt) (`57338da`) → [seal_final.txt](seal_final.txt)
+- **Source Code**: [src/](src/) (`rk8_s21.c`, `run_s21_a.py`, `run_s21_a_v2.py`, `fix_s20_reports.py`, `fix_s20_reports_v2.py`, `run_s21_b.py`, `run_s21_b_v2.py`, `plot_s21.py`, `build_and_verify_reports.py`)
+- **Data & Raw Runs**: [data/](data/) (`116` fresh `.npz` runs under `data/runs/` + full Part A & Part B CSV/JSON tables)
+- **Figures**: [figures/](figures/) (`fig1`–`fig4`)

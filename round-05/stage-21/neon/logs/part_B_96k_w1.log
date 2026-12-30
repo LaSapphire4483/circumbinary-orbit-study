@@ -1,0 +1,47 @@
+[WAVE] grid=96000, slice=[0:29] (29/58 fresh runs), workers=4
+  done j0_ref_96000_r04             wall= 73.28s skip=False guards=0
+  done j0_ref_96000_r01             wall= 74.66s skip=False guards=0
+  done j0_ref_96000_r24             wall= 74.81s skip=False guards=0
+  done j0_ref_96000_r08             wall= 75.76s skip=False guards=0
+  done j1_ref_96000_r01             wall= 71.70s skip=False guards=0
+  done j1_ref_96000_r04             wall= 70.79s skip=False guards=0
+  done j1_ref_96000_r16             wall= 70.44s skip=False guards=0
+  done j1_ref_96000_r08             wall= 75.25s skip=False guards=0
+  done j1_mS-_96000_r00             wall= 47.83s skip=False guards=0
+  done j1_ref_96000_late            wall= 61.83s skip=False guards=0
+  done j1_ref_96000_early           wall= 62.97s skip=False guards=0
+  done j1_ref_96000_r24             wall= 74.97s skip=False guards=0
+  done j1_mS+_96000_r00             wall= 50.54s skip=False guards=0
+  done j1_mS-_96000_r16             wall= 70.17s skip=False guards=0
+  done j1_mS-_96000_r32             wall= 73.48s skip=False guards=0
+  done j1_mS+_96000_r16             wall= 75.06s skip=False guards=0
+  done j1_mL-_96000_r00             wall= 48.69s skip=False guards=0
+  done j1_mS+_96000_r32             wall= 73.33s skip=False guards=0
+  done j1_mL-_96000_r16             wall= 71.03s skip=False guards=0
+  done j1_mL+_96000_r00             wall= 45.76s skip=False guards=0
+  done j1_mL-_96000_r32             wall= 73.27s skip=False guards=0
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/pyenv/versions/3.12.16/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-21/neon/src/run_s21_b_v2.py", line 549, in _run_one_job
+    assert rc == 0 and comp.value == 20 and gh.value == 0 and gr.value == 0, (
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Run failed: j1_w-_96000_r00 rc=0 comp=6 gh=1 gr=8
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-21/neon/src/run_s21_b_v2.py", line 1194, in <module>
+    main()
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-21/neon/src/run_s21_b_v2.py", line 1188, in main
+    run_wave(args.grid, args.start_idx, args.end_idx, args.workers)
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-21/neon/src/run_s21_b_v2.py", line 602, in run_wave
+    for res in pool.imap_unordered(_run_one_job, jobs, chunksize=1):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyenv/versions/3.12.16/lib/python3.12/multiprocessing/pool.py", line 873, in next
+    raise value
+AssertionError: Run failed: j1_w-_96000_r00 rc=0 comp=6 gh=1 gr=8

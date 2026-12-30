@@ -1,0 +1,14 @@
+[WAVE] grid=128000, slice=[46:58] (12/58 fresh runs), workers=4
+  done j3_mL+_128000_r00            wall= 65.69s skip=False comp=20 guards=0 reason=0
+  done j3_mL-_128000_r00            wall= 66.29s skip=False comp=20 guards=0 reason=0
+  done j3_mL-_128000_r32            wall= 97.91s skip=False comp=20 guards=0 reason=0
+  done j3_mL-_128000_r16            wall=100.39s skip=False comp=20 guards=0 reason=0
+  done j3_w-_128000_r00             wall= 61.18s skip=False comp=20 guards=0 reason=0
+  done j3_mL+_128000_r16            wall= 95.42s skip=False comp=20 guards=0 reason=0
+  done j3_mL+_128000_r32            wall= 99.39s skip=False comp=20 guards=0 reason=0
+  done j3_w-_128000_r16             wall= 95.53s skip=False comp=20 guards=0 reason=0
+  done j3_w+_128000_r00             wall= 64.53s skip=False comp=20 guards=0 reason=0
+  done j3_w-_128000_r32             wall=101.35s skip=False comp=20 guards=0 reason=0
+  done j3_w+_128000_r16             wall=100.93s skip=False comp=20 guards=0 reason=0
+  done j3_w+_128000_r32             wall= 97.96s skip=False comp=20 guards=0 reason=0
+[WAVE DONE] grid=128000 slice=[46:58] total wall=294.02s

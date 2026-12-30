@@ -1,0 +1,22 @@
+[WAVE] grid=96000, slice=[38:58] (20/58 fresh runs), workers=4
+  done j3_mS-_96000_r00             wall= 47.46s skip=False comp=20 guards=0 reason=0
+  done j3_ref_96000_late            wall= 62.23s skip=False comp=20 guards=0 reason=0
+  done j3_ref_96000_early           wall= 63.72s skip=False comp=20 guards=0 reason=0
+  done j3_mS-_96000_r16             wall= 73.79s skip=False comp=20 guards=0 reason=0
+  done j3_mS+_96000_r00             wall= 48.67s skip=False comp=20 guards=0 reason=0
+  done j3_mS-_96000_r32             wall= 74.60s skip=False comp=20 guards=0 reason=0
+  done j3_mS+_96000_r16             wall= 75.33s skip=False comp=20 guards=0 reason=0
+  done j3_mS+_96000_r32             wall= 70.04s skip=False comp=20 guards=0 reason=0
+  done j3_mL-_96000_r00             wall= 48.80s skip=False comp=20 guards=0 reason=0
+  done j3_mL+_96000_r00             wall= 48.01s skip=False comp=20 guards=0 reason=0
+  done j3_mL-_96000_r16             wall= 75.49s skip=False comp=20 guards=0 reason=0
+  done j3_mL-_96000_r32             wall= 74.46s skip=False comp=20 guards=0 reason=0
+  done j3_mL+_96000_r16             wall= 73.55s skip=False comp=20 guards=0 reason=0
+  done j3_w-_96000_r00              wall= 47.98s skip=False comp=20 guards=0 reason=0
+  done j3_mL+_96000_r32             wall= 76.84s skip=False comp=20 guards=0 reason=0
+  done j3_w-_96000_r16              wall= 71.28s skip=False comp=20 guards=0 reason=0
+  done j3_w+_96000_r00              wall= 48.29s skip=False comp=20 guards=0 reason=0
+  done j3_w-_96000_r32              wall= 75.69s skip=False comp=20 guards=0 reason=0
+  done j3_w+_96000_r16              wall= 73.58s skip=False comp=20 guards=0 reason=0
+  done j3_w+_96000_r32              wall= 73.45s skip=False comp=20 guards=0 reason=0
+[WAVE DONE] grid=96000 slice=[38:58] total wall=358.44s
