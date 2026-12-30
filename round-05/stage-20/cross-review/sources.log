@@ -1,0 +1,11 @@
+ZIP, private git and Codex files correspond 87
+round-05/stage-20/neon/seal_A_final.txt 36 differs from final []
+round-05/stage-20/neon/seal_A_prereg.txt 4 differs from final []
+round-05/stage-20/neon/seal_B_prereg.txt 4 differs from final []
+round-05/stage-20/neon/seal_final.txt 103 differs from final []
+Neon final 20bda5be606ae3d6e49eae189e39f145d35651c4 104 4d12eea17350b6903f92d53c530df9a03ccb9ab06a759052c88ed81281953167
+412e7341b 5 files preregistration_A.en.md,preregistration_A.zh.md,src/fix_s18_s19_reports.py,src/run_s20_a.py
+d905cb5c5 32 files src/fix_s18_s19_reports_v2.py
+fcedc5cf4 5 files preregistration_B.en.md,preregistration_B.zh.md,src/rk8_s20.c,src/run_s20_b.py
+20bda5be6 62 files src/plot_s20.py,src/run_s20_b_v2.py
+Changed seals 4

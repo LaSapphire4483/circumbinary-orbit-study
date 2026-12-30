@@ -1,0 +1,15 @@
+200 /workspace/project-r05/round-05/stage-12/shared/cells.sha256
+400 /workspace/project-r05/round-05/stage-15/shared/cells.sha256
+132 unique inputs, 64 signed pairs, 264 paths, 591360000 steps, sha256 eb697814d922a8c93183a436b563d54e29210c1c59b687c7c0fbe3aafd21eef1
+Exact regeneration, original centres and direct pairs verified
+All ephemeris blocks and released inputs verified
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.14 1.17.0 2.3.5 2.2.3
+336 exact
+528 exact
+pilot {'model': 'K', 'n': 96000, 'elapsed': np.float64(0.05725962799988338), 'matrix': np.float64(4.831039849817802e-12), 'nominal': np.float64(5.677160314568947e-12)}
+pilot {'model': 'Y', 'n': 96000, 'elapsed': np.float64(0.4643545680009993), 'exact': True, 'maxabs': np.float64(0.0)}
+pilot {'model': 'Yminus10', 'n': 96000, 'elapsed': np.float64(0.5991197029979958)}
+pilot {'model': 'K', 'n': 128000, 'elapsed': np.float64(0.07588859399766079), 'matrix': np.float64(6.3866963605514256e-12), 'nominal': np.float64(8.099672837725971e-12)}
+pilot {'model': 'Y', 'n': 128000, 'elapsed': np.float64(0.594479974002752), 'exact': True, 'maxabs': np.float64(0.0)}
+pilot {'model': 'Yminus10', 'n': 128000, 'elapsed': np.float64(0.7424890729998879)}
+PASSED

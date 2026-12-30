@@ -1,0 +1,21 @@
+part  result
+S1    no         4
+      yes       36
+S2    no         6
+      yes        4
+T1    yes        4
+T2    no         1
+      yes        4
+dtype: int64
+part  center window                 test samples result  note
+  T2       3 trough        QaloneWithin2    0000     no      
+  S1       2   1740 qLinearWithinQuarter      00     no      
+  S2       2   1740           Pdominates       0     no mixed
+  S2       2   1740   normalLengthLarger      00     no      
+  S1       3   1740 qLinearWithinQuarter      00     no      
+  S2       3   1740           Pdominates       0     no mixed
+  S2       3   1740   normalLengthLarger      00     no      
+  S1       2   late qLinearWithinQuarter      00     no      
+  S2       2   late           Pdominates       0     no mixed
+  S1       3   late qLinearWithinQuarter      00     no      
+  S2       3   late           Pdominates       0     no mixed

@@ -1,0 +1,7 @@
+096ccaac5c4337c550ff42c314d36a235db3fe04 2026-12-30T19:11:45+08:00 Register timing, strength and propagation hypotheses before new data
+73fa7d8f00b319234545273d33c01df55e4c8ccc 2026-12-30T19:13:14+08:00 Retain rejected off-epoch pilot fixture before any production step
+cbe5d657eff94b3f2495e1d4387a4c0c5a92cada 2026-12-30T19:13:47+08:00 Validate coupled DOP853, off-path source actions, null switch and exact endpoint pilot
+e5dbc2524ade079dc22828deb17d059ae42f930f 2026-12-30T19:16:32+08:00 Seal all 24 native integrations, both propagated splits and dense samples before scoring
+3252176ae461f2e81e42458c8b397fb225eb6321 2026-12-30T19:17:09+08:00 Score registered timing, strengths and two pathway tests before diagnostics
+a29af878544b8dc84dcd02b44ef350bac6407481 2026-12-30T19:17:09+08:00 Delimit post hoc local rate budget on the fixed path
+ba3a8a7c50de38a88e361833456af8ac24568288 2026-12-30T19:18:36+08:00 Record post hoc rate analysis and define a two-segment cadence check after coarse comparison

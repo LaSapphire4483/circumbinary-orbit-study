@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/stage20-codex/round-05/stage-20/codex/solver.py", line 69, in <module>
+    if __name__=='__main__':pilot20()
+                            ^^^^^^^^^
+  File "/workspace/stage20-codex/round-05/stage-20/codex/solver.py", line 54, in pilot20
+    local_source_checks()
+  File "/workspace/stage20-codex/round-05/stage-20/codex/solver.py", line 34, in local_source_checks
+    assert lib.rhs20(address(q),address(bg),f,*map(address,[w,out,audit]))==0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

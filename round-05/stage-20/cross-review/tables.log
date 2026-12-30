@@ -1,0 +1,16 @@
+                  N        maxabs        scaled  missing
+table                                                   
+C_geom          552  0.000000e+00  0.000000e+00        0
+C_mid           184  0.000000e+00  0.000000e+00        0
+C_paths         368  7.275958e-12  7.275955e-12        0
+C_timing          8  0.000000e+00  0.000000e+00        0
+N_geom_edges    480  7.241827e-09  7.241102e-09        0
+N_geom_metrics   96  6.109730e-09  6.108737e-09        0
+N_mid            32  1.720846e-14  1.153270e-14        0
+N_paths_decomp   64  1.862645e-09  1.091377e-11        0
+N_paths_edges   320  4.365575e-11  1.455191e-11        0
+N_timing          8  7.105427e-15  1.683212e-16        0
+N_twin            4  0.000000e+00  0.000000e+00        0
+Empty DataFrame
+Columns: [table, N, metric, source, maxabs, scaled, missing]
+Index: []

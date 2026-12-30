@@ -1,0 +1,12 @@
+ order  trees  failures  max_abs
+     1      1         0 0.000000
+     2      1         0 0.000000
+     3      2         0 0.000000
+     4      4         0 0.000000
+     5      9         0 0.000000
+     6     20         0 0.000000
+     7     48         0 0.000000
+     8    115         0 0.000000
+     9    286       286 0.000026
+preflight numeric matches 12
+guard comparisons 16 steps 35840000

@@ -1,0 +1,10 @@
+      sum  size
+lang           
+en    231   236
+zh    231   236
+lang  line                 key metric   printed      raw        change  last_digits  rounded
+  zh    51   N96_C_96000_32000  G_min 0.0002607 0.000261  7.096567e-07     7.096567    False
+  zh    52  N96_C_128000_32000  G_min 0.0002607 0.000261  7.096565e-07     7.096565    False
+  zh    53 N96_C_128000_128000  G_min 0.0002607 0.000261  7.093303e-07     7.093303    False
+  zh    78         1740_C128_C rho_05   0.01609 0.016085 -5.402268e-06     0.540227    False
+  zh    82         late_C128_C  rho_1   0.01778 0.017775 -5.061970e-06     0.506197    False

@@ -1,0 +1,16 @@
+finite maxima {('C128', 'C', 96000): 0.05782583053211253, ('C128', 'C', 128000): 0.08949206266419557, ('C128', 'N', 96000): 0.025462208171358858, ('C128', 'N', 128000): 0.008930621753026342, ('N96', 'C', 96000): 3.8600961507702736, ('N96', 'C', 128000): 1.2696134157716743, ('N96', 'N', 96000): 0.27453621836535047, ('N96', 'N', 128000): 0.10165874380435116} max delta 2.075878531571096e-14
+episodes 446 exits 434 returns 430 ratios 1.8277203526650965e-05 err 3.552713678800501e-15
+stage18.report.en.md 213 213 other differences []
+stage18.report.zh.md 218 218 other differences []
+stage19.report.en.md 143 143 other differences []
+stage19.report.zh.md 159 159 other differences []
+                        doc  links broken  reported  changes wrong_before body_mismatch
+       stage18.report.en.md     25               25        3           []            []
+       stage18.report.zh.md     25               25        3           []            []
+stage18_errata_update.en.md      3                3        0           []            []
+stage18_errata_update.zh.md      3                3        0           []            []
+       stage19.report.en.md     29               29       11           []            []
+       stage19.report.zh.md     31               31       14           []            []
+       stage19_errata.en.md     12               12        0           []            []
+       stage19_errata.zh.md     12               12        0           []            []
+{'match_script': 0, 'match_seal': 7}

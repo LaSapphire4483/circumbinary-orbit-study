@@ -1,0 +1,10 @@
+2026-12-30T21:38:41 0 {'center': 2, 'seed': 'N96', 'source': 'C', 'n': 96000, 'label': 'L0', 'steps': 1920000, 'guards': 0, 'arrays': 9, 'different': 0, 'changed': '', 'maxabs': 0.0}
+2026-12-30T21:39:36 1 {'center': 3, 'seed': 'N96', 'source': 'N', 'n': 96000, 'label': 'L0', 'steps': 1920000, 'guards': 0, 'arrays': 9, 'different': 0, 'changed': '', 'maxabs': 0.0}
+2026-12-30T21:39:55 2 {'center': 2, 'seed': 'N96', 'source': 'C', 'n': 128000, 'label': 'L0', 'steps': 2560000, 'guards': 0, 'arrays': 9, 'different': 0, 'changed': '', 'maxabs': 0.0}
+2026-12-30T21:42:01 3 {'center': 3, 'seed': 'N96', 'source': 'N', 'n': 128000, 'label': 'L0', 'steps': 2560000, 'guards': 0, 'arrays': 9, 'different': 0, 'changed': '', 'maxabs': 0.0}
+2026-12-30T21:43:12 4 {'center': 1, 'seed': 'C128', 'source': 'N', 'n': 96000, 'label': 'twopath', 'steps': 1920000, 'guards': 0, 'arrays': 2, 'different': 0, 'changed': '', 'maxabs': 0.0}
+2026-12-30T21:46:19 5 {'center': 2, 'seed': 'N96', 'source': 'C', 'n': 96000, 'label': 'twopath', 'steps': 1920000, 'guards': 0, 'arrays': 2, 'different': 0, 'changed': '', 'maxabs': 0.0}
+2026-12-30T21:47:37 6 {'center': 3, 'seed': 'N96', 'source': 'N', 'n': 96000, 'label': 'twopath', 'steps': 1920000, 'guards': 0, 'arrays': 2, 'different': 0, 'changed': '', 'maxabs': 0.0}
+2026-12-30T21:54:21 7 {'center': 1, 'seed': 'C128', 'source': 'N', 'n': 128000, 'label': 'twopath', 'steps': 2560000, 'guards': 0, 'arrays': 2, 'different': 0, 'changed': '', 'maxabs': 0.0}
+2026-12-30T21:54:21 8 {'center': 2, 'seed': 'N96', 'source': 'C', 'n': 128000, 'label': 'twopath', 'steps': 2560000, 'guards': 0, 'arrays': 2, 'different': 0, 'changed': '', 'maxabs': 0.0}
+2026-12-30T21:57:14 9 {'center': 3, 'seed': 'N96', 'source': 'N', 'n': 128000, 'label': 'twopath', 'steps': 2560000, 'guards': 0, 'arrays': 2, 'different': 0, 'changed': '', 'maxabs': 0.0}
