@@ -1,0 +1,24 @@
+zh 21 verified extracts and both figures
+en 21 verified extracts and both figures
+Replays verified
+200 /workspace/project-r05/round-05/stage-12/shared/cells.sha256
+400 /workspace/project-r05/round-05/stage-15/shared/cells.sha256
+23 /workspace/stage19-review/snapshot/round-05/stage-19/neon/seal_A_final.txt
+4 /workspace/stage19-review/snapshot/round-05/stage-19/neon/seal_A_prereg.txt
+4 /workspace/stage19-review/snapshot/round-05/stage-19/neon/seal_B_prereg.txt
+71 /workspace/stage19-review/snapshot/round-05/stage-19/neon/seal_final.txt
+Codex zip, bytes and git checked b'321d0b252995db8b26b35979806275cd02d86643'
+d21924c98c9d996452884de8bdd87400a1fe8dec ['round-05/stage-19/neon/preregistration_A.en.md', 'round-05/stage-19/neon/preregistration_A.zh.md', 'round-05/stage-19/neon/seal_A_prereg.txt']
+64725d016b9bf516b149795adbb1e9dce6c4ad2b ['round-05/stage-19/neon/corrections/stage18.report.en.md', 'round-05/stage-19/neon/corrections/stage18.report.zh.md', 'round-05/stage-19/neon/corrections/stage18_errata.en.md']
+d7375ac8c9f8381591d269570b259e9dad94d002 ['round-05/stage-19/neon/preregistration_B.en.md', 'round-05/stage-19/neon/preregistration_B.zh.md', 'round-05/stage-19/neon/seal_B_prereg.txt']
+c1f0cccd16392f039a4309b5575f08d1c9b72b39 ['round-05/stage-19/neon/seal_B_prereg.txt', 'round-05/stage-19/neon/src/run_s19_b.py']
+2105cb5d5bd2930c2eac3c874b323bb4e5045579 ['round-05/stage-19/neon/seal_B_prereg.txt', 'round-05/stage-19/neon/src/run_s19_b.py']
+e56d65b1c68fe1a65240fbb73f6b21db99de5658 ['round-05/stage-19/neon/seal_B_prereg.txt', 'round-05/stage-19/neon/src/run_s19_b.py']
+8befca2a1b2ef062b71fef97a3d87c6f4a7c6c05 ['round-05/stage-19/neon/seal_B_prereg.txt', 'round-05/stage-19/neon/src/run_s19_b.py']
+2011918683792d17f39e0b2776b871e9cd9a146a ['round-05/stage-19/neon/seal_B_prereg.txt', 'round-05/stage-19/neon/src/run_s19_b.py']
+ff429d596946a3f123861aee5e4bc6007d2cd5f6 ['round-05/stage-19/neon/seal_B_prereg.txt', 'round-05/stage-19/neon/src/run_s19_b.py']
+fde00b61340e814775a8211fbb3f2fc35dc308c9 ['round-05/stage-19/neon/README.md', 'round-05/stage-19/neon/data/b1_1730_1740_decompose.csv', 'round-05/stage-19/neon/data/b1_trough_cadences.csv']
+d21924c seal_A_prereg same as final? True
+64725d0 seal_A_final same as final? True
+ff429d5 seal_B_prereg same as final? True
+fde00b61340e814775a8211fbb3f2fc35dc308c9 seal_final same as final? True

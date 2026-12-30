@@ -1,0 +1,10 @@
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.14 1.17.0 2.3.5 2.2.3
+336 exact
+528 exact
+pilot {'model': 'K', 'n': 96000, 'elapsed': np.float64(0.05933293199996115), 'matrix': np.float64(4.831039849817802e-12), 'nominal': np.float64(5.677160314568947e-12)}
+pilot {'model': 'Y', 'n': 96000, 'elapsed': np.float64(0.4480175140000142), 'exact': True, 'maxabs': np.float64(0.0)}
+pilot {'model': 'Yminus10', 'n': 96000, 'elapsed': np.float64(0.5587555890000431)}
+pilot {'model': 'K', 'n': 128000, 'elapsed': np.float64(0.07128849399998671), 'matrix': np.float64(6.3866963605514256e-12), 'nominal': np.float64(8.099672837725971e-12)}
+pilot {'model': 'Y', 'n': 128000, 'elapsed': np.float64(0.6006399440000223), 'exact': True, 'maxabs': np.float64(0.0)}
+pilot {'model': 'Yminus10', 'n': 128000, 'elapsed': np.float64(0.7992803520000393)}
+PASSED

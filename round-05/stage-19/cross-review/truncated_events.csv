@@ -1,0 +1,9 @@
+model,j,n,kind,listed,actual
+Yminus10,0,96000,exit,20,85
+Yminus10,0,96000,reentry,20,85
+Yminus10,0,128000,exit,20,85
+Yminus10,0,128000,reentry,20,85
+Yminus10,1,96000,exit,20,88
+Yminus10,1,96000,reentry,20,88
+Yminus10,1,128000,exit,20,88
+Yminus10,1,128000,reentry,20,88

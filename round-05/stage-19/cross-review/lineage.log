@@ -1,0 +1,20 @@
+Neon B snapshots 7 all manifest checks valid, preregistration text and C source unchanged
+d7375ac 2026-12-30T09:54:09Z 4096 assert max_jac_rel < 1e-10 and max_symp_local < 1e-13 / assert max_kep_y_err < 1e-11 and max_kep_M_err < 1e-11 / assert e_bits == 0 and d_bits == 0 and symp1 < 1e-11 and col_rel < 1e-12
+c1f0ccc 2026-12-30T09:55:40Z 4096 assert max_jac_rel < 1e-10 and max_symp_local < 1e-13 / assert max_kep_y_err < 1e-11 and max_kep_M_err < 1e-11 / assert e_bits == 0 and d_bits == 0 and symp1 < 1e-11 and col_rel < 1e-12
+2105cb5 2026-12-30T09:56:31Z 4096 assert by_h[1e-5] < 1e-11 and by_h[1e-6] < 1e-10 and by_h[1e-7] < 1e-8 and max_symp_local < 1e-13 / assert max_kep_y_err < 1e-11 and max_kep_M_err < 1e-11 / assert e_bits == 0 and d_bits == 0 and symp1 < 1e-11 and col_rel < 1e-12
+e56d65b 2026-12-30T09:57:20Z 4096 assert by_h[1e-4] < 1e-11 and by_h[1e-5] < 1e-10 and by_h[1e-6] < 1e-9 and by_h[1e-7] < 1e-8 and max_symp_local < 1e-13 / assert max_kep_y_err < 1e-11 and max_kep_M_err < 1e-11 / assert e_bits == 0 and d_bits == 0 and symp1 < 1e-11 and col_rel < 1e-12
+8befca2 2026-12-30T09:58:32Z 96000 assert by_h[1e-4] < 1e-11 and by_h[1e-5] < 1e-10 and by_h[1e-6] < 1e-9 and by_h[1e-7] < 1e-8 and max_symp_local < 1e-13 / assert max_kep_y_err < 1e-11 and max_kep_M_err < 1e-11 / assert e_bits == 0 and d_bits == 0 and symp1 < 1e-11 and col_rel < 1e-12
+2011918 2026-12-30T09:59:50Z 96000 assert by_h[1e-4] < 1e-11 and by_h[1e-5] < 1e-10 and by_h[1e-6] < 1e-9 and by_h[1e-7] < 1e-8 and max_symp_local < 1e-13 / assert max_kep_y_err < 1e-9 and max_kep_M_err < 1e-8 / assert e_bits == 0 and d_bits == 0 and symp1 < 1e-11 and col_rel < 1e-12
+ff429d5 2026-12-30T10:01:19Z 96000 assert by_h[1e-4] < 1e-11 and by_h[1e-5] < 1e-10 and by_h[1e-6] < 1e-9 and by_h[1e-7] < 1e-8 and max_symp_local < 1e-13 / assert max_kep_y_err < 1e-9 and max_kep_M_err < 1e-8 / assert e_bits == 0 and d_bits == 0 and symp1 < 1e-7 and col_rel < 1e-8
+Codex 19a5513 2 unchanged
+Codex 6e91181 3 unchanged
+Codex 69eb370 17 unchanged
+Order 1 trees 1 failed 0
+Order 2 trees 1 failed 0
+Order 3 trees 2 failed 0
+Order 4 trees 4 failed 0
+Order 5 trees 9 failed 0
+Order 6 trees 20 failed 0
+Order 7 trees 48 failed 0
+Order 8 trees 115 failed 0
+Order 9 trees 286 failed 286

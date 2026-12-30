@@ -1,0 +1,24 @@
+Raw archivals 144 troughs 32 gates 36 max order diff 2.1350889859717004e-06
+team  center seed source   epoch    spread  mid_max  mid_alt_max   min_signal     Emax  eligible  closure
+   C       2  N96      C    1730 13.068408 0.936545     0.936544 7.919148e-11 1.258580     False    False
+   C       2  N96      C    1740  1.046834 0.014086     0.014086 1.289838e-08 0.140094      True     True
+   C       2  N96      C rms5120  1.024061 0.008008     0.008008 1.168625e-08 0.133480      True     True
+   C       3  N96      N    1730  1.120635 0.273732     0.273732 1.778641e-09 1.104477     False    False
+   C       3  N96      N    1740  1.017512 0.049221     0.049221 1.651061e-08 0.119825      True     True
+   C       3  N96      N rms5120  1.013223 0.049999     0.049999 1.356952e-08 0.115999      True     True
+   N       2  N96      C    1730  1.350801 0.745104     0.745104 4.320254e-11 0.963821     False    False
+   N       2  N96      C    1740  1.001974 0.003401     0.003401 1.342990e-08 0.106224      True     True
+   N       2  N96      C rms5120  1.001000 0.003065     0.003065 1.194919e-08 0.102156      True     True
+   N       3  N96      N    1730  1.005665 0.022619     0.022619 1.849178e-09 0.963254      True    False
+   N       3  N96      N    1740  1.003101 0.005756     0.005756 1.654358e-08 0.106136      True     True
+   N       3  N96      N rms5120  1.001934 0.005160     0.005160 1.359039e-08 0.102103      True     True
+Cells both languages 16 changes 8
+stage18.report.en.md relative links 24 broken []
+stage18.report.zh.md relative links 24 broken []
+stage18_errata.en.md relative links 5 broken []
+stage18_errata.zh.md relative links 5 broken []
+Stage 18 aligned quantity
+canonical    59.379025
+velocity     60.299674
+Name: peak, dtype: float64
+64 cells 64 2.852214713982524e-07 0.010266740912900042

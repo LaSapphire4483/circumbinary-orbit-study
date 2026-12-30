@@ -1,0 +1,4 @@
+19a5513f9a20547bb13dd4656db510f91b3ae6db 2026-12-30T17:00:30+08:00 Register independent tangent, cancellation, transfer and paired intervention tests
+6e91181db3b9784d1eb4858d9d2a79908f17dc99 2026-12-30T17:03:10+08:00 Validate local derivatives, analytical monopole and native pilot before the 16 integrations
+69eb3704e93ac4119c338be30b50e15d1430a0d0 2026-12-30T17:04:24+08:00 Freeze Stage 19 trajectories and differential states before scoring
+fcf84807e3da59259354201e9dfe0afbff8e47a0 2026-12-30T17:06:24+08:00 Retain primary scoring and delimit the post hoc precision check
