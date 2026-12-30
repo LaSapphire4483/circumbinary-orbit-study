@@ -1,0 +1,5 @@
+evidence_layer,center,seed,source,n,rate,n_G_valleys,valleys_closer_to_apo,n_G_peaks,peaks_closer_to_peri,n_apo,n_peri
+archived_rescore,2,N96,C,96000,32000,252,187,253,248,184,185
+archived_rescore,2,N96,C,128000,32000,252,187,253,248,184,185
+archived_rescore,3,N96,N,96000,32000,247,184,248,247,184,185
+archived_rescore,3,N96,N,128000,32000,247,184,248,247,184,185

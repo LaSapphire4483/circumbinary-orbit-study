@@ -1,0 +1,240 @@
+{
+  "timestamp_perth": "2026-12-30T22:47:22+08:00",
+  "wall_sec": 5.24,
+  "A1_twopath_rescore": {
+    "primary4_both_flip_codex": 10,
+    "primary4_both_flip_neon": 10,
+    "primary4_total": 16,
+    "primary4_nonflip_codex": [
+      {
+        "center": 0,
+        "seed": "C128",
+        "source": "C",
+        "window": "late",
+        "sign_E_r0": "+",
+        "sign_E_r1": "+"
+      },
+      {
+        "center": 0,
+        "seed": "C128",
+        "source": "C",
+        "window": "full",
+        "sign_E_r0": "+",
+        "sign_E_r1": "+"
+      },
+      {
+        "center": 1,
+        "seed": "C128",
+        "source": "N",
+        "window": "late",
+        "sign_E_r0": "+",
+        "sign_E_r1": "+"
+      },
+      {
+        "center": 1,
+        "seed": "C128",
+        "source": "N",
+        "window": "full",
+        "sign_E_r0": "+",
+        "sign_E_r1": "+"
+      },
+      {
+        "center": 2,
+        "seed": "N96",
+        "source": "C",
+        "window": "full",
+        "sign_E_r0": "+",
+        "sign_E_r1": "+"
+      },
+      {
+        "center": 3,
+        "seed": "N96",
+        "source": "N",
+        "window": "full",
+        "sign_E_r0": "+",
+        "sign_E_r1": "+"
+      }
+    ],
+    "primary4_nonflip_neon": [
+      {
+        "center": 0,
+        "seed": "C128",
+        "source": "C",
+        "window": "late",
+        "sign_E_r0": "+",
+        "sign_E_r1": "+"
+      },
+      {
+        "center": 0,
+        "seed": "C128",
+        "source": "C",
+        "window": "full",
+        "sign_E_r0": "+",
+        "sign_E_r1": "+"
+      },
+      {
+        "center": 1,
+        "seed": "C128",
+        "source": "N",
+        "window": "late",
+        "sign_E_r0": "+",
+        "sign_E_r1": "+"
+      },
+      {
+        "center": 1,
+        "seed": "C128",
+        "source": "N",
+        "window": "full",
+        "sign_E_r0": "+",
+        "sign_E_r1": "+"
+      },
+      {
+        "center": 2,
+        "seed": "N96",
+        "source": "C",
+        "window": "full",
+        "sign_E_r0": "+",
+        "sign_E_r1": "+"
+      },
+      {
+        "center": 3,
+        "seed": "N96",
+        "source": "N",
+        "window": "full",
+        "sign_E_r0": "+",
+        "sign_E_r1": "+"
+      }
+    ],
+    "boundary21_nonzero_both_flip_codex": 30,
+    "boundary21_nonzero_both_flip_neon": 30,
+    "boundary21_nonzero_total": 80,
+    "c128_c_1740_r1_proj_cancel_pct_codex": 94.45306020375493,
+    "c128_c_1740_r1_proj_cancel_pct_neon": 94.45245424926655,
+    "c128_c_1740_r1_vec_cancel_A_pct_neon": 99.97890998988849,
+    "c128_c_1740_r1_vec_cancel_B_pct_neon": 99.97891046113297,
+    "c128_c_1740_r1_rho1_neon": 0.017469033733534995,
+    "primary4_lt99p9_count_codex": 2,
+    "primary4_lt99p9_count_neon": 2,
+    "boundary21_lt99p9_count_codex": 12,
+    "boundary21_lt99p9_count_neon": 12,
+    "max_diff_vs_codex_paths_E": 1.8917489796876907e-10,
+    "max_diff_vs_codex_paths_P": 1.9281287677586079e-10,
+    "max_diff_vs_neon_decomp_E": 4.6497916628140956e-11,
+    "max_diff_vs_neon_decomp_P": 4.644107320928015e-11
+  },
+  "A2_native_replay": [
+    {
+      "evidence_layer": "native_replay",
+      "center": 0,
+      "seed": "C128",
+      "source": "C",
+      "n": 96000,
+      "rc": 0,
+      "completed_segs": 20,
+      "total_guards": 0,
+      "guard_reason": 0,
+      "total_steps": 1920000,
+      "edges_80_diff_bits": 0,
+      "dense_48_diff_bits": 0,
+      "edges_80_max_abs_diff": 0.0,
+      "dense_48_max_abs_diff": 0.0,
+      "wall_sec": 183.413,
+      "archived_npz_sha256": "46ad9c381d1cef6ce5372d911fc69fcc417292d7316ee1391a721168a30a2d6b"
+    },
+    {
+      "evidence_layer": "native_replay",
+      "center": 0,
+      "seed": "C128",
+      "source": "C",
+      "n": 128000,
+      "rc": 0,
+      "completed_segs": 20,
+      "total_guards": 0,
+      "guard_reason": 0,
+      "total_steps": 2560000,
+      "edges_80_diff_bits": 0,
+      "dense_48_diff_bits": 0,
+      "edges_80_max_abs_diff": 0.0,
+      "dense_48_max_abs_diff": 0.0,
+      "wall_sec": 242.756,
+      "archived_npz_sha256": "c7aa99b068e076f84239ab0a51c2e5718f82f5065a1df3b63492a239714d4834"
+    },
+    {
+      "evidence_layer": "native_replay",
+      "center": 3,
+      "seed": "N96",
+      "source": "N",
+      "n": 96000,
+      "rc": 0,
+      "completed_segs": 20,
+      "total_guards": 0,
+      "guard_reason": 0,
+      "total_steps": 1920000,
+      "edges_80_diff_bits": 0,
+      "dense_48_diff_bits": 0,
+      "edges_80_max_abs_diff": 0.0,
+      "dense_48_max_abs_diff": 0.0,
+      "wall_sec": 185.258,
+      "archived_npz_sha256": "1b8833ffb72105d523ccb8de6202fcac6122005b9ded9513f211e7b03021b0ad"
+    },
+    {
+      "evidence_layer": "native_replay",
+      "center": 3,
+      "seed": "N96",
+      "source": "N",
+      "n": 128000,
+      "rc": 0,
+      "completed_segs": 20,
+      "total_guards": 0,
+      "guard_reason": 0,
+      "total_steps": 2560000,
+      "edges_80_diff_bits": 0,
+      "dense_48_diff_bits": 0,
+      "edges_80_max_abs_diff": 0.0,
+      "dense_48_max_abs_diff": 0.0,
+      "wall_sec": 237.191,
+      "archived_npz_sha256": "c9312c4f9decf9c8084d967044c2765d11b938e694b45ef906d84f5756538d8e"
+    }
+  ],
+  "A3_errata_and_phase": {
+    "gmin_n96_c_verified_7dp": [
+      "0.0002614",
+      "0.0002614",
+      "0.0002614",
+      "0.0002614"
+    ],
+    "rho_c128_c_verified_5dp": [
+      "0.01608",
+      "0.01777"
+    ],
+    "n96_1740_a1_monotone_inc": [
+      true,
+      true
+    ],
+    "n96_n_128k_native_near_days_after_apo": 8.446114329515726,
+    "n96_n_128k_native_peak_days_from_peri": -3.272316546513946,
+    "n96_n_128k_native_main_days_from_apo": -11.58576939441424,
+    "n96_n_128k_native_sweep_deg": 293.60328629334515,
+    "n96_n_128k_32k_valleys_near_apo": "184/247",
+    "n96_n_128k_32k_peaks_near_peri": "247/248",
+    "n96_c_96k_native_bracket_codex_i": [
+      94266,
+      94267
+    ],
+    "n96_c_96k_native_bracket_neon_i": [
+      94267,
+      94268
+    ],
+    "max_r_diff_vs_posthoc_phase": 5.551115123125783e-17,
+    "max_apo_day_diff_vs_posthoc_phase": 1.7763568394002505e-15,
+    "max_peri_day_diff_vs_posthoc_phase": 3.552713678800501e-15,
+    "seven_version_all_verified_vs_A_history": true,
+    "alpha_ulp_diffs": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "s21_all_alpha_exact_roundtrip": true
+  }
+}

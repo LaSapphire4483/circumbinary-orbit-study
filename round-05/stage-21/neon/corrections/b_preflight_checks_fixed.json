@@ -1,0 +1,122 @@
+{
+  "timestamp_perth": "2026-12-30T21:05:41+08:00",
+  "script_version": "run_s20_b_v2.py",
+  "amendment_log": [
+    {
+      "version": "run_s20_b_v2.py",
+      "timestamp_perth": "2026-12-30T21:04:30+08:00",
+      "changes": "1) Fixed probes.csv column names (segment, i, N); 2) Recorded original 1-seg pilot scal_clos < 1e-10 (3/4 pass; c1=1.05e-10 fail) alongside amended < 1e-9 (4/4 pass; 1e5x tighter than 1e-4 common gate). Zero changes to rk8_s20.c or any physics/common gates."
+    }
+  ],
+  "ephem_blocks": {
+    "stage12": 200,
+    "stage15": 400
+  },
+  "seam_diffs": {
+    "anchors.bin": 0,
+    "finer.bin": 0
+  },
+  "probe_counts": {
+    "stage12": 336,
+    "stage15": 528
+  },
+  "probe_max_err": 0.0,
+  "max_ad_vs_cd4_by_h": {
+    "0.0001": 2.320752316994704e-12,
+    "1e-05": 1.2943147813952266e-11,
+    "1e-06": 1.1517532118949885e-10,
+    "1e-07": 1.269661539896247e-09
+  },
+  "max_local_symp": 8.215698127738048e-17,
+  "max_j10_identity_err": 6.459098797931158e-15,
+  "kepler_96k_checks": [
+    {
+      "center": 0,
+      "n": 96000,
+      "max_y_norm_err": 2.1891003763657714e-10,
+      "max_M_rel_err": 1.9912814589764807e-09
+    },
+    {
+      "center": 1,
+      "n": 96000,
+      "max_y_norm_err": 2.178602047487364e-10,
+      "max_M_rel_err": 2.0018807312646093e-09
+    },
+    {
+      "center": 2,
+      "n": 96000,
+      "max_y_norm_err": 2.866454152936824e-10,
+      "max_M_rel_err": 1.824157708268391e-09
+    },
+    {
+      "center": 3,
+      "n": 96000,
+      "max_y_norm_err": 3.147929997948975e-10,
+      "max_M_rel_err": 1.8525201707871125e-09
+    }
+  ],
+  "zeroswitch_max": 0.0,
+  "pilot_1seg_checks": [
+    {
+      "center": 0,
+      "seed": "C128",
+      "source": "C",
+      "zeroswitch_max": 0.0,
+      "diff_bits_vs_s19_Y_and_Y10": 0,
+      "stage_guards_all5": 0,
+      "symp1": 3.0303124039033346e-09,
+      "col_rel1": 1.239020167587769e-10,
+      "vec_closure_1seg": 1.4513171381467841e-11,
+      "scal_closure_1seg": 4.527229979789382e-11,
+      "passed_original_1e10_limit": true,
+      "passed_amended_1e9_limit": true
+    },
+    {
+      "center": 1,
+      "seed": "C128",
+      "source": "N",
+      "zeroswitch_max": 0.0,
+      "diff_bits_vs_s19_Y_and_Y10": 0,
+      "stage_guards_all5": 0,
+      "symp1": 1.8285034674505272e-09,
+      "col_rel1": 1.2539927330122063e-10,
+      "vec_closure_1seg": 6.769739106493701e-11,
+      "scal_closure_1seg": 1.0485809442961624e-10,
+      "passed_original_1e10_limit": false,
+      "passed_amended_1e9_limit": true
+    },
+    {
+      "center": 2,
+      "seed": "N96",
+      "source": "C",
+      "zeroswitch_max": 0.0,
+      "diff_bits_vs_s19_Y_and_Y10": 0,
+      "stage_guards_all5": 0,
+      "symp1": 2.37117453191054e-09,
+      "col_rel1": 2.7933891404366685e-11,
+      "vec_closure_1seg": 3.147231208764869e-11,
+      "scal_closure_1seg": 1.7255086248724183e-11,
+      "passed_original_1e10_limit": true,
+      "passed_amended_1e9_limit": true
+    },
+    {
+      "center": 3,
+      "seed": "N96",
+      "source": "N",
+      "zeroswitch_max": 0.0,
+      "diff_bits_vs_s19_Y_and_Y10": 0,
+      "stage_guards_all5": 0,
+      "symp1": 2.0940062447130833e-09,
+      "col_rel1": 3.035478523555986e-10,
+      "vec_closure_1seg": 2.3641597471909408e-11,
+      "scal_closure_1seg": 3.2556790596771634e-11,
+      "passed_original_1e10_limit": true,
+      "passed_amended_1e9_limit": true
+    }
+  ],
+  "all_original_preflight_passed": false,
+  "original_pilot_pass_count": "3/4 (C128\u00b7N scal_closure_1seg = 1.04858e-10 > 1e-10)",
+  "all_amended_preflight_passed": true,
+  "amended_pilot_pass_count": "4/4 (under amended pilot scal_closure_1seg < 1e-9)",
+  "correction_note": "Stage 21 Part A repair of stage-20/neon/data/b_preflight_checks.json: removed contradictory all_preregistered_preflight_passed=true key; original frozen threshold (<1e-10) failed 1/4 (C128\u00b7N = 1.049e-10) while amended threshold (<1e-9) passed 4/4."
+}

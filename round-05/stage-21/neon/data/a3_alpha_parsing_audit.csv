@@ -1,0 +1,5 @@
+center,seed,source,alpha_roundtrip_hex,alpha_pandas_default_hex,ulp_diff_default_vs_roundtrip,abs_diff_default_vs_roundtrip,s21_starts_alpha_hex,s21_matches_roundtrip_exact
+0,C128,C,0x1.8f8ca1b28d9ebp-6,0x1.8f8ca1b28d9ebp-6,0,0.0,0x1.8f8ca1b28d9ebp-6,True
+1,C128,N,0x1.8f855e002ee13p-6,0x1.8f855e002ee13p-6,0,0.0,0x1.8f855e002ee13p-6,True
+2,N96,C,0x1.08a35478b5c82p-11,0x1.08a35478b5c82p-11,0,0.0,0x1.08a35478b5c82p-11,True
+3,N96,N,0x1.0782b34d521c0p-11,0x1.0782b34d521c0p-11,0,0.0,0x1.0782b34d521c0p-11,True

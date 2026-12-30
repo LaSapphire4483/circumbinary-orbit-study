@@ -1,0 +1,5 @@
+evidence_layer,center,seed,source,n,rc,completed_segs,total_guards,guard_reason,total_steps,edges_80_diff_bits,dense_48_diff_bits,edges_80_max_abs_diff,dense_48_max_abs_diff,wall_sec,archived_npz_sha256
+native_replay,0,C128,C,96000,0,20,0,0,1920000,0,0,0.0,0.0,183.413,46ad9c381d1cef6ce5372d911fc69fcc417292d7316ee1391a721168a30a2d6b
+native_replay,0,C128,C,128000,0,20,0,0,2560000,0,0,0.0,0.0,242.756,c7aa99b068e076f84239ab0a51c2e5718f82f5065a1df3b63492a239714d4834
+native_replay,3,N96,N,96000,0,20,0,0,1920000,0,0,0.0,0.0,185.258,1b8833ffb72105d523ccb8de6202fcac6122005b9ded9513f211e7b03021b0ad
+native_replay,3,N96,N,128000,0,20,0,0,2560000,0,0,0.0,0.0,237.191,c9312c4f9decf9c8084d967044c2765d11b938e694b45ef906d84f5756538d8e

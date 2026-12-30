@@ -1,0 +1,241 @@
+/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-21/neon/src/run_s21_a.py:93: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  df_pd_rt = pd.read_csv(S18_SH / "centers.csv", float_precision="round_trip")
+[A1] Running independent raw-array rescore across Codex & Neon Stage 20 archives...
+{
+  "primary4_both_flip_codex": 10,
+  "primary4_both_flip_neon": 10,
+  "primary4_total": 16,
+  "primary4_nonflip_codex": [
+    {
+      "center": 0,
+      "seed": "C128",
+      "source": "C",
+      "window": "late",
+      "sign_E_r0": "+",
+      "sign_E_r1": "+"
+    },
+    {
+      "center": 0,
+      "seed": "C128",
+      "source": "C",
+      "window": "full",
+      "sign_E_r0": "+",
+      "sign_E_r1": "+"
+    },
+    {
+      "center": 1,
+      "seed": "C128",
+      "source": "N",
+      "window": "late",
+      "sign_E_r0": "+",
+      "sign_E_r1": "+"
+    },
+    {
+      "center": 1,
+      "seed": "C128",
+      "source": "N",
+      "window": "full",
+      "sign_E_r0": "+",
+      "sign_E_r1": "+"
+    },
+    {
+      "center": 2,
+      "seed": "N96",
+      "source": "C",
+      "window": "full",
+      "sign_E_r0": "+",
+      "sign_E_r1": "+"
+    },
+    {
+      "center": 3,
+      "seed": "N96",
+      "source": "N",
+      "window": "full",
+      "sign_E_r0": "+",
+      "sign_E_r1": "+"
+    }
+  ],
+  "primary4_nonflip_neon": [
+    {
+      "center": 0,
+      "seed": "C128",
+      "source": "C",
+      "window": "late",
+      "sign_E_r0": "+",
+      "sign_E_r1": "+"
+    },
+    {
+      "center": 0,
+      "seed": "C128",
+      "source": "C",
+      "window": "full",
+      "sign_E_r0": "+",
+      "sign_E_r1": "+"
+    },
+    {
+      "center": 1,
+      "seed": "C128",
+      "source": "N",
+      "window": "late",
+      "sign_E_r0": "+",
+      "sign_E_r1": "+"
+    },
+    {
+      "center": 1,
+      "seed": "C128",
+      "source": "N",
+      "window": "full",
+      "sign_E_r0": "+",
+      "sign_E_r1": "+"
+    },
+    {
+      "center": 2,
+      "seed": "N96",
+      "source": "C",
+      "window": "full",
+      "sign_E_r0": "+",
+      "sign_E_r1": "+"
+    },
+    {
+      "center": 3,
+      "seed": "N96",
+      "source": "N",
+      "window": "full",
+      "sign_E_r0": "+",
+      "sign_E_r1": "+"
+    }
+  ],
+  "boundary21_nonzero_both_flip_codex": 30,
+  "boundary21_nonzero_both_flip_neon": 30,
+  "boundary21_nonzero_total": 80,
+  "c128_c_1740_r1_proj_cancel_pct_codex": 94.45306020375493,
+  "c128_c_1740_r1_proj_cancel_pct_neon": 94.45245424926655,
+  "c128_c_1740_r1_vec_cancel_A_pct_neon": 99.97890998988849,
+  "c128_c_1740_r1_vec_cancel_B_pct_neon": 99.97891046113297,
+  "c128_c_1740_r1_rho1_neon": 0.017469033733534995,
+  "primary4_lt99p9_count_codex": 2,
+  "primary4_lt99p9_count_neon": 2,
+  "boundary21_lt99p9_count_codex": 12,
+  "boundary21_lt99p9_count_neon": 12,
+  "max_diff_vs_codex_paths_E": 1.8917489796876907e-10,
+  "max_diff_vs_codex_paths_P": 1.9281287677586079e-10,
+  "max_diff_vs_neon_decomp_E": 4.6497916628140956e-11,
+  "max_diff_vs_neon_decomp_P": 4.644107320928015e-11
+}
+[A2] Running unmodified Stage 20 native replay (C128·C & N96·N, 96k & 128k)...
+[
+  {
+    "evidence_layer": "native_replay",
+    "center": 0,
+    "seed": "C128",
+    "source": "C",
+    "n": 96000,
+    "rc": 0,
+    "completed_segs": 20,
+    "total_guards": 0,
+    "guard_reason": 0,
+    "total_steps": 1920000,
+    "edges_80_diff_bits": 0,
+    "dense_48_diff_bits": 0,
+    "edges_80_max_abs_diff": 0.0,
+    "dense_48_max_abs_diff": 0.0,
+    "wall_sec": 183.413,
+    "archived_npz_sha256": "46ad9c381d1cef6ce5372d911fc69fcc417292d7316ee1391a721168a30a2d6b"
+  },
+  {
+    "evidence_layer": "native_replay",
+    "center": 0,
+    "seed": "C128",
+    "source": "C",
+    "n": 128000,
+    "rc": 0,
+    "completed_segs": 20,
+    "total_guards": 0,
+    "guard_reason": 0,
+    "total_steps": 2560000,
+    "edges_80_diff_bits": 0,
+    "dense_48_diff_bits": 0,
+    "edges_80_max_abs_diff": 0.0,
+    "dense_48_max_abs_diff": 0.0,
+    "wall_sec": 242.756,
+    "archived_npz_sha256": "c7aa99b068e076f84239ab0a51c2e5718f82f5065a1df3b63492a239714d4834"
+  },
+  {
+    "evidence_layer": "native_replay",
+    "center": 3,
+    "seed": "N96",
+    "source": "N",
+    "n": 96000,
+    "rc": 0,
+    "completed_segs": 20,
+    "total_guards": 0,
+    "guard_reason": 0,
+    "total_steps": 1920000,
+    "edges_80_diff_bits": 0,
+    "dense_48_diff_bits": 0,
+    "edges_80_max_abs_diff": 0.0,
+    "dense_48_max_abs_diff": 0.0,
+    "wall_sec": 185.258,
+    "archived_npz_sha256": "1b8833ffb72105d523ccb8de6202fcac6122005b9ded9513f211e7b03021b0ad"
+  },
+  {
+    "evidence_layer": "native_replay",
+    "center": 3,
+    "seed": "N96",
+    "source": "N",
+    "n": 128000,
+    "rc": 0,
+    "completed_segs": 20,
+    "total_guards": 0,
+    "guard_reason": 0,
+    "total_steps": 2560000,
+    "edges_80_diff_bits": 0,
+    "dense_48_diff_bits": 0,
+    "edges_80_max_abs_diff": 0.0,
+    "dense_48_max_abs_diff": 0.0,
+    "wall_sec": 237.191,
+    "archived_npz_sha256": "c9312c4f9decf9c8084d967044c2765d11b938e694b45ef906d84f5756538d8e"
+  }
+]
+[A3] Running Stage 20 errata, orbital-phase extrema, 7-version SHA, preflight JSON & alpha bit audits...
+Traceback (most recent call last):
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-21/neon/src/run_s21_a.py", line 916, in <module>
+    main()
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-21/neon/src/run_s21_a.py", line 901, in main
+    a3_sum = run_a3_orbital_phase_and_errata(geom, so_path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-21/neon/src/run_s21_a.py", line 639, in run_a3_orbital_phase_and_errata
+    n96c_gmin = b1_df[b1_df["provider"] == "C"][["provider", "n", "resolution", "t_global_min", "G_global_min"]].copy()
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyenv/versions/3.12.16/lib/python3.12/site-packages/pandas/core/frame.py", line 4336, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyenv/versions/3.12.16/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6557, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "/opt/pyenv/versions/3.12.16/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6609, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['t_global_min', 'G_global_min'] not in index"
+Traceback (most recent call last):
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-21/neon/src/fix_s20_reports.py", line 456, in <module>
+    main()
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-21/neon/src/fix_s20_reports.py", line 440, in main
+    link_df = audit_links([
+              ^^^^^^^^^^^^^
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-21/neon/src/fix_s20_reports.py", line 421, in audit_links
+    assert len(broken) == 0, f"Broken links detected:\n{broken}"
+           ^^^^^^^^^^^^^^^^
+AssertionError: Broken links detected:
+                                file  ...  exists
+0   corrections/stage20.report.zh.md  ...   False
+1   corrections/stage20.report.zh.md  ...   False
+2   corrections/stage20.report.zh.md  ...   False
+3   corrections/stage20.report.zh.md  ...   False
+4   corrections/stage20.report.zh.md  ...   False
+..                               ...  ...     ...
+71  corrections/stage20_errata.zh.md  ...   False
+76  corrections/stage20_errata.en.md  ...   False
+78  corrections/stage20_errata.en.md  ...   False
+79  corrections/stage20_errata.en.md  ...   False
+80  corrections/stage20_errata.en.md  ...   False
+
+[71 rows x 4 columns]
