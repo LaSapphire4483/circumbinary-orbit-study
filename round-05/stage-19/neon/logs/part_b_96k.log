@@ -1,0 +1,10 @@
+[2026-12-30T18:01:37+08:00] Running 8 variational trajectories at n=96000 (4 workers)...
+[2026-12-30T18:03:54+08:00] Wave n=96000 done in 137.6s:
+  Y_C128_C_96000          : G1740=  17.1143 symp=5.86e-07 col_rel=7.48e-09 s18_bits=(0,0) nested=-1.0e+00 t=47.63s
+  Y_C128_N_96000          : G1740=  17.1678 symp=1.48e-06 col_rel=9.11e-09 s18_bits=(0,0) nested=-1.0e+00 t=44.87s
+  Y_N96_C_96000           : G1740=   0.6708 symp=1.05e-05 col_rel=8.03e-07 s18_bits=(0,0) nested=0.0e+00 t=45.97s
+  Y_N96_N_96000           : G1740=   0.8295 symp=5.25e-06 col_rel=1.86e-07 s18_bits=(0,0) nested=0.0e+00 t=46.92s
+  Yminus10_C128_C_96000   : G1740=  43.3006 symp=3.95e-07 col_rel=5.28e-09 s18_bits=(-1,-1) nested=-1.0e+00 t=80.89s
+  Yminus10_C128_N_96000   : G1740=  43.4389 symp=6.53e-07 col_rel=2.36e-09 s18_bits=(-1,-1) nested=-1.0e+00 t=90.06s
+  Yminus10_N96_C_96000    : G1740=  15.1619 symp=2.77e-06 col_rel=6.04e-09 s18_bits=(-1,-1) nested=-1.0e+00 t=89.34s
+  Yminus10_N96_N_96000    : G1740=  15.3735 symp=4.29e-07 col_rel=4.84e-09 s18_bits=(-1,-1) nested=-1.0e+00 t=89.85s

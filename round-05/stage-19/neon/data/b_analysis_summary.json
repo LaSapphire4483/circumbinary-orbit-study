@@ -1,0 +1,61 @@
+{
+  "timestamp_perth": "2026-12-30T18:07:39+08:00",
+  "total_runs": 16,
+  "common_safety_violations": 0,
+  "qualified_1740_of_16": 16,
+  "qualified_late_of_16": 16,
+  "max_symp_defect_1740": 1.0513487538554398e-05,
+  "max_col_vs_Mv_rel_1740": 8.026101663001299e-07,
+  "trough_gates": [
+    {
+      "center": 2,
+      "source": "C",
+      "t_min_96k": 1729.981875,
+      "t_min_128k": 1729.981875,
+      "abs_dt_min": 0.0,
+      "pass_dt_1over256": true,
+      "G_min_96k": 0.0002616659276087934,
+      "G_min_128k": 0.0002616659270164655,
+      "rel_diff_G_min": 2.2636798648153823e-09,
+      "pass_depth_0p10": true,
+      "uncensored_both": true,
+      "trough_qualified": true
+    },
+    {
+      "center": 3,
+      "source": "N",
+      "t_min_96k": 1729.2653125,
+      "t_min_128k": 1729.2653125,
+      "abs_dt_min": 0.0,
+      "pass_dt_1over256": true,
+      "G_min_96k": 0.0003041471080890785,
+      "G_min_128k": 0.00030414709330202377,
+      "rel_diff_G_min": 4.861810303091446e-08,
+      "pass_depth_0p10": true,
+      "uncensored_both": true,
+      "trough_qualified": true
+    }
+  ],
+  "Y_1740_rho_range": [
+    0.008915485432828817,
+    0.011281745428284156
+  ],
+  "Y10_1740_rho_range": [
+    0.017469033583064324,
+    0.13494019875430743
+  ],
+  "Y_1740_proj2_min": 0.9996106578948772,
+  "Y10_1740_proj2_min": 0.9974576097359447,
+  "Y_transfer_ratio_range": [
+    0.01774397744035044,
+    0.10378762877921786
+  ],
+  "Y10_transfer_ratio_range": [
+    0.004395394375306363,
+    0.13012690652755848
+  ],
+  "Yweight_on_Y10_ratio_range": [
+    0.004888633952211939,
+    0.30003463413044135
+  ]
+}

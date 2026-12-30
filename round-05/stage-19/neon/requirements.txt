@@ -1,0 +1,6 @@
+# Round 05 Stage 19 (Neon Independent) — Exact Verified Environment
+# Python: 3.12.16
+# C Compiler: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 (-O3 -std=c11 -fno-math-errno -ffp-contract=off -fno-fast-math -shared -fPIC -lm)
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2

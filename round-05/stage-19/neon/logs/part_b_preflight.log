@@ -1,0 +1,18 @@
+=== 1. Ephemeris seams & 336+528 probes ===
+{
+  "s12_cells": 200,
+  "s15_cells": 400,
+  "seam_main_diff": 0.0,
+  "seam_finer_diff": 0.0,
+  "s12_probes": 336,
+  "s12_probe_max_err": 0.0,
+  "s15_probes": 528,
+  "s15_probe_max_err": 0.0
+}
+=== 2. Local AD Jacobian vs 4th-order central differences (h=1e-5, 1e-6, 1e-7) ===
+AD Jacobian vs 4th-order CD: by_h={0.0001: 2.320752316994704e-12, 1e-05: 1.2943147813952266e-11, 1e-06: 1.0774771248809449e-10, 1e-07: 1.269661539896247e-09}, max_local_symp=8.216e-17
+=== 3. Pure 2-Body Kepler RK8 Variational vs Analytic Complex-Step STM (20 segs) ===
+Kepler RK8 vs Analytic STM (20 segs): max_y=3.178e-10, max_M_rel=2.002e-09
+=== 4. First-segment pilot (1720->1721, 128k, Y) vs archived Stage 18 baselines ===
+Pilot 1-seg (128k, Y) all 4 centers bitwise identical to Stage 18, symp < 1e-7, col_rel < 1e-8!
+Wrote /home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-19/neon/data/b_preflight_checks.json: ALL PRE-FLIGHT CHECKS PASSED!
