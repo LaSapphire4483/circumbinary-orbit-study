@@ -1,0 +1,38 @@
+[2026-12-30T17:39:08+08:00] Stage 19 Part A start
+Pre-flight checks: {
+  "replay_review_verify": "OK",
+  "s18_shared_manifest": "OK",
+  "s15_shared_manifest": "OK",
+  "s12_shared_manifest": "OK",
+  "s18_neon_seal": "OK",
+  "s18_codex_raw": "OK",
+  "s18_codex_manifest": "OK",
+  "s15_cache_cells": 400,
+  "states_bin_sha256": "eb697814d922a8c93183a436b563d54e29210c1c59b687c7c0fbe3aafd21eef1"
+}
+Replaying 20 Neon Stage 18 N96 paths with 4 workers...
+Native replay complete: 20/20 bitwise exact, max_edge_diff=0.000e+00, max_dense_diff=0.000e+00
+Initial bytes verified: 20/20 exact 32-byte match for both Codex and Neon.
+Cross-review matched.csv checked (64 rows) max_diffs: {'G_C': 1.1102230246251565e-16, 'G_N': 1.1102230246251565e-16, 'E_C': 3.3306690738754696e-16, 'E_N': 3.3306690738754696e-16, 'mid_C': 1.0003029247140915e-06, 'mid_N': 2.1350889859717004e-06}
+Cross-review unresolved.csv max_diff=5.064e-07, flag_mismatches=0
+[2026-12-30T17:40:19+08:00] Stage 19 Part A complete in 71.62 s
+Traceback (most recent call last):
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-19/neon/src/fix_s18_reports.py", line 429, in <module>
+    main()
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-19/neon/src/fix_s18_reports.py", line 417, in main
+    raise RuntimeError(f"Broken link in {out_path}: {tgt} -> {p}")
+RuntimeError: Broken link in /home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-19/neon/corrections/stage18.report.zh.md: stage18_report_line_diffs.csv -> /home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-19/neon/corrections/stage18_report_line_diffs.csv
+Traceback (most recent call last):
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-19/neon/src/fix_s18_reports_v2.py", line 156, in <module>
+    main()
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-19/neon/src/fix_s18_reports_v2.py", line 111, in main
+    aligned_peaks = compute_zero_aligned_dense_peaks()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-19/neon/src/fix_s18_reports_v2.py", line 36, in compute_zero_aligned_dense_peaks
+    ns = int(r["steps_per_seg"])
+             ~^^^^^^^^^^^^^^^^^
+KeyError: 'steps_per_seg'
+Historical-zero-aligned 256/seg baseline peaks: max_can=59.379025 deg, max_phys=60.299674 deg (0 crossings)
+Wrote /home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-19/neon/corrections/stage18.report.zh.md (23 line edits)
+Wrote /home/antigravity/LaSapphire4483/circumbinary-orbit-study/round-05/stage-19/neon/corrections/stage18.report.en.md (23 line edits)
+Verified 58 relative links across 4 generated markdown files: ALL OK
