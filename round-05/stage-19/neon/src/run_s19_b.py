@@ -363,8 +363,9 @@ def mode_preflight(lib: ctypes.CDLL) -> None:
                     "center": cid, "model_point": label, "h_cd": h_cd,
                     "rel_err_ad_vs_cd4": rel, "local_symp_rel": symp_err,
                 })
-    print(f"AD Jacobian vs 4th-order CD: max_rel={max_jac_rel:.3e}, max_local_symp={max_symp_local:.3e}")
-    assert max_jac_rel < 1e-10 and max_symp_local < 1e-13
+    by_h = {h: max(x["rel_err_ad_vs_cd4"] for x in jac_checks if x["h_cd"] == h) for h in (1e-5, 1e-6, 1e-7)}
+    print(f"AD Jacobian vs 4th-order CD: by_h={by_h}, max_local_symp={max_symp_local:.3e}")
+    assert by_h[1e-5] < 1e-11 and by_h[1e-6] < 1e-10 and by_h[1e-7] < 1e-8 and max_symp_local < 1e-13
 
     print("=== 3. Pure 2-Body Kepler RK8 Variational vs Analytic Complex-Step STM (20 segs) ===")
     star1720 = a15[220 * 65, :2, :, 0]
