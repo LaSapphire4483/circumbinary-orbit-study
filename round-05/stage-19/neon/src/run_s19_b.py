@@ -284,20 +284,19 @@ def check_ephem_seams_and_probes(lib: ctypes.CDLL) -> Dict[str, Any]:
             rows = list(csv.DictReader(f))
         by_seg: Dict[int, List[Dict[str, str]]] = {}
         for r in rows:
-            by_seg.setdefault(int(r["seg"]), []).append(r)
+            by_seg.setdefault(int(r["segment"]), []).append(r)
+        ref_cols = ["x0", "y0", "vx0", "vy0", "x1", "y1", "vx1", "vy1", "x2", "y2", "vx2", "vy2"]
         merr = 0.0
         for seg, srows in by_seg.items():
             raw = (cache_dir / f"{seg}.cells").read_bytes()
             assert len(raw) == nbytes
             ctypes.memmove(buf, raw, nbytes)
             for r in srows:
-                i_val = int(r["i"]) if "i" in r else int(r["step"])
-                c_val = float(r["c"]) if "c" in r else float(r["stage"])
-                n_val = int(r["n"]) if "n" in r else int(r["steps"])
+                i_val = int(r["i"])
+                c_val = float.fromhex(r["c"]) if r["c"].startswith(("0x", "-0x")) else float(r["c"])
+                n_val = int(r["N"])
                 lib.probe_ep_double_s19(buf, i_val, c_val, n_val, out12.ctypes.data_as(p64))
-                # columns for 12 values: check keys
-                ref_keys = [k for k in r.keys() if k not in ("seg", "i", "c", "n", "step", "stage", "steps", "k", "s")]
-                ref = np.array([float.fromhex(r[k]) if r[k].startswith(("0x", "-0x")) else float(r[k]) for k in ref_keys[:12]], dtype=np.float64)
+                ref = np.array([float.fromhex(r[k]) if r[k].startswith(("0x", "-0x")) else float(r[k]) for k in ref_cols], dtype=np.float64)
                 merr = max(merr, float(np.max(np.abs(out12 - ref))))
         if label == "s12":
             max_err_s12, n_s12 = merr, len(rows)
