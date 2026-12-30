@@ -1,0 +1,17 @@
+kind,job_id,lam_tag,lam,center,seed,source,n,completed_segs,total_steps,total_guards,guard_reason,s19_diff_bits,b1_high_cadence,wall_sec
+standalone,L0_C128_C_96000,L0,0.0,0,C128,C,96000,20,1920000,0,0,0,False,52.099
+standalone,L0_C128_N_96000,L0,0.0,1,C128,N,96000,20,1920000,0,0,0,False,51.072
+standalone,L0_N96_C_96000,L0,0.0,2,N96,C,96000,20,1920000,0,0,0,True,51.547
+standalone,L0_N96_N_96000,L0,0.0,3,N96,N,96000,20,1920000,0,0,0,True,52.489
+standalone,L05_C128_C_96000,L05,0.5,0,C128,C,96000,20,1920000,0,0,-1,False,96.881
+standalone,L05_C128_N_96000,L05,0.5,1,C128,N,96000,20,1920000,0,0,-1,False,93.963
+standalone,L05_N96_C_96000,L05,0.5,2,N96,C,96000,20,1920000,0,0,-1,False,96.305
+standalone,L05_N96_N_96000,L05,0.5,3,N96,N,96000,20,1920000,0,0,-1,False,96.015
+standalone,L1_C128_C_96000,L1,1.0,0,C128,C,96000,20,1920000,0,0,0,False,98.328
+standalone,L1_C128_N_96000,L1,1.0,1,C128,N,96000,20,1920000,0,0,0,False,97.504
+standalone,L1_N96_C_96000,L1,1.0,2,N96,C,96000,20,1920000,0,0,0,False,98.895
+standalone,L1_N96_N_96000,L1,1.0,3,N96,N,96000,20,1920000,0,0,0,False,97.537
+twopath_80ode,twopath_C128_C_96000,L0_to_L1,-1.0,0,C128,C,96000,20,1920000,0,0,0,False,187.489
+twopath_80ode,twopath_C128_N_96000,L0_to_L1,-1.0,1,C128,N,96000,20,1920000,0,0,0,False,185.016
+twopath_80ode,twopath_N96_C_96000,L0_to_L1,-1.0,2,N96,C,96000,20,1920000,0,0,0,False,186.688
+twopath_80ode,twopath_N96_N_96000,L0_to_L1,-1.0,3,N96,N,96000,20,1920000,0,0,0,False,187.057

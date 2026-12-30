@@ -1,0 +1,19 @@
+[Wave n=128000] Starting 12 standalone runs with 4 workers at 2026-12-30T21:13:12+08:00
+  done L0_C128_C_128000: segs=20, guards=0, s19_bits=0, wall=70.395s
+  done L0_C128_N_128000: segs=20, guards=0, s19_bits=0, wall=71.005s
+  done L0_N96_C_128000: segs=20, guards=0, s19_bits=0, wall=69.453s
+  done L0_N96_N_128000: segs=20, guards=0, s19_bits=0, wall=69.957s
+  done L05_C128_C_128000: segs=20, guards=0, s19_bits=-1, wall=133.682s
+  done L05_C128_N_128000: segs=20, guards=0, s19_bits=-1, wall=132.9s
+  done L05_N96_C_128000: segs=20, guards=0, s19_bits=-1, wall=132.953s
+  done L05_N96_N_128000: segs=20, guards=0, s19_bits=-1, wall=133.371s
+  done L1_C128_C_128000: segs=20, guards=0, s19_bits=0, wall=129.75s
+  done L1_C128_N_128000: segs=20, guards=0, s19_bits=0, wall=128.896s
+  done L1_N96_C_128000: segs=20, guards=0, s19_bits=0, wall=129.551s
+  done L1_N96_N_128000: segs=20, guards=0, s19_bits=0, wall=130.158s
+[Wave n=128000] Starting 4 coupled 80-ODE two-path runs with 4 workers...
+  done twopath_C128_C_128000: segs=20, guards=0, coupled_bits=0, wall=251.684s
+  done twopath_C128_N_128000: segs=20, guards=0, coupled_bits=0, wall=250.629s
+  done twopath_N96_C_128000: segs=20, guards=0, coupled_bits=0, wall=249.89s
+  done twopath_N96_N_128000: segs=20, guards=0, coupled_bits=0, wall=249.082s
+[Wave n=128000] Finished all 16 runs in 587.2 s

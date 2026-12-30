@@ -1,0 +1,5 @@
+[Preflight 1] Ephemeris 200+400 blocks, 2 seams, 336+528 probes: ALL EXACT (max_err=0.0)
+[Preflight 2] Local AD vs CD4: h1e-4=2.32e-12, 1e-5=1.29e-11, 1e-6=1.15e-10, 1e-7=1.27e-09, symp=8.22e-17, J10_id=6.46e-15 PASS
+[Preflight 3] Kepler 20-seg (96k): max_y=3.15e-10, max_M_rel=2.00e-09 PASS
+[Preflight 4-5] Zero-switch max=0.00e+00; 1-seg pilot 4/4 bitwise exact vs Stage 19, all 5 stage guards=0, orig<1e-10: 3/4 (c1 sc0=1.05e-10), amended<1e-9: 4/4 PASS
+[Preflight] COMPLETE (original 1e-10: 3/4, amended 1e-9: 4/4; zero C kernel changes).

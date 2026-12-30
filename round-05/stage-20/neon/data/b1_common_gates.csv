@@ -1,0 +1,3 @@
+provider,dk_32k_96_vs_128,dG_rel_32k_96_vs_128,interior_both,passes_32k_convergence_gate,retains_41d_both_32k,retains_41d_both_native,separated_ge_1pct_all4,peak_above_higher_min_pct_128k_native,lag_128k_native_lo_days,lag_128k_native_hi_days
+C,0,4.1291272483940207e-10,True,True,False,False,False,0.0,-0.04422049387181009,0.0
+N,0,4.820980466777399e-08,True,True,True,True,True,219.24516059096467,41.39038226401424,41.434602757886054
