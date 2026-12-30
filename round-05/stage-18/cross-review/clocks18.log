@@ -1,0 +1,8 @@
+             change      residual  last_valid
+clock                                        
+med3       0.000000  7.806911e-11        1899
+persist3  54.788938  3.261746e-11        1898
+phys_raw   0.000000  7.380763e-11        1900
+raw        0.000000  7.366552e-11        1900
+{'id': 'N96_1800_N_base_96000', 'clock': 'persist3', 'last_valid': 1898, 'prior_value': 29.993632744588247, 'corrected': -24.79530476401446, 'rescored': -24.7953047640462, 'change': -54.78893750860271, 'residual': 3.1739944006403675e-11, 'peak': 53.25902314247725, 'peak_at': 1814, 'first': -1, 'direction': 'none', 'returns': 0, 'reexits': 0, 'right_censored': True}
+synthetic 21845

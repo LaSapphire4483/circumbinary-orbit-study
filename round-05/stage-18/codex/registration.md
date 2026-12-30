@@ -1,0 +1,16 @@
+# 第十八阶段 · Codex 独立预登记 / Independent registration
+
+珀斯时间见 records/time.txt。尚未运行第十八阶段前向试验。只见已共同封存的第十七阶段和公开输入。按随附双语任务稿执行。如发布渠道生成不同 Git 编号，另记公开号并核对输入与正文。固定方向、顺序、两档、两幅度、四个中心，终点 1740；全窗 5120 个等距右端为辅。DOP853 固定步，四进程 1800 秒软限，核对首段单轨及四轨、旧程序、两套接缝、600 块及探针。全部 264 条重新计算。A 是本方重放，Neon 负责独立旧结论验证及订正。先过 A 一致性再做 B。若中断保留失败，原门槛不变。
+
+No Stage 18 propagation has been run. Only previously sealed work and shared inputs have been seen. Follow both enclosed task drafts. Reconcile any publication IDs separately. All 264 paths are fresh. Reproduce our own A states before B. Test scalar against four-lane, controls, both seams, all blocks and probes. Four workers, 1,800 s soft deadline, preserve failures. The primary endpoint is 1740, secondary RMS uses 5,120 dense right endpoints.
+
+Each prediction applies to all matched primary cells. One eligible failure refutes a universal prediction. Missing or failed gates without a counterexample leave it unresolved. Also retain the actual witnesses and the counts. Gates per centre and direction include both grids and amplitudes. Require minimum pair signal > 1e-12, maximum midpoint ratio ≤ 0.10, G max/min ≤ 1.10. For a comparison both directions must qualify. The closure test for predictions uses only the measured directions' gates and a valid denominator, so closure failures can falsify it. For the window use RMS vector norm, RMS midpoint to RMS half-separation and RMS vector residual over RMS reference. Never replace the registered primary with a window or a single amplitude. Ratios 0.8–1.25 count as close. Flag factors ≥2 or ≤0.5 as large. The denominator for normalized residuals must exceed 1e-12. No pooling over gates.
+
+- A0. The eight zero offsets and 32 signed direct paths reproduce our previous states bitwise. The 16 direct pairs have end reconstruction error ≤0.20 against the two control rows. This is replay.
+- B1. On C128, removing the first-order semimajor-axis difference lowers gain at least twofold (flat/direct ≤0.5). As a stronger test of scalar sufficiency, flip/direct lies within 0.8–1.25 on both histories. Score separately.
+- B2. Both the direct C128/N96 ratio and the inverse swapped ratio are ≥2, at both providers and both grids and amplitudes. Test the opposite borrowed sign separately under the same reversed ordering.
+- B3. At fixed first-order slope the turn/direct ratio stays within 0.8–1.25 on both histories. This prediction tests a slope-only account. Separately expect at least one eligible turn0/flat outside 0.5–2.
+- B4. Reconstruct direct, flip, swap, swaprev and turn from measured tangent and normal response vectors at the same step and size. Predict ≤20% vector residual in every eligible cell. Record opposite terms, cancellation and signed projections, and compare with our old four-axis matrices. Direct alone predicts the physical-offset difference. 
+- K. With a pure Kepler centre and identical inputs, expect turn/direct within 0.8–1.25 and direct gain at least twice flat for both histories. Report energy and angular momentum drift. No actual Y offsets are inferred from Kepler trajectories.
+
+B1 去掉半长轴一阶差预计 C128 放大至少减半，法向反号预计近似不变。B2 交换斜率预计反转排序，反号另判。B3 同斜率转切向预计接近，零斜率转向预计至少一例有显著影响。B4 法切两项合成预计全在 20% 以内。K 单独测试纯开普勒主导剪切。各项均可被证伪。记录实测的第一阶半长轴变化误差、持续性、反例和限制，不能从本轮推断唯一机制、晚期失锁或长期混沌。

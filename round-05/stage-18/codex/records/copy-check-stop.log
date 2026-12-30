@@ -1,0 +1,3 @@
+sha256sum: registration.md: No such file or directory
+registration.md: FAILED open or read
+sha256sum: WARNING: 1 listed file could not be read

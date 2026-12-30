@@ -1,0 +1,5 @@
+132 unique inputs, 64 signed pairs, 264 paths, 591360000 steps, sha256 eb697814d922a8c93183a436b563d54e29210c1c59b687c7c0fbe3aafd21eef1
+Exact regeneration, original centres and direct pairs verified
+200 /workspace/project-r05/round-05/stage-12/shared/cells.sha256
+400 /workspace/project-r05/round-05/stage-15/shared/cells.sha256
+Seams and probes OK

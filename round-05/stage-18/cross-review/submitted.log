@@ -1,0 +1,8 @@
+            table recomputed          submitted  rows  finite      max_abs      measured      archived
+A1 Codex via Neon        mid          mid_ratio    16      16 5.182662e-09      0.000372      0.000372
+         C linear      angle          angle_deg  1760    1760 5.562191e-09      0.000131      0.000131
+         C linear     cancel       cancel_ratio  1760    1760 4.359608e-07 105466.940830 105466.940831
+          A2 Neon        mid     mid_ratio_neon    16      16 6.998341e-09      0.003091      0.003091
+          N edges        mid          mid_ratio  2688    2688 2.135089e-06      0.173223      0.173221
+       N endpoint        mid           mid_1740   128     128 6.998341e-09      0.003091      0.003091
+         N linear      angle angle_tan_norm_deg    80      80 8.918192e-09    179.999837    179.999837

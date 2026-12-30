@@ -1,0 +1,19 @@
+max_e      0.366300
+max_rho    0.162667
+min_a      0.295671
+max_a      0.338103
+min_h      3.297103
+dtype: float64
+quantity   points
+canonical  1         54.142561
+           64        59.379025
+           256       59.379025
+velocity   1         51.471794
+           64        59.558090
+           256       60.299674
+Name: peak, dtype: float64
+rel     1.253793e-14
+C_FD    2.137113e-10
+N_FD    1.504384e-10
+dtype: float64
+5632

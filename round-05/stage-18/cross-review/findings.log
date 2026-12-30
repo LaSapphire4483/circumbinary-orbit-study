@@ -1,0 +1,122 @@
+seed source direction      n  power  zh_line  en_line printed  sealed_csv    raw_N  raw_subtract_first replacement  passes
+C128      C      flat 128000      8       96       95 4.19e-5    0.000018 0.000018            0.000018    1.78e-05    True
+C128      C      flip 128000      8       97       96 4.29e-5    0.000034 0.000034            0.000034    3.42e-05    True
+C128      C      swap 128000      8       98       97 4.14e-5    0.000017 0.000017            0.000017    1.67e-05    True
+C128      C   swaprev 128000      8       99       98 4.24e-5    0.000016 0.000016            0.000016    1.62e-05    True
+C128      C    normal 128000      8      100       99 2.65e-4    0.000667 0.000667            0.000667    6.67e-04    True
+C128      C     turn0 128000      8      101      100 2.30e-5    0.000002 0.000002            0.000002    2.32e-06    True
+C128      C      turn 128000      8      102      101 4.19e-5    0.000015 0.000015            0.000015    1.52e-05    True
+ N96      C      flat 128000      8      104      103 7.36e-5    0.000130 0.000130            0.000130    1.30e-04    True
+2.1350889859717004e-06
+team  power
+C     7        8
+      8        2
+N     7        8
+      8        4
+Name: improves, dtype: int64
+      longitude  canonical  velocity        da     devec
+team                                                    
+C       0.87269   0.158728  0.015772  0.000007  0.000356
+N       0.87269   0.158728  0.015772  0.000007  0.000356
+min    0.000023
+max    0.006664
+Name: max_mid_1740, dtype: float64
+Neon b_initial:  min    7.132975e-26
+max    2.414497e-16
+Name: abs_da_residual, dtype: float64
+   team seed  power direction   max_rel   min_abs   max_abs
+48    N  N96      7    direct  0.979405  0.656407  0.656758
+49    N  N96      7      flat  0.017358  0.658270  0.658830
+50    N  N96      7      flip  0.008796  0.660131  0.660463
+51    N  N96      7    normal  0.000059  4.346402  4.347382
+52    N  N96      7      swap  0.000163  0.496752  0.497898
+53    N  N96      7   swaprev  0.000263  0.818459  0.819472
+54    N  N96      7      turn  0.013620  0.590218  0.591228
+55    N  N96      7     turn0  0.094359  0.592542  0.592774
+actual gap      team  actual_gain         G       mid         E
+2298    C     0.047356  0.000936  0.936544  0.980393
+5114    N     0.047362  0.001990  0.554682  0.958052
+old-matrix sensitivity to input rounding 0.0006031435281824565
+gains                               min           max
+team seed direction                            
+C    C128 direct        17.113368     17.183176
+          flat         769.665361    769.810129
+          flip        1521.723824   1522.037351
+          normal     30848.574280  30855.374171
+          swap         760.618414    760.719732
+          swaprev      778.734449    778.899505
+          turn         962.686064    962.853480
+          turn0        210.453346    210.471276
+     N96  direct         0.644919      0.839987
+          flat          37.954237     37.980082
+          flip          75.050700     75.272668
+          normal     73867.782054  73875.994897
+          swap        3045.335197   3045.570478
+          swaprev     3121.188507   3121.411644
+          turn          43.407558     43.481354
+          turn0          6.269856      6.379471
+N    C128 direct        17.113737     17.172183
+          flat         769.679336    769.800327
+          flip        1521.733229   1522.030175
+          normal     30848.576798  30855.378686
+          swap         760.619762    760.701809
+          swaprev      778.736984    778.898712
+          turn         962.686802    962.852803
+          turn0        210.458122    210.470992
+     N96  direct         0.670441      0.829744
+          flat          37.955059     37.957760
+          flip          75.082710     75.241338
+          normal     73867.794384  73875.992854
+          swap        3045.348234   3045.560392
+          swaprev     3121.192305   3121.406669
+          turn          43.405000     43.474198
+          turn0          6.281070      6.373513
+worst paired h relative to target 8.934548878514192e-09
+small offset min RMS & max midpoint                     min            max
+direction                             
+direct        47.566140    2865.044421
+flat           0.634853       1.481303
+flip          44.604678    2866.312106
+normal     91693.373187  117510.554864
+swap          33.795092    3829.229220
+swaprev       35.060432    3826.270546
+turn          45.950137    2865.944387
+turn0          0.804223       1.165578
+early             actual_gain                   G          
+                    min       max       min       max
+team source                                          
+C    C         0.047287  9.300797  0.000936  9.290889
+     N         0.047287  9.300797  0.088932  9.321032
+N    C         0.047357  9.300752  0.001717  9.286953
+     N         0.047357  9.300752  0.092459  9.315857
+flags                size       max
+team resolved                
+C    False       36  1.303668
+     True      1724  0.090798
+N    False        4  1.143225
+     True      1756  0.045964
+direct cancellation angle                          min         max
+seed source team                        
+C128 C      C     179.999030  179.999500
+            N     179.999030  179.999500
+     N      C     179.999030  179.999500
+            N     179.999030  179.999500
+N96  C      C     179.998586  179.999828
+            N     179.998586  179.999837
+     N      C     179.998588  179.999851
+            N     179.998588  179.999839
+min residual over components team
+C    2.967909e-07
+N    1.652162e-07
+Name: error, dtype: float64
+min/max N96 direct relative G between provider starts
+team  n       power
+C     96000   7        1.234694
+              8        1.280053
+      128000  7        1.238543
+              8        1.244197
+N     96000   7        1.237340
+              8        1.231352
+      128000  7        1.236643
+              8        1.235665
+dtype: float64

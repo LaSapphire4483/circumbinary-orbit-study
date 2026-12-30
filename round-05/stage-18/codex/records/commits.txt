@@ -1,0 +1,3 @@
+d1953180867f5de4ef77725fda2872378b08fd9a 2026-12-29T23:56:42+08:00 Preregister Stage 18 directional controls and independent tests before launching
+63265431a8ef7f34f9b8acde83d51f7b065ebcb5 2026-12-30T00:02:24+08:00 Implement paired vector tests, matched amplitude gates and monopole control
+c0a31266d720ffd2ad8752b6cf1d057921469012 2026-12-30T00:02:52+08:00 Freeze all original states and step records before rescoring

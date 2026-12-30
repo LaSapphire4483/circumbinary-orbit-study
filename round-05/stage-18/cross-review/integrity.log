@@ -1,0 +1,16 @@
+codex 131
+shared 7
+raw.sha256 66
+registration.sha256 22
+   stage                                   commit  files                                                           sha256
+A_prereg ffc537b2dc2c528c292500cb21bffb21eb16bb38      5 e9e6666e964821eae3df7579749a295ae747fc00a0fa3ef7a473d9f9d9ad9cac
+A_prereg e14cfe805e2cfd886cdb53ea90f0829b35dbb8bb      5 f7bba60501453b8958e05b31499f24d45df456442d2e1f790d4176aa975e0c77
+ A_final 3ee420fd8f088db4ab8453162ec5bf1016b0ef6c     63 6b2e5c07addd7e3ee28ddf5a86175d157bf771c3bb55d07a974ca173a8c4c2bd
+B_prereg e4108737e4e5c9c4b2ebddd3ad7ba072be9a4a03      4 cba3cadc84cdba4a30adc7914c7582d53482157b1061a4c99a3da928ec1c3e3f
+   final ded786e42247c664877e8ead4b00a436070a200d    313 96fc0f4c9784878c38ca6abfe9acab0e35dc2cba37864b8496eae66d5fce2de1
+            size        sum
+team phase                 
+C    A        40   89600000
+     B       224  501760000
+N    A        40   89600000
+     B       224  501760000

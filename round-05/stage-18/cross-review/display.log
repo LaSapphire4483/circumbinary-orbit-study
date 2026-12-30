@@ -1,0 +1,37 @@
+                   line  consistent  material_print_gap
+lang selection                                         
+en   3.1             48          48                   0
+     5.1            176         168                   8
+     5.2 inferred    56          55                   0
+     5.3             32          32                   0
+zh   3.1             48          48                   0
+     5.1            176         168                   8
+     5.2 inferred    56          55                   0
+     5.3             32          32                   0
+     A2             112         112                   0
+lang document  line selection    field printed  reference  rounding_units  consistent  material_print_gap
+  zh   report    96       5.1 mid_1740 4.19e-5   0.000018      241.010132       False                True
+  zh   report    97       5.1 mid_1740 4.29e-5   0.000034       86.840649       False                True
+  zh   report    98       5.1 mid_1740 4.14e-5   0.000017      247.292734       False                True
+  zh   report    99       5.1 mid_1740 4.24e-5   0.000016      262.445127       False                True
+  zh   report   100       5.1 mid_1740 2.65e-4   0.000667      401.633613       False                True
+  zh   report   101       5.1 mid_1740 2.30e-5   0.000002      206.809433       False                True
+  zh   report   102       5.1 mid_1740 4.19e-5   0.000015      267.399976       False                True
+  zh   report   104       5.1 mid_1740 7.36e-5   0.000130      563.101108       False                True
+     line  printed  reference  consistent
+58     95  1.32e-4   0.000132        True
+69     96  4.19e-5   0.000018       False
+80     97  4.29e-5   0.000034       False
+91     98  4.14e-5   0.000017       False
+102    99  4.24e-5   0.000016       False
+113   100  2.65e-4   0.000667       False
+124   101  2.30e-5   0.000002       False
+135   102  4.19e-5   0.000015       False
+146   103  1.49e-3   0.001485        True
+157   104  7.36e-5   0.000130       False
+168   105  4.36e-5   0.000044        True
+179   106  2.09e-5   0.000021        True
+190   107  2.21e-5   0.000022        True
+201   108  4.96e-4   0.000496        True
+212   109  3.49e-4   0.000349        True
+223   110  5.75e-5   0.000057        True

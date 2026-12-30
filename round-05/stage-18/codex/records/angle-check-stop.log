@@ -1,0 +1,9 @@
+All 8 baselines and 32 direct trajectories reproduce Stage 17 Codex bitwise including 256 samples and guards
+Traceback (most recent call last):
+  File "/workspace/stage18-codex/round-05/stage-18/codex/stateaudit.py", line 82, in <module>
+    if __name__=='__main__':audit()
+                            ^^^^^^^
+  File "/workspace/stage18-codex/round-05/stage-18/codex/stateaudit.py", line 55, in audit
+    assert abs(udeg(raw[0]-np.deg2rad(target[0])))<1e-6
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

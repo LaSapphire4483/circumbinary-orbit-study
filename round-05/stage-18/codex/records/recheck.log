@@ -1,0 +1,44 @@
+All 8 baselines and 32 direct trajectories reproduce Stage 17 Codex bitwise including 256 samples and guards
+Common phase origin mod 360 -177.47945939011814
+states 1351944 steps 591360000 guards 0 baseline checks 48 max residual 7.105427357601002e-15
+All 8 baselines and 32 direct trajectories reproduce Stage 17 Codex bitwise including 256 samples and guards
+Kepler maxima {'row': 131.0, 'max_relative_energy': 1.1926223897340549e-18, 'max_relative_h': 6.505213034913027e-19, 'reverse': 2.0175919973340157e-14, 'scalar': 5.372644069789825e-15}
+Analysis cells 4224 closure cells 2640
+                  eligible       mid  all_ratio
+model  direction                               
+Kepler direct            4  0.000108   1.000009
+       flat              4  0.006283   1.000318
+       flip              4  0.000108   1.000019
+       normal            4  0.004392   1.000008
+       swap              4  0.000143   1.000021
+       swaprev           4  0.000143   1.000006
+       turn              4  0.000107   1.000008
+       turn0             4  0.001860   1.000232
+Y      direct            4  0.049221   1.046834
+       flat              4  0.001183   1.000681
+       flip              4  0.000385   1.000767
+       normal            4  0.006664   1.000107
+       swap              4  0.000205   1.000026
+       swaprev           4  0.000210   1.000013
+       turn              4  0.000446   1.000224
+       turn0             4  0.004254   1.003507
+      test    t                      criteria quantifier  cells  agree  counter  unresolved   verdict          low       high
+        A0 1740               direct E <= .20        all     16     16        0           0 supported 9.122380e-04   0.140094
+       B1a 1740        C128 flat/direct <= .5        all      8      0        8           0   refuted 4.479211e+01  44.982698
+       B1b 1740             flip/direct close        all     16      0       16           0   refuted 8.856014e+01 116.673561
+       B2a 1740          direct C128/N96 >= 2        all      8      8        0           0 supported 2.045648e+01  26.535679
+       B2b 1740           swap C128/N96 <= .5        all      8      8        0           0 supported 2.497651e-01   0.249779
+       B2c 1740        swaprev C128/N96 <= .5        all      8      8        0           0 supported 2.494983e-01   0.249535
+       B3a 1740             turn/direct close        all     16      0       16           0   refuted 5.168805e+01  67.421398
+       B3b 1740    turn0/flat outside [.5, 2]        any     16     16        0           0 supported 1.651564e-01   0.273458
+        B4 1740 linear vector residual <= .20        all     80     80        0           0 supported 2.967909e-07   0.051090
+ B4_direct 1740 linear vector residual <= .20        all     16     16        0           0 supported 3.563304e-05   0.051090
+   B4_flip 1740 linear vector residual <= .20        all     16     16        0           0 supported 3.033126e-06   0.000746
+   B4_swap 1740 linear vector residual <= .20        all     16     16        0           0 supported 2.967909e-07   0.000113
+B4_swaprev 1740 linear vector residual <= .20        all     16     16        0           0 supported 5.796040e-07   0.000110
+   B4_turn 1740 linear vector residual <= .20        all     16     16        0           0 supported 3.099769e-07   0.000444
+        K1 1740             turn/direct close        all      8      8        0           0 supported 9.660174e-01   1.000314
+        K2 1740             flat/direct <= .5        all      8      8        0           0 supported 2.220902e-04   0.031134
+All 8 baselines and 32 direct trajectories reproduce Stage 17 Codex bitwise including 256 samples and guards
+All endpoint and initial-slope tests passed {'difference': 1.4551915228366852e-11, 'initial_da_error': 1.1803526129129027e-19}
+Components, counts and decisions checked

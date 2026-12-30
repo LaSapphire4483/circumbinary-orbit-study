@@ -1,0 +1,79 @@
+132 unique inputs, 64 signed pairs, 264 paths, 591360000 steps, sha256 eb697814d922a8c93183a436b563d54e29210c1c59b687c7c0fbe3aafd21eef1
+Exact regeneration, original centres and direct pairs verified
+All 200 + 400 blocks, both seams, per-state inputs, old kernel checked
+336 probes exact 4032
+528 probes exact 6336
+pilot 96000 base scalar matches, no guards
+pilot 96000 direct0 scalar matches, no guards
+pilot 96000 flat0 scalar matches, no guards
+pilot 128000 base scalar matches, no guards
+pilot 128000 direct0 scalar matches, no guards
+pilot 128000 flat0 scalar matches, no guards
+finished 96000 base 20 False
+finished 128000 direct0 20 False
+finished 96000 direct0 20 False
+finished 128000 base 20 False
+finished 96000 direct1 20 False
+finished 96000 direct3 20 False
+finished 128000 direct1 20 False
+finished 96000 direct2 20 False
+finished 128000 direct2 20 False
+finished 128000 direct3 20 False
+All 8 baselines and 32 direct trajectories reproduce Stage 17 Codex bitwise including 256 samples and guards
+finished 128000 flip0 20 False
+finished 128000 flat0 20 False
+finished 96000 flat0 20 False
+finished 96000 flip0 20 False
+finished 96000 swap0 20 False
+finished 128000 swap0 20 False
+finished 96000 swaprev0 20 False
+finished 96000 normal0 20 False
+finished 128000 swaprev0 20 False
+finished 128000 normal0 20 False
+finished 96000 turn00 20 False
+finished 128000 turn00 20 False
+finished 96000 turn0 20 False
+finished 128000 turn0 20 False
+finished 128000 flat1 20 False
+finished 96000 flat1 20 False
+finished 96000 flip1 20 False
+finished 128000 flip1 20 False
+finished 96000 swap1 20 False
+finished 128000 swap1 20 False
+finished 96000 normal1 20 False
+finished 96000 swaprev1 20 False
+finished 96000 turn01 20 False
+finished 128000 normal1 20 False
+finished 128000 swaprev1 20 False
+finished 96000 turn1 20 False
+finished 128000 turn01 20 False
+finished 128000 turn1 20 False
+finished 96000 flat2 20 False
+finished 96000 flip2 20 False
+finished 128000 flat2 20 False
+finished 96000 swap2 20 False
+finished 128000 swap2 20 False
+finished 96000 swaprev2 20 False
+finished 128000 flip2 20 False
+finished 96000 normal2 20 False
+finished 128000 swaprev2 20 False
+finished 128000 normal2 20 False
+finished 96000 turn02 20 False
+finished 128000 turn02 20 False
+finished 96000 turn2 20 False
+finished 128000 turn2 20 False
+finished 96000 flat3 20 False
+finished 128000 flat3 20 False
+finished 96000 flip3 20 False
+finished 96000 swap3 20 False
+finished 128000 flip3 20 False
+finished 128000 swap3 20 False
+finished 96000 swaprev3 20 False
+finished 128000 swaprev3 20 False
+finished 128000 normal3 20 False
+finished 96000 normal3 20 False
+finished 96000 turn03 20 False
+finished 128000 turn03 20 False
+finished 96000 turn3 20 False
+finished 128000 turn3 20 False
+All jobs complete 264 elapsed 366.8000936569988

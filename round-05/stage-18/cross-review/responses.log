@@ -1,0 +1,5 @@
+gates unresolved {('C', 2, 'direct'): [1729, 1730, 1731, 1732], ('C', 3, 'direct'): [1728, 1729, 1730, 1731, 1732], ('N', 2, 'direct'): [1730]}
+      accepted     error
+team                    
+C           80  0.051090
+N           80  0.006335
