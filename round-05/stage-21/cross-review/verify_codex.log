@@ -1,0 +1,42 @@
+zh all 18 numeric rows matched
+en all 18 numeric rows matched
+Data, references, controls, curvature and classification checks passed
+Final inventory verified 203
+starts.bin 2048 172d46094408acaa4fe6522904426a5330214882faa4cf7967f998e84208bca5
+starts.csv 8829 0c4ceda6b5baae0d7595787d129dfcda85bf4135939de315dfd856440303bd3e
+plan.csv 5382 41c3767fd9b0c18c81c31e9ff68b461884934a812ca8991b59886291b8368c94
+200 ./round-05/stage-12/shared/cells.sha256
+400 ./round-05/stage-15/shared/cells.sha256
+132 unique inputs, 64 signed pairs, 264 paths, 591360000 steps, sha256 eb697814d922a8c93183a436b563d54e29210c1c59b687c7c0fbe3aafd21eef1
+Exact regeneration, original centres and direct pairs verified
+All ephemeris blocks and released inputs verified
+zh inline resources 23
+en inline resources 23
+Raw data, probes, closure, grids and component decisions verified
+All 16 endpoint byte references, handoff inputs, old dense grids and eight fine timing checks passed
+Seals, prior evidence, corrections, temporal and response comparisons, offline resources passed
+Full post-seal native comparisons passed
+Both released archives match the inventory 191
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.14 1.17.0 2.3.5 2.2.3
+336 exact
+528 exact
+pilot {'model': 'K', 'n': 96000, 'elapsed': np.float64(0.08008016500025406), 'matrix': np.float64(4.831039849817802e-12), 'nominal': np.float64(5.677160314568947e-12)}
+pilot {'model': 'Y', 'n': 96000, 'elapsed': np.float64(0.8581376840011217), 'exact': True, 'maxabs': np.float64(0.0)}
+pilot {'model': 'Yminus10', 'n': 96000, 'elapsed': np.float64(1.056360021000728)}
+pilot {'model': 'K', 'n': 128000, 'elapsed': np.float64(0.12090646399883553), 'matrix': np.float64(6.3866963605514256e-12), 'nominal': np.float64(8.099672837725971e-12)}
+pilot {'model': 'Y', 'n': 128000, 'elapsed': np.float64(1.0471690710000985), 'exact': True, 'maxabs': np.float64(0.0)}
+pilot {'model': 'Yminus10', 'n': 128000, 'elapsed': np.float64(1.3060285979991022)}
+PASSED
+Exact starts, normalized basis and physical phases 16
+96000 r00 0 0
+96000 r16 0 0
+96000 r32 0 0
+96000 early 0 0
+96000 late 0 0
+128000 r00 0 0
+128000 r16 0 0
+128000 r32 0 0
+128000 early 0 0
+128000 late 0 0
+Kepler, local and zero switch checks pass
+Byte-tested tables 24 differences []

@@ -1,0 +1,23 @@
+window  status  
+1730    censored     1
+        invalid      2
+        ok          65
+1740    censored     1
+        invalid      2
+        ok          65
+full    censored     1
+        invalid      2
+        ok          65
+late    censored     1
+        invalid      2
+        ok          65
+joint maxima {'diff_q': 4.541704611282782e-07, 'diff_rho': 1.8913323385216785e-07, 'diff_dev': 3.6012678336305726e-05, 'diff_pA': 5.982559520001374e-07, 'diff_pB': 9.32953770904632e-08, 'rel_G': 7.770724143110827e-05, 'Drel128000': 7.770853995360889e-05, 'Drel96000': 0.0004999779941929843, 'C_grid': 0.00038374288529282734, 'N_grid': 3.833173050206114e-05}
+All reference {'diff_q': 4.541704611282782e-07, 'diff_rho': 1.8913323385216785e-07, 'rel_G': 4.3084133697807814e-07, 'Drel128000': 4.316394147983675e-07}
+Top     id arm window       diff_q      diff_rho    rel_G  Drel128000
+j1_mL- r16   1740 6.513052e-10 -1.642007e-10 0.000078    0.000078
+j1_mL- r16   late 8.432002e-10 -2.125847e-10 0.000071    0.000075
+j1_mL- r16   full 4.115068e-10 -1.037540e-10 0.000068    0.000073
+bad Series([], dtype: int64)
+vs tables {'Codex': 1.3341638286472527e-08, 'Neon_carry': 1.3341638286472527e-08, 'Neon_edges': 6.204234882161316e-14, 'Neon_fixed': 3.325199955456496e-11}
+anchor deviation {'edge': 1740.0, 'dr': 6.01033874253476e-07, 'dp': 6.32820212729257e-05, 'cm_dr': 1.3877787807814457e-17, 'cm_dp': 8.881784197001252e-16}
+Anchor vs reported 9.992007221626409e-16 Native vs reported 9.992007221626409e-16 changed 0

@@ -1,0 +1,53 @@
+kind   window  reason  
+carry  1730    D            2
+               censored     1
+               ok          65
+       1740    D            2
+               censored     1
+               ok          65
+       full    D            2
+               censored     1
+               ok          65
+       late    D            2
+               censored     1
+               ok          65
+fixed  1730    D            2
+               censored     1
+               ok          65
+       1740    D            2
+               censored     1
+               ok          65
+       full    D            2
+               censored     1
+               ok          65
+       late    D            2
+               censored     1
+               ok          65
+window  in_band  achievable
+1730    False    False         14
+                 True          29
+        True     True          22
+1740    False    False         13
+                 True          34
+        True     True          18
+full    False    False         19
+                 True          26
+        True     True          20
+late    False    False         16
+                 True          30
+        True     True          19
+1740
+delta_q j1_mL- 1.581380451419747
+C_q j3_w- -2.583160212522736
+rho0 j3_mL- 0.9889527592894202
+rhohalf j3_mL- 0.8868538647307598
+rho1 j3_mL- 0.8650594750100062
+G1 j1_w+ 3206.9997462031615
+late
+delta_q j3_mL- -0.2823865069656083
+C_q j3_w- -3.6647626356282608
+rho0 j3_mL- 0.9897415708531457
+rhohalf j3_mL+ 0.8868930932657703
+rho1 j3_mL- 0.866917519451259
+G1 j1_w+ 2580.9855321006435
+Rescore for eligible runs 1040 max q, rho, abs G, relative G 9.357296296315376e-14 7.589057420681611e-14 2.6979250833392143e-08 2.2066571329898412e-10

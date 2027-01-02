@@ -1,0 +1,254 @@
+zh inline resources 23
+en inline resources 23
+Raw data, probes, closure, grids and component decisions verified
+All 16 endpoint byte references, handoff inputs, old dense grids and eight fine timing checks passed
+Seals, prior evidence, corrections, temporal and response comparisons, offline resources passed
+Full post-seal native comparisons passed
+Both released archives match the inventory 191
+200 ./round-05/stage-12/shared/cells.sha256
+400 ./round-05/stage-15/shared/cells.sha256
+132 unique inputs, 64 signed pairs, 264 paths, 591360000 steps, sha256 eb697814d922a8c93183a436b563d54e29210c1c59b687c7c0fbe3aafd21eef1
+Exact regeneration, original centres and direct pairs verified
+All ephemeris blocks and released inputs verified
+336 exact
+528 exact
+center     3.000000e+00
+epoch      1.740000e+03
+weight     1.000000e+00
+relF       4.957956e-16
+relJ       6.687783e-15
+J10_abs    2.939477e-14
+J10rel     6.459099e-15
+bestFD     5.380932e-12
+dtype: float64
+finite maxima {('C128', 'C', 96000): 0.05782583053211253, ('C128', 'C', 128000): 0.08949206266419557, ('C128', 'N', 96000): 0.025462208171358858, ('C128', 'N', 128000): 0.008930621753026342, ('N96', 'C', 96000): 3.8600961507702736, ('N96', 'C', 128000): 1.2696134157716743, ('N96', 'N', 96000): 0.27453621836535047, ('N96', 'N', 128000): 0.10165874380435116} max delta 2.075878531571096e-14
+episodes 446 exits 434 returns 430 ratios 1.8277203526650965e-05 err 3.552713678800501e-15
+stage18.report.en.md 213 213 other differences []
+stage18.report.zh.md 218 218 other differences []
+stage19.report.en.md 143 143 other differences []
+stage19.report.zh.md 159 159 other differences []
+                        doc  links broken  reported  changes wrong_before body_mismatch
+       stage18.report.en.md     25               25        3           []            []
+       stage18.report.zh.md     25               25        3           []            []
+stage18_errata_update.en.md      3                3        0           []            []
+stage18_errata_update.zh.md      3                3        0           []            []
+       stage19.report.en.md     29               29       11           []            []
+       stage19.report.zh.md     31               31       14           []            []
+       stage19_errata.en.md     12               12        0           []            []
+       stage19_errata.zh.md     12               12        0           []            []
+{'match_script': 0, 'match_seal': 7}
+ order  trees  failures  max_abs
+     1      1         0 0.000000
+     2      1         0 0.000000
+     3      2         0 0.000000
+     4      4         0 0.000000
+     5      9         0 0.000000
+     6     20         0 0.000000
+     7     48         0 0.000000
+     8    115         0 0.000000
+     9    286       286 0.000026
+preflight numeric matches 12
+guard comparisons 16 steps 35840000
+A old records, local minima, switches, max difference 32 5320 32 0.0
+team  center      n      i        G   left        lo        hi  near_delay  peak_factor    share    Q_lead
+   C       2  96000  94266 0.000261  94266 -0.058961  0.000000   -0.029480     1.000000 0.000054  0.000000
+   N       2  96000  94266 0.000261  94267 -0.117921 -0.058961   -0.088441     1.000000 0.000073  0.000000
+   C       2 128000 125689 0.000261 125689 -0.044220  0.000000   -0.022110     1.000000 0.000007  0.000000
+   N       2 128000 125689 0.000261 125689 -0.044220  0.000000   -0.022110     1.000000 0.000006  0.000000
+   C       3  96000  25472 0.000304  24769 41.390382 41.449343    0.147402     3.192433 0.620916 22.994657
+   N       3  96000  25472 0.000304  24769 41.390382 41.449343    0.147402     3.192437 0.621067 22.994657
+   C       3 128000  33963 0.000304  33026 41.390382 41.434603    0.154772     3.192448 0.620155 22.994657
+   N       3 128000  33963 0.000304  33026 41.390382 41.434603    0.154772     3.192452 0.620549 22.994657
+Largest absolute differences {'min_shift': 0.0, 'near_shift': 0.0, 'peak_shift': 0.0, 'br_shift': 1.0, 'q_shift': 0.0, 'second_shift': 0.0, 'far_shift': 0.0, 'err_G': 2.085752969227528e-06, 'max_direct_rel': 3.436844320592746e-06, 'max_direct_abs': 3.6189302105553334e-09, 'max_canonical': 1.448169953305988e-09, 'delta_L_share': 0.00039411391713228827, 'delta_peak': 3.887955692505329e-06}
+Cross step rates
+2 C 9.145515456054909e-10 31422 5.420238642834414e-08
+2 N 4.1291281505095867e-10 31422 3.894163707628535e-08
+3 C 2.475208493724068e-07 8019 4.104626138955829e-07
+3 N 4.820980459285806e-08 8019 7.967255624947473e-08
+B1 discrepancies vs direct 0.0010665051059720583
+48 {'col_rel': 0.0009691402650959333, 'cond': 49918384577.44532, 'sym': 6.243918155241206e-05}
+552 {'relD': 4.3617669060894706e-07, 'ptD': 2.938252475435142e-06, 'relM': 6.102908706944809e-09, 'maxState': 4.5650996928754266e-09, 'dif_G': 1.925642294509089e-07, 'dif_q': 8.480230895280272e-08, 'dif_rho': 4.1850261561782176e-08}
+48 {'relD': 4.151485397229815e-09, 'ptD': 6.814100197731382e-09, 'relM': 4.371630556243164e-09, 'maxState': 4.5650996928754266e-09, 'dif_G': 1.2691857165236797e-07, 'dif_q': 8.480230895280272e-08, 'dif_rho': 4.1850261561782176e-08}
+64 {'A_vr': 2.8714936105221618e-06, 'B_vr': 5.310800108346511e-06, 'err': 4.1806864696791735e-06}
+mismatched 0 0
+team  decision
+C     mixed       88
+      small        4
+N     mixed       88
+      small        4
+dtype: int64
+ center window  cancel_pct0  cancel_pct1  switchE decision
+      0   1730    99.963211    99.950048     True    mixed
+      0   1740    99.989876    94.452454     True    mixed
+      0   full    99.979563    99.962046    False    mixed
+      0   late    99.983420    99.984836    False    mixed
+      1   1730    99.963191    99.950056     True    mixed
+      1   1740    99.989874    96.136452     True    mixed
+      1   full    99.979549    99.961941    False    mixed
+      1   late    99.983408    99.984804    False    mixed
+      2   1730    99.989330    99.988161     True    mixed
+      2   1740    99.987640    99.965884     True    mixed
+      2   full    99.930646    99.995690    False    mixed
+      2   late    99.914224    99.996391     True    mixed
+      3   1730    99.989329    99.988161     True    mixed
+      3   1740    99.987637    99.965888     True    mixed
+      3   full    99.930501    99.995690    False    mixed
+      3   late    99.914481    99.996391     True    mixed
+                  N        maxabs        scaled  missing
+table                                                   
+C_geom          552  0.000000e+00  0.000000e+00        0
+C_mid           184  0.000000e+00  0.000000e+00        0
+C_paths         368  7.275958e-12  7.275955e-12        0
+C_timing          8  0.000000e+00  0.000000e+00        0
+N_geom_edges    480  7.241827e-09  7.241102e-09        0
+N_geom_metrics   96  6.109730e-09  6.108737e-09        0
+N_mid            32  1.720846e-14  1.153270e-14        0
+N_paths_decomp   64  1.862645e-09  1.091377e-11        0
+N_paths_edges   320  4.365575e-11  1.455191e-11        0
+N_timing          8  7.105427e-15  1.683212e-16        0
+N_twin            4  0.000000e+00  0.000000e+00        0
+Empty DataFrame
+Columns: [table, N, metric, source, maxabs, scaled, missing]
+Index: []
+      sum  size
+lang           
+en    231   236
+zh    231   236
+lang  line                 key metric   printed      raw        change  last_digits  rounded
+  zh    51   N96_C_96000_32000  G_min 0.0002607 0.000261  7.096567e-07     7.096567    False
+  zh    52  N96_C_128000_32000  G_min 0.0002607 0.000261  7.096565e-07     7.096565    False
+  zh    53 N96_C_128000_128000  G_min 0.0002607 0.000261  7.093303e-07     7.093303    False
+  zh    78         1740_C128_C rho_05   0.01609 0.016085 -5.402268e-06     0.540227    False
+  zh    82         late_C128_C  rho_1   0.01778 0.017775 -5.061970e-06     0.506197    False
+     role        r  dr_per_day  weightedA  weightedB  sweep_deg   peri_r  peri_days_from_feature    apo_r  apo_days_from_feature
+     left 0.367661   -0.004339  11.347932  11.347932  -0.687709 0.219891               22.552452 0.385821              -8.269232
+    right 0.367469   -0.004363  11.355069  11.355067  -0.516025 0.219891               22.508231 0.385821              -8.313453
+     near 0.366885   -0.004435  11.376868  11.376859   0.000000 0.219891               22.375570 0.385821              -8.446114
+     peak 0.224895   -0.003878  23.551098  23.549868 120.156301 0.219891                3.272317 0.385821             -27.549368
+     main 0.350341    0.006188  12.252400  12.252161 293.603286 0.219891              -18.882151 0.385892              11.585769
+Q_between 0.228838   -0.005504  23.166471  23.165255 111.466834 0.219891                4.112506 0.385821             -26.709178
+ center seed source      n team  rate   event  count  closer_apo  closer_peri  median_apo_days  median_peri_days
+      2  N96      C 128000    N 32000 minimum    251         187           64         1.415056         29.539290
+      2  N96      C 128000    N 32000 maximum    251           5          246        28.654880          1.238174
+      3  N96      N 128000    N 32000 minimum    246         184           62         1.238174         29.539290
+      3  N96      N 128000    N 32000 maximum    246           1          245        28.654880          1.238174
+ center seed source      n team   rate  A_change  B_change  d_change  Q_ratio  GL_ratio  L_share_peak  L_share_min  lag_minQ_days  deltaLongitude  time_diff
+      3  N96      N 128000    C 128000  2.070086   2.06998  0.001221 4.274843  0.785021      0.989591     0.620155      22.994657      293.603286  41.257721
+      3  N96      N 128000    N 128000  2.070086   2.06998  0.001221 4.274844  0.785022      0.989598     0.620549      22.994657      293.603286  41.257721
+q threshold 0.040005334613699164
+primary point and late rho and length-only bounds
+                        rho             min_rho          
+                        min       max       min       max
+window seed model                                        
+1740   C128 L0     0.011244  0.011282  0.011244  0.011282
+            L05    0.016085  0.016124  0.016079  0.016119
+            L1     0.017469  0.017510  0.017468  0.017508
+       N96  L0     0.008915  0.011047  0.008915  0.011047
+            L05    0.111018  0.113145  0.110979  0.113108
+            L1     0.132835  0.134940  0.132824  0.134929
+late   C128 L0     0.011388  0.011425  0.011387  0.011425
+            L05    0.017399  0.017439  0.017388  0.017428
+            L1     0.017775  0.017816  0.017771  0.017811
+       N96  L0     0.008131  0.010258  0.008108  0.010240
+            L05    0.110958  0.113079  0.110874  0.112998
+            L1     0.130929  0.133036  0.130882  0.132990
+primary extrema 0.9943895889875225 0.49593109506084787 0.9969434083823072
+grid max team
+C    2.358363e-09
+N    2.930151e-10
+Name: griderr, dtype: float64
+N-only grid at 1740 2.9301509890492694e-10
+sign flip both per 16 groups       switchE  switchP
+team                  
+C          10       10
+N          10       10
+primary min closure-based cancellation by path       cancel_pct0  cancel_pct1
+team                          
+C       99.914224    94.453060
+N       99.914224    94.452454
+late and 1740 max grid and projected vs budget          grid0     grid1
+team                    
+C     0.001448  0.000396
+N     0.000131  0.000124
+split checks
+              A_vr          B_vr           err
+team                                          
+C     2.871494e-06  5.310800e-06  6.143256e-06
+N     4.837239e-07  4.939587e-07  5.899926e-07
+     center  r           err
+6         0  0  3.044313e-11
+7         0  1  4.527230e-11
+190       1  0  1.050855e-10
+191       1  1  1.072539e-11
+374       2  0  1.714140e-11
+375       2  1  1.327605e-11
+558       3  0  1.365691e-11
+559       3  1  3.249995e-11
+q phase shares
+               share         T         N
+seed model                              
+C128 L0     0.999923  0.997701  0.997701
+     L05    0.998770  0.997000  0.996943
+     L1     0.999501  0.997124  0.997119
+N96  L0     0.994390  0.997728  0.997728
+     L05    0.998497  0.997605  0.997547
+     L1     0.999284  0.997008  0.997009
+max amplitude etc
+A center
+0    4
+1    4
+2    0
+3    0
+Name: down, dtype: int64
+B center
+0    4
+1    4
+2    4
+3    4
+Name: down, dtype: int64
+conditions, common windows 184 team  decision
+C     mixed       88
+      small        4
+N     mixed       88
+      small        4
+dtype: int64
+                  min       max
+seed window                    
+C128 1730    0.983018  0.983056
+     1740    0.776795  0.776873
+     full    0.987325  0.987331
+     late    0.940051  0.940078
+N96  1730    0.729587  0.729822
+     1740    0.822168  0.822281
+     full    0.811397  0.811451
+     late    0.835625  0.835683
+late band, both impl                  rho                    G           
+                 min       max        min        max
+model seed                                          
+L0    C128  0.011388  0.011425  22.977031  23.048623
+      N96   0.008131  0.010258   0.820737   1.033351
+L05   C128  0.017399  0.017439  32.597534  32.677245
+      N96   0.110958  0.113079   6.996680   7.116487
+L1    C128  0.017775  0.017815  48.796667  48.938134
+      N96   0.130929  0.133036  11.906689  12.075455
+             min_d                   G           brackets    
+               min       max       min       max      min max
+model                                                        
+Half      2.027096  2.071579  2.027649  2.072115        0   0
+Y        -0.182927 -0.045907  0.000312  0.000372        1   1
+Yminus10  2.457320  2.499736  2.458484  2.500871        0   0
+coarse 12 same minimum index 12 same crossing 12
+     role             d            L            Q  delta_deg        G        G2_gap  L_central_per_day  Q_central_per_day
+     left -3.646602e-08 1.329770e-15 1.501306e-07   0.001956 0.000387 -1.099616e-13      -3.690471e-12      -7.574828e-10
+    right  2.320430e-06 5.384397e-12 1.500959e-07   0.001955 0.000387  8.218061e-14       2.477404e-10      -8.129140e-10
+     near  9.413266e-06 8.860957e-11 1.499776e-07   0.001950 0.000387  6.619398e-13       1.009160e-09      -9.660503e-10
+     main  2.395317e-04 5.737543e-08 3.508377e-08   0.000876 0.000304  2.105845e-11      -2.352012e-09       2.380778e-09
+     peak  1.230175e-03 1.513330e-06 1.590745e-08   0.000307 0.001237  2.062420e-10      -3.777208e-09       2.561752e-09
+Q_between  1.216600e-03 1.480114e-06 1.481860e-08   0.000301 0.001223  2.006729e-10       8.198547e-08       4.234248e-11
+    L_low -3.646602e-08 1.329770e-15 1.501306e-07   0.001956 0.000387 -1.099616e-13      -3.690471e-12      -7.574828e-10
+    Q_low  1.037661e-01 1.076740e-02 4.624609e-09   0.000156 0.103766  1.929991e-08      -1.525438e-03      -2.794460e-13
+point minima by implementation
+team        lo        hi  peak_factor        G       deltaL        deltaQ       deltaG2    share
+   C 41.390382 41.434603     3.192448 0.000304 5.719469e-08 -1.148944e-07 -5.758697e-08 0.620155
+   N 41.390382 41.434603     3.192452 0.000304 5.728682e-08 -1.148939e-07 -5.758665e-08 0.620549
+Public cross-review checks passed

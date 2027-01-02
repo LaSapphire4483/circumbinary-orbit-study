@@ -1,0 +1,17 @@
+Neon vs fresh absolute errors {'dq_E': 1.978150976356119e-10, 'dq_P': 1.9690560293383896e-10, 'dq_net': 4.440892098500626e-16, 'rho1': 2.220446049250313e-16, 'proj_cancel_pct': 2.1967139218759257e-10}
+closures {'vec_closure_max': 5.310800108334096e-06, 'scal_closure_abs': 6.1432443116443865e-06}
+primary4 {'Eflip': {'C': 10, 'N': 10}, 'Pflip': {'C': 10, 'N': 10}, 'both': {'C': 10, 'N': 10}, 'opposite0': {'C': 16, 'N': 16}, 'opposite1': {'C': 16, 'N': 16}} below 99.9 {'C': 2, 'N': 2}
+nonzero boundaries {'Eflip': {'C': 30, 'N': 30}, 'Pflip': {'C': 30, 'N': 30}, 'both': {'C': 30, 'N': 30}, 'opposite0': {'C': 80, 'N': 80}, 'opposite1': {'C': 80, 'N': 80}} below 99.9 {'C': 12, 'N': 12}
+team  center window        E0  E0sign         P0  P0sign  dom0   cancel0  opposite0        E1  E1sign       P1  P1sign  dom1   cancel1  opposite1  Eflip  Pflip  both
+   C       0   1740 61.488610       1 -61.476161      -1 mixed 99.989876       True -0.105982      -1 0.118430       1 mixed 94.453060       True   True   True  True
+   N       0   1740 61.488607       1 -61.476158      -1 mixed 99.989876       True -0.105977      -1 0.118426       1 mixed 94.452454       True   True   True  True
+apsides 40 5.551115123125783e-17 1.7763568394002505e-15 3.552713678800501e-15
+ center      n  event  crop  total  closer  removed
+      2 128000 valley False    252     187         
+      2 128000 valley  True    251     187       66
+      2 128000   peak False    253     248         
+      2 128000   peak  True    251     246 51,63831
+      3 128000 valley False    247     184         
+      3 128000 valley  True    246     184       66
+      3 128000   peak False    248     247         
+      3 128000   peak  True    246     245 51,63831

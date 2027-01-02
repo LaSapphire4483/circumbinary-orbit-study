@@ -1,0 +1,47 @@
+window      test  confirmations  full_coverage result
+  late         V              5          False   pass
+  late   F_large              7          False   pass
+  late F_matched              3          False   pass
+  1740         V              4          False   pass
+  1740   F_large              7          False   pass
+  1740 F_matched              3          False   pass
+test            score
+F_small_flags   pass     4
+F_small_signed  pass     4
+K_Cq_positive   pass     4
+K_lengths       pass     4
+K_max_residual  pass     4
+S_1_32_inside   fail     4
+S_C128_inside   fail     4
+S_by_eighth     pass     4
+S_q_step_0      fail     4
+                pass     4
+S_q_step_1      pass     8
+S_q_step_2      fail     4
+                pass     4
+S_q_step_3      fail     8
+S_q_step_4      pass     8
+S_q_step_5      fail     4
+                pass     4
+T_early         pass     4
+T_tenth         fail     2
+                pass     2
+Coverage 6192 1505
+Threshold brackets     id window  kind      lo      hi   status qdir rdir   slope_q  slope_rho
+j0_ref   1740 carry 0.03125 0.12500 crossing    +    +  1.087573   0.209620
+j0_ref   1740 carry 0.25000 0.50000 crossing    -    - -0.040986  -0.020464
+j0_ref   late carry 0.03125 0.12500 crossing    +    +  1.082645   0.223549
+j0_ref   late carry 0.25000 0.50000 crossing    -    - -0.031036  -0.015486
+j1_ref   1740 carry 0.03125 0.12500 crossing    +    +  1.088246   0.210041
+j1_ref   1740 carry 0.25000 0.50000 crossing    -    - -0.040993  -0.020468
+j1_ref   late carry 0.03125 0.12500 crossing    +    +  1.083312   0.224001
+j1_ref   late carry 0.25000 0.50000 crossing    -    - -0.031036  -0.015487
+j2_ref   1740 carry 0.00000 0.03125 crossing    +    +  0.791974   0.395891
+j2_ref   late carry 0.00000 0.03125 crossing    +    +  0.768713   0.384082
+j3_ref   1740 carry 0.00000 0.03125 crossing    +    +  0.792047   0.395901
+j3_ref   late carry 0.00000 0.03125 crossing    +    +  0.768774   0.384189
+Quality {'colmax': 0.0019572420635458787, 'cond': 4.108300603279333e+20, 'sym': 7.3720741563529535e+109}
+Across steps                grid           col        sumerr
+kind                                           
+carry  1.783761e+11  2.778990e-04  2.778991e-04
+fixed  1.783761e+11  3.884028e-10  3.884028e-10

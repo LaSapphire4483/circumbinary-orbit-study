@@ -1,0 +1,9 @@
+id,center,history,provider,phase,n,arm,npoints,exact,complete
+j1_ref,1,C128,N,ref,96000,early,2560,True,True
+j1_ref,1,C128,N,ref,128000,early,2560,True,True
+j1_ref,1,C128,N,ref,96000,late,2560,True,True
+j1_ref,1,C128,N,ref,128000,late,2560,True,True
+j3_ref,3,N96,N,ref,96000,early,2560,True,True
+j3_ref,3,N96,N,ref,128000,early,2560,True,True
+j3_ref,3,N96,N,ref,96000,late,2560,True,True
+j3_ref,3,N96,N,ref,128000,late,2560,True,True

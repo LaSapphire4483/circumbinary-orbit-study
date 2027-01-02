@@ -1,0 +1,21 @@
+window  status        
+1730    D_grid_failure     2
+        D_grid_pass       65
+        censored           1
+1740    D_grid_failure     2
+        D_grid_pass       65
+        censored           1
+full    D_grid_failure     2
+        D_grid_pass       65
+        censored           1
+late    D_grid_failure     2
+        D_grid_pass       65
+        censored           1
+dtype: int64
+    id  arm  stop96  stop128  common   peak_d_rel   peak_M_rel  peak_state_abs   last_d_rel  last_state_abs        d001         d01    state1e6     state01
+ j1_w-  r16  1740.0   1740.0  1740.0 1.139446e+12 1.139446e+12    3.077831e+00 4.020149e+02    2.396638e+00 1721.957031 1722.277344 1721.179688 1722.468750
+ j1_w-  r32  1740.0   1740.0  1740.0 6.346241e+05 6.346241e+05    7.629312e-01 1.189822e+03    1.193307e-01 1723.921875 1724.667969 1723.144531 1725.125000
+ j1_w-  r00  1726.0   1740.0  1726.0 6.734671e+01 6.734671e+01    4.442683e-01 9.073053e-01    2.616153e-02 1721.316406 1721.433594 1721.000000 1723.570312
+j1_mL-  r16  1740.0   1740.0  1740.0 4.020252e-03 4.020588e-03    2.701629e-06 3.837429e-04    1.663470e-06         NaN         NaN 1736.820312         NaN
+j1_ref late  1740.0   1740.0  1740.0 1.270862e-05 4.192559e-06    4.235712e-10 1.530688e-08    1.902179e-11         NaN         NaN         NaN         NaN
+j3_mL-  r32  1740.0   1740.0  1740.0 8.191747e-06 4.210021e-06    1.492324e-09 6.534755e-08    7.579493e-10         NaN         NaN         NaN         NaN

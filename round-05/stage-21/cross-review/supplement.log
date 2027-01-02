@@ -1,0 +1,10 @@
+{'id': 'j1_w-', 'n': 96000, 'control': 'guard', 'segments': 6, 'hits': 1, 'reason': 8, 'attempted': 643025, 'bits_different': np.int64(0), 'local_i': np.float64(67024.0), 'stage': 3, 'c': np.float64(0.1111111111111111), 'time': np.float64(1726.698167824074), 'e': np.float64(0.44002976782493275)}
+{'id': 'j1_w-', 'n': 128000, 'control': 'guard', 'segments': 7, 'hits': 1, 'reason': 8, 'attempted': 930656, 'bits_different': np.int64(0), 'local_i': np.float64(34655.0), 'stage': 7, 'c': np.float64(0.8333333333333334), 'time': np.float64(1727.2707486979166), 'e': np.float64(0.4401028156898665)}
+{'id': 'j1_ref', 'n': 96000, 'control': 'late', 'segments': 10, 'hits': 0, 'reason': 0, 'attempted': 960000, 'bits_different': np.int64(0)}
+{'id': 'j1_ref', 'n': 128000, 'control': 'late', 'segments': 10, 'hits': 0, 'reason': 0, 'attempted': 1280000, 'bits_different': np.int64(0)}
+{'id': 'j1_ref', 'n': 96000, 'control': 'early', 'segments': 10, 'hits': 0, 'reason': 0, 'attempted': 960000, 'bits_different': np.int64(0)}
+{'id': 'j1_ref', 'n': 128000, 'control': 'early', 'segments': 10, 'hits': 0, 'reason': 0, 'attempted': 1280000, 'bits_different': np.int64(0)}
+{'id': 'j3_ref', 'n': 96000, 'control': 'late', 'segments': 10, 'hits': 0, 'reason': 0, 'attempted': 960000, 'bits_different': np.int64(0)}
+{'id': 'j3_ref', 'n': 96000, 'control': 'early', 'segments': 10, 'hits': 0, 'reason': 0, 'attempted': 960000, 'bits_different': np.int64(0)}
+{'id': 'j3_ref', 'n': 128000, 'control': 'late', 'segments': 10, 'hits': 0, 'reason': 0, 'attempted': 1280000, 'bits_different': np.int64(0)}
+{'id': 'j3_ref', 'n': 128000, 'control': 'early', 'segments': 10, 'hits': 0, 'reason': 0, 'attempted': 1280000, 'bits_different': np.int64(0)}

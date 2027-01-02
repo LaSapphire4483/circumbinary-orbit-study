@@ -1,0 +1,6 @@
+seal,commit,declared,verified,absent
+round-05/stage-21/neon/seal_A_final.txt,2228b437bbcc93f2b6c10dcf2939bcc406fc3865,33,31,round-05/stage-21/neon/src/__pycache__/fix_s20_reports.cpython-312.pyc round-05/stage-21/neon/src/__pycache__/run_s21_a.cpython-312.pyc
+round-05/stage-21/neon/seal_A_prereg.txt,0d8dc70b497038d33bda6537a51547868f1374f1,4,4,
+round-05/stage-21/neon/seal_B_prereg.txt,57338da88ffee7eade35d69b3c7cfe40667f766c,4,4,
+round-05/stage-21/neon/seal_final.txt,abde83baa2363b0b6770780cb39dd081f2aed729,192,192,
+round-05/stage-21/codex/seal_final.txt,75c24eb9080ce2ed588d5cc2c79f509b6e011109,203,203,

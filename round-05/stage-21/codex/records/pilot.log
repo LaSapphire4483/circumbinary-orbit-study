@@ -1,0 +1,12 @@
+Exact starts, normalized basis and physical phases 16
+96000 r00 0 0
+96000 r16 0 0
+96000 r32 0 0
+96000 early 0 0
+96000 late 0 0
+128000 r00 0 0
+128000 r16 0 0
+128000 r32 0 0
+128000 early 0 0
+128000 late 0 0
+Kepler, local and zero switch checks pass

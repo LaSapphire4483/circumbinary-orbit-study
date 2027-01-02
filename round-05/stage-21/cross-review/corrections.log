@@ -1,0 +1,12 @@
+      sum  size
+lang           
+en    236   236
+zh    236   236
+Empty DataFrame
+Columns: [lang, line, key, metric, printed, raw, change, last_digits, rounded]
+Index: []
+Corrected rows {('en', 'G_min'): 3, ('en', 'rho_05'): 1, ('en', 'rho_1'): 1, ('zh', 'G_min'): 3, ('zh', 'rho_05'): 1, ('zh', 'rho_1'): 1}
+local links 184 81 0
+7 pairs of SHA, pilot 3+4 checks passed
+alpha joins exactly
+all four native hashes matched

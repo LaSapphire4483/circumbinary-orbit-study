@@ -1,0 +1,16 @@
+                 size           max
+table                              
+chord             320  3.485035e-14
+ineligible_rho1     4  1.160218e-16
+length             16  2.430837e-14
+log                16  1.672017e-15
+matched            48  1.772462e-14
+midpoint           64  2.435259e-14
+phase             936  2.765502e-14
+second            192  4.387427e-14
+slope             480  6.638325e-13
+stepD             536  0.000000e+00
+timing            240  5.200500e-14
+versus_zero       176  4.704504e-14
+report indexed values with matching rounding 680
+indexed links verified 200

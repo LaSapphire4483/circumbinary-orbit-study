@@ -1,0 +1,9 @@
+id,kind,field,observed_through,first,num,last
+j1_ref,carry,q_I,1740,1731,10,1740
+j1_ref,carry,rho_I,1740,1731,10,1740
+j1_ref,fixed,q_I,1740,1731,10,1740
+j1_ref,fixed,rho_I,1740,1731,10,1740
+j3_ref,carry,q_I,1740,1731,10,1740
+j3_ref,carry,rho_I,1740,1731,10,1740
+j3_ref,fixed,q_I,1740,1731,10,1740
+j3_ref,fixed,rho_I,1740,1731,10,1740

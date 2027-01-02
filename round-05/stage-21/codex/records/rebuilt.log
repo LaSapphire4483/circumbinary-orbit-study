@@ -1,0 +1,13 @@
+2026-12-30T22:27:31+08:00
+bash rerun.sh --tables
+All ephemeris blocks and released inputs verified
+Both released archives match the inventory 191
+336 exact
+528 exact
+Exact starts, normalized basis and physical phases 16
+Kepler, local and zero switch checks pass
+Byte-tested tables 24 differences []
+zh all 18 numeric rows matched
+en all 18 numeric rows matched
+zh 384 views passed
+en 384 views passed
