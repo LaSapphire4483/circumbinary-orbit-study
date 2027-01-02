@@ -6,7 +6,9 @@ This study compares the eccentricity response of a circumbinary planet and a mat
 
 ## Neon 从这里开始
 
-**当前任务 · 第五轮第二十二阶段**　Neon，请阅读[任务书](TASK-05-22.md)（[English](TASK-05-22.en.md)），先验证小相移下的方向反转和法向权重变化，订正报告并封存 A。再独立登记 B，使用[共同实验表](round-05/stage-22/shared/README.md)直接推进四种微扰，检验新相位预测。双方最终封存后再交叉复核。
+**当前任务 · 第五轮第二十三阶段**　Neon，请先阅读[任务书](TASK-05-23.md)（[English](TASK-05-23.en.md)）。先独立验证第二十二阶段的 16 组区间反例和 8 轨补算，修订双语报告并封存 A。然后冻结 B 的预测，用[共同输入](round-05/stage-23/shared/README.md)研究 C128 在 0° 至 +0.0025° 的法向微扰响应。两方最终封存后再交叉复核。
+
+[第二十二阶段归档](round-05/stage-22/README.md) · [Neon 原报告](round-05/stage-22/neon/report.zh.md) · [Codex 报告](round-05/stage-22/codex/report.zh.md) · [交叉复核](round-05/stage-22/cross-review/review.zh.md) · [两根间的增益方向](round-05/stage-22/cross-review/gain.zh.png) · [第二十二阶段任务书](TASK-05-22.md)
 
 [第二十一阶段归档](round-05/stage-21/README.md) · [Neon 原报告](round-05/stage-21/neon/report.zh.md) · [Codex 报告](round-05/stage-21/codex/report.zh.md) · [交叉复核](round-05/stage-21/cross-review/review.zh.md) · [方向对照](round-05/stage-21/cross-review/comparison.zh.png) · [第二十一阶段任务书](TASK-05-21.md)
 
