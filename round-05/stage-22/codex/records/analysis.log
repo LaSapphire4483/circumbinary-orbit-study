@@ -1,0 +1,83 @@
+Verified all raw states, 8 columns and historical components
+observations 6624 trajectories 72
+maxima {'condition': 178208521875.40964, 'sym': 0.0002082221612400746, 'colmax': 0.003983238032169592}
+                      hit  opposite  unresolved  basehit
+center window metric                                    
+1      1730   dG        4         2           0        4
+              drho      5         1           0        5
+       1740   dG        3         3           0        3
+              drho      4         2           0        4
+       full   dG        3         3           0        3
+              drho      5         1           0        5
+       late   dG        3         3           0        3
+              drho      5         1           0        5
+3      1730   dG        6         0           0        5
+              drho      6         0           0        4
+       1740   dG        6         0           0        5
+              drho      6         0           0        5
+       full   dG        6         0           0        4
+              drho      6         0           0        5
+       late   dG        6         0           0        5
+              drho      6         0           0        5
+all 3312 mesh mismatch 29 primary held-out
+center  window  mode  metric  nroots  resolved
+1       1740    J     band0   2       True        6
+                      band1   2       True        6
+                      gain    2       True        6
+                      rho     1       True        6
+                T     band0   2       True        6
+                      band1   2       True        6
+                      gain    2       True        6
+                      rho     1       True        6
+        late    J     band0   2       True        6
+                      band1   2       True        6
+                      gain    2       True        6
+                      rho     1       True        6
+                T     band0   2       True        6
+                      band1   2       True        6
+                      gain    2       True        6
+                      rho     1       True        6
+3       1740    J     band0   2       True        6
+                      band1   2       True        6
+                      gain    1       True        6
+                      rho     1       True        6
+                T     band0   2       True        6
+                      band1   2       True        6
+                      gain    1       True        6
+                      rho     1       True        6
+        late    J     band0   2       True        6
+                      band1   2       True        6
+                      gain    1       True        6
+                      rho     1       True        6
+                T     band0   2       True        6
+                      band1   2       True        6
+                      gain    1       True        6
+                      rho     1       True        6
+maximal root residual 2.473376189634899e-10 maximal drift 1.1727847737397212e-07
+window      prediction status                observed
+  1740           R_rho   pass                   j3_m4
+  1740  W_negative_rho   pass             1/3 known 3
+  1740       W_all_rho   pass             6/6 known 6
+  1740          R_gain   pass                   j3_m4
+  1740 W_negative_gain   pass             1/3 known 3
+  1740      W_all_gain   pass             6/6 known 6
+  1740        P_1_drho   pass 4/6 open=0 baseline=4/6
+  1740          P_1_dG   pass 3/6 open=0 baseline=3/6
+  1740        P_3_drho   pass 6/6 open=0 baseline=5/6
+  1740          P_3_dG   pass 6/6 open=0 baseline=5/6
+  1740           S_rho   pass             6/6 known 6
+  1740      S_separate   pass             6/6 known 6
+  1740        D_change   pass             6/6 known 6
+  late           R_rho   pass                   j3_m4
+  late  W_negative_rho   pass             1/3 known 3
+  late       W_all_rho   pass             6/6 known 6
+  late          R_gain   pass                   j3_m4
+  late W_negative_gain   pass             1/3 known 3
+  late      W_all_gain   pass             6/6 known 6
+  late        P_1_drho   fail 5/6 open=0 baseline=5/6
+  late          P_1_dG   pass 3/6 open=0 baseline=3/6
+  late        P_3_drho   pass 6/6 open=0 baseline=5/6
+  late          P_3_dG   pass 6/6 open=0 baseline=5/6
+  late           S_rho   pass             6/6 known 6
+  late      S_separate   fail             0/6 known 6
+  late        D_change   pass             5/6 known 6

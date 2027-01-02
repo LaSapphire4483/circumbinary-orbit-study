@@ -1,0 +1,1 @@
+2027-01-02T10:54:12+08:00  Tests restricted to 24 old-start controls showed 16 cases of two close gain roots missed by the 401-point mesh. Retained original flags and control output. Added a split at the stationary point of the gain quadratic to the bracketing check before processing held-out outputs. All tolerances and predictions unchanged.

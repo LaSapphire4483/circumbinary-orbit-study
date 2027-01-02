@@ -1,0 +1,1 @@
+2027-01-02T10:48:46+08:00  Before production the input check stopped on column access. The archived reader expected attributes, the local reader returned a dict. Switched to hexadecimal lookup by key. No new run, amended threshold or changed input.

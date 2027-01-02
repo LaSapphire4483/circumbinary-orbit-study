@@ -1,0 +1,10 @@
+Independent full-vector post-check 920 3.807620885254437e-12 2.4746528465934093e-10
+   id window mode      n       lo       hi    width  in_grid      mid
+j1_p1   late    T  96000 1.022807 1.024799 0.001992    False 0.353487
+j1_p1   late    J  96000 1.022762 1.024753 0.001991    False 0.337186
+j1_p1   late    T 128000 1.022807 1.024799 0.001992    False 0.353489
+j1_p1   late    J 128000 1.022762 1.024753 0.001991    False 0.337187
+Swaps window
+1740    10
+late    10
+Name: flip, dtype: int64

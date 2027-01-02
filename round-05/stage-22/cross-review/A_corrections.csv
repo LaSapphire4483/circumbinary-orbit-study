@@ -1,0 +1,29 @@
+item,passed,number,source
+stage20.report.zh.md diff,True,4.0,stage20.report.zh.md
+stage20.report.zh.md N96 amplitudes and upper bound,True,2.0,a3_s20_prose_n96_and_bounds.csv
+stage20.report.en.md diff,True,4.0,stage20.report.en.md
+stage20.report.en.md N96 amplitudes and upper bound,True,2.0,a3_s20_prose_n96_and_bounds.csv
+stage21.report.zh.md diff,True,18.0,report.zh.md
+stage21.report.zh.md old verdict scoped,True,1.0,A_crossings.csv and A_four.csv
+stage21.report.zh.md unqualified comparisons removed,True,0.0,"tables 4.1, 4.2"
+stage21.report.zh.md timestamps match RK stages,False,3.0,guard_times.csv
+stage21.report.en.md diff,True,18.0,report.en.md
+stage21.report.en.md old verdict scoped,True,1.0,A_crossings.csv and A_four.csv
+stage21.report.en.md unqualified comparisons removed,True,0.0,"tables 4.1, 4.2"
+stage21.report.en.md timestamps match RK stages,False,3.0,guard_times.csv
+report.zh.md valid typesetting,False,4.0,11:U+0007 12:U+0008 12:U+0008 157:U+0008
+report.en.md valid typesetting,False,4.0,11:U+0007 12:U+0008 13:U+0008 155:U+0008
+C128 upper 0.01782,True,0.017815463600798706,a3_s20_prose_n96_and_bounds.csv
+C128 upper 0.01744,True,0.01743890794585038,a3_s20_prose_n96_and_bounds.csv
+rhs abs,True,1.0,B_probe.csv
+rhs rel,True,0.0,B_probe.csv
+jac abs,True,5.0,B_probe.csv
+jac rel,True,0.0,B_probe.csv
+sym abs,True,4.0,B_probe.csv
+sym rel,True,0.0,B_probe.csv
+cross-version,True,12.0,B_repeat.csv
+same version,True,8.0,posthoc_guard_control.csv
+anchor audit,True,20.0,B_anchors.csv
+no phase class change,True,6.661338147750939e-16,B_projection.csv
+archived items,True,2.0,seals.csv Stage 21
+guard and spread,True,12.0,B_distances.csv and B_peaks.csv
