@@ -1,0 +1,7 @@
+run,evidence_layer,arm,lam,n,rc,completed_segs,guards,steps,wall_sec,y_edges_diff_bits,M_edges_diff_bits,xi_edges_diff_bits,y_dense_diff_bits,M_dense_diff_bits,xi_dense_diff_bits,total_diff_bits,max_abs_diff,archive_sha256
+j3_mS-_96000_r00,native_replay,r00,0.0,96000,0,20,0,1920000,49.801,0,0,0,0,0,0,0,0.0,29f1dbddcdcf91c50f70999f8a0605ae77d7ac02cde986ab07516497345d866e
+j3_mS-_128000_r00,native_replay,r00,0.0,128000,0,20,0,2560000,66.234,0,0,0,0,0,0,0,0.0,d6eacebef6cdf0832ae07412b96b3165878d2267fb1834fcf5ac4ac7713cf973
+j3_mS-_96000_r16,native_replay,r16,0.5,96000,0,20,0,1920000,75.523,0,0,0,0,0,0,0,0.0,f9aa34ecaa34f5285812b5d21b779913a36ba7d3ae7fd84d8b9ccde87dcc9e8a
+j3_mS-_128000_r16,native_replay,r16,0.5,128000,0,20,0,2560000,100.171,0,0,0,0,0,0,0,0.0,685f672ac3d58c2a3359199ee618d63af5b5efed148994060d79ce0cde72d964
+j3_mS-_96000_r32,native_replay,r32,1.0,96000,0,20,0,1920000,74.441,0,0,0,0,0,0,0,0.0,f9d81d7166f089eddd7dbfa18fbbbff9450831744a97445e62238a24c0bc3fa9
+j3_mS-_128000_r32,native_replay,r32,1.0,128000,0,20,0,2560000,98.979,0,0,0,0,0,0,0,0.0,fc1efac6cc47785ea8e754120a1f9afc0af713dd4820930b69524e1a69c412da

@@ -1,0 +1,5 @@
+seal_file,declared,verified_on_disk,tracked_in_git,missing_from_git_count,missing_from_git
+round-05/stage-21/neon/seal_A_prereg.txt,4,4,4,0,
+round-05/stage-21/neon/seal_A_final.txt,33,33,31,2,round-05/stage-21/neon/src/__pycache__/fix_s20_reports.cpython-312.pyc;round-05/stage-21/neon/src/__pycache__/run_s21_a.cpython-312.pyc
+round-05/stage-21/neon/seal_B_prereg.txt,4,4,4,0,
+round-05/stage-21/neon/seal_final.txt,192,192,192,0,

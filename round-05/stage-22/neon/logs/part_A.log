@@ -1,0 +1,8 @@
+[2027-01-02T14:56:42+08:00] Stage 22 Part A start
+[2027-01-02T14:56:48+08:00] A1: rescoring Codex & Neon Stage 21 raw archives
+[2027-01-02T14:56:51+08:00] A2: analyzing j3_mS- 4-direction decomposition on stored M
+[2027-01-02T14:56:51+08:00] A2: running 6 unmodified native replays of j3_mS- via Stage 21 rk8_s21.c
+[2027-01-02T14:59:36+08:00] A2: all 6/6 native replays passed with 0 diff bits
+[2027-01-02T14:59:36+08:00] A3: running technical audits
+[2027-01-02T14:59:36+08:00] A3: running 8 same-version rk8_s21.c 10-seg prefix controls
+[2027-01-02T15:01:00+08:00] Stage 22 Part A completed cleanly in 257.488 s
