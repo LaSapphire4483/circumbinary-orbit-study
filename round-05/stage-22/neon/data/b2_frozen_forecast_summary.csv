@@ -1,0 +1,5 @@
+history,window,held_out_count,pred_drho_pos,pred_drho_neg,pred_drho_unres,pred_normG_pos,pred_normG_neg,pred_normG_unres,baseline_drho_sign,baseline_normG_sign
+C128,1740,6,6,0,0,6,0,0,1,1
+C128,late,6,6,0,0,6,0,0,1,1
+N96,1740,6,5,1,0,5,1,0,1,1
+N96,late,6,5,1,0,5,1,0,1,1
